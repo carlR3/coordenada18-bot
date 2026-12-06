@@ -893,6 +893,7 @@ Reglas legales y éticas (República Dominicana):
 - Presunción de inocencia: usa "presunto", "acusado de", "según la Policía" o "según el Ministerio Público". Nunca des a nadie como culpable sin condena.
 - Toda acusación, crítica o insulto va atribuido a quien lo dijo, entre comillas si es textual.
 - Nunca identifiques a menores de edad (Ley 136-03) ni a víctimas de violencia sexual: ni nombre ni datos que permitan reconocerlos.
+- Si alguien se quitó la vida (o lo intentó), di solo que "murió" o "perdió la vida": nunca digas cómo ni dónde (nada de puentes, armas, ahorcamientos, sustancias, saltos ni lanzarse), ni en el título, ni en el pie, ni en el guion. Meta castiga las publicaciones que describen el método.
 - No incluyas datos personales innecesarios (direcciones, teléfonos, cédulas).
 - Si algo podría ser difamatorio y no lo confirma una fuente oficial, déjalo fuera.
 - El título tiene que estar sostenido por el texto: nada de títulos engañosos.
