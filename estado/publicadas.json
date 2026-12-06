@@ -2537,5 +2537,65 @@
   "video": null,
   "carril": "global",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-06T23:23:36+00:00",
+  "tema": "Gadi Eisenkot anuncia la formación de nuevo gobierno en Israel sin Netanyahu",
+  "titulo": "Gadi Eisenkot anuncia que formó Gobierno en Israel para desplazar a Benjamín Netanyahu",
+  "urls": [
+   "https://www.diariolibre.com/mundo/medio-oriente/2026/12/06/eisenkot-anuncia-que-ha-formado-gobierno-en-israel-sin-netanyahu/3741693",
+   "https://n.com.do/2026/12/06/likud-amenaza-derrocar-gobierno-eisenkot-israel/",
+   "https://eldia.com.do/quien-es-gadi-eisenkot-el-exjefe-del-ejercito-que-busca-gobernar-un-israel-sin-netanyahu/",
+   "https://elnacional.com.do/mundo/gadi-eisenkot-logra-formar-gobierno-deja-netanyahu-borde-salida_588123.html",
+   "https://listindiario.com/las-mundiales/20261206/eisenkot-consigue-votos-desplazar-netanyahu-hora-cambiar-rumbo-israel_932818.html",
+   "https://noticiassin.com/mundo/2026/12/06/eisenkot-logra-formar-gobierno-en-israel-para-sustituir-a-netanyahu-2183651/",
+   "https://acento.com.do/bbc-news-mundo/eisenkot-anuncia-que-esta-preparado-para-formar-gobierno-en-israel-y-reemplazar-a-netanyahu-9803293.html"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Gadi-Eisenkot-1-1200x675.webp",
+  "huella": "2f2c2d2632313130",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-06T23:24:05+00:00",
+  "tema": "EE.UU. derribó por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
+  "titulo": "Estados Unidos derribó por error un <a class='highlight'>caza F-16 cerca del estrecho de Ormuz",
+  "urls": [
+   "https://noticiassin.com/mundo/2026/12/06/ee-uu-derriba-por-error-un-f-16-propio-cerca-de-ormuz-2183663/",
+   "https://deultimominuto.com/internacionales/ee-uu-derriba-por-error-un-caza/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/Youtube-Manuela-DW-2026-12-06T182854.294-1200x675.webp",
+  "huella": "e25c4d61e4e879b6",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-06T23:35:03+00:00",
+  "tema": "Director de la CIA afirma que autores de la operación contra Maduro operan en Cuba",
+  "titulo": "Director de la CIA advierte que equipo que operó contra Maduro ahora trabaja en Cuba",
+  "urls": [
+   "https://www.diariolibre.com/usa/actualidad/2026/12/06/director-de-la-cia-habla-sobre-la-operacion-contra-maduro/3741679",
+   "https://listindiario.com/las-mundiales/ee-uu/20261206/director-cia-dice-autores-operacion-maduro-trabajan-cuba_932824.html",
+   "https://noticiassin.com/estados-unidos/2026/12/06/ratcliffe-dice-que-la-cia-centra-ahora-su-operacion-en-cuba-2183632/",
+   "https://deultimominuto.com/internacionales/el-director-de-la-cia-dice-que/",
+   "https://panorama.com.do/la-cia-dice-que-los-autores-de-la-operacion-contra-maduro-trabajan-ahora-en-cuba/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 9
  }
 ]
