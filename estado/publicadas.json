@@ -1,43 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "tiktok": true,
-  "fecha": "2026-11-29T19:30:12+00:00",
-  "tema": "Inauguración del primer aniversario del Centro Cultural Banreservas Zona Norte con presentación artística",
-  "titulo": "Concierto de El Prodigio celebra el primer aniversario del Centro Cultural Banreservas en Santiago",
-  "urls": [
-   "https://n.com.do/2026/11/29/primer-aniversario-del-centro-cultural-banreservas-zona-norte-es-celebrado-con-el-prodigio/",
-   "https://acento.com.do/actualidad/centro-cultural-banreservas-zona-norte-celebra-su-primer-aniversario-con-concierto-de-el-prodigio-9798863.html",
-   "https://almomento.net/banreservas-celebra-primer-ano-de-su-centro-cultural-en-santiago/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/11/3-El-Prodigio-Centro-Cultural-BR-Santiago-scaled-1024x681.webp",
-  "huella": "652724642261e161",
-  "figuras": []
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "fecha": "2026-11-29T19:30:27+00:00",
-  "tema": "Elecciones generales en España registran una participación récord histórico",
-  "titulo": "La participación en las elecciones de España alcanza un récord histórico del 68.15 por ciento",
-  "urls": [
-   "https://www.diariolibre.com/mundo/espana/2026/11/29/participacion-electoral-en-espana-alcanza-record-historico/3734935",
-   "https://hoy.com.do/el-mundo/europa/participacion-electoral-roza-46-espana-supera-cinco-puntos-2023_1110279.html",
-   "https://eldia.com.do/la-participacion-alcanza-un-record-del-6815-hasta-las-1800h-15-puntos-mas-que-en-2023/",
-   "https://eldia.com.do/la-participacion-alcanza-un-record-historico-del-4575-hasta-las-1400h/",
-   "https://elnacional.com.do/mundo/participacion-electoral-roza-46-espana-supera-cinco-puntos-2023_587488.html",
-   "https://acento.com.do/bbc-news-mundo/cierran-las-urnas-en-la-mayor-parte-de-espana-en-unas-elecciones-en-las-que-se-esta-registrando-una-participacion-record-9798939.html",
-   "https://acento.com.do/bbc-news-mundo/espana-vota-en-unas-elecciones-en-las-que-se-esta-registrando-la-mayor-participacion-de-la-historia-en-democracia-9798936.html",
-   "https://acento.com.do/rfi/espana-record-historico-de-participacion-en-unas-elecciones-muy-polarizadas-9798853.html",
-   "https://deultimominuto.com/internacionales/participacion-electoral-espana/",
-   "https://remolacha.net/2026/11/espana-elecciones/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/11/29/participacion-electoral-en-espana-alcanza-record-historico-5edbac3a-focus-0-0-1200-675.jpg",
-  "huella": "4703435147162213",
-  "figuras": []
- },
- {
   "reel": true,
   "fb_img": true,
   "tiktok": true,
@@ -2507,5 +2469,22 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-06T19:35:36+00:00",
+  "tema": "Max Verstappen gana el Gran Premio de Abu Dabi y cierra la temporada de F1",
+  "titulo": "El piloto neerlandés Max Verstappen gana el Gran Premio de Abu Dabi en la F1",
+  "urls": [
+   "https://noticiassin.com/deportes/automovilismo/2026/12/06/verstappen-gana-en-abu-dabi-el-ultimo-gran-premio-de-f1-2183576/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/XAH109-UAE-FORMULA-ONE.webp",
+  "huella": "c5842c35ece46131",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7
  }
 ]
