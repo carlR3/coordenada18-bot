@@ -1,27 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_img": true,
-  "tiktok": true,
-  "fecha": "2026-11-29T20:27:22+00:00",
-  "tema": "Inician la entrega del Bono Navideño 2026 para más de 2.7 millones de dominicanos",
-  "titulo": "Gobierno inicia entrega del Bono Navideño a más de 2.7 millones de personas",
-  "urls": [
-   "https://www.diariolibre.com/politica/gobierno/2026/11/29/inician-el-bono-navideno-con-llamado-a-la-union-familiar/3734949",
-   "https://n.com.do/2026/11/29/gobierno-inicia-entrega-bono-navideno-2026/",
-   "https://n.com.do/2026/11/29/arranco-el-bono-navideno-2026-abinader-anuncia-entrega-para-mas-de-2-7-millones-de-personas/",
-   "https://elnacional.com.do/nacionales/abinader-desea-feliz-ano-dominicanos-entrega-dos-millones-bono-navideno_587501.html",
-   "https://acento.com.do/actualidad/inician-entrega-del-bono-navideno-2026-que-beneficiara-a-mas-de-2-7-millones-de-dominicanos-9798916.html",
-   "https://deultimominuto.com/abinader/abinader-bono-navideno-2026/",
-   "https://panorama.com.do/gobierno-inicia-entrega-del-bono-navideno-mas-de-1-4-millones-lo-recibiran-por-deposito/",
-   "https://remolacha.net/2026/11/abinader-inicia-la-entrega-del-bono-navideno-2026/",
-   "https://presidencia.gob.do/noticias/mas-de-2750000-dominicanos-seran-favorecidos-con-el-bono-navideno-entregado-por-el"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/11/29/inicio-de-la-brisita-navidena-con-llamado-a-la-union-familiar-de-abinader-7605599c-focus-0.22-0.39-1200-675.jpg",
-  "huella": "010666d2f63e3636",
-  "figuras": []
- },
- {
   "reel": false,
   "fb_img": true,
   "fecha": "2026-11-29T20:29:10+00:00",
@@ -2484,6 +2462,62 @@
   "huella": "c5842c35ece46131",
   "figuras": [],
   "video": null,
+  "carril": "global",
+  "viral": 7
+ },
+ {
+  "reel": false,
+  "tiktok": true,
+  "fecha": "2026-12-06T20:29:23+00:00",
+  "tema": "Estafas con el doble sueldo y alertas bancarias en diciembre",
+  "titulo": "La Superintendencia de Bancos emite nuevas normas para prevenir el sobreendeudamiento financiero",
+  "urls": [
+   "https://hoy.com.do/vivir/doble-sueldo-comenzo-llegar-estafas-arrecian-cuidado-modalidades_1110762.html",
+   "https://hoy.com.do/economia/doble-sueldo-calento-cuenta-dominicanos-dicen-hicieron_1110905.html",
+   "https://eldia.com.do/la-superintendencia-de-bancos-establece-nuevas-reglas-para-prevenir-sobreendeudamiento/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/05/690c178c93436.jpeg",
+  "huella": "3909299991937777",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-06T20:29:47+00:00",
+  "tema": "Aumentan a 11,001 los casos de embarazos en adolescentes en RD",
+  "titulo": "Unas 11,001 adolescentes se convirtieron en madres en los primeros nueve meses del año",
+  "urls": [
+   "https://listindiario.com/la-republica/20261206/11-001-adolescentes-convirtieron-madres-primeros-9-meses-2026_932730.html",
+   "https://listindiario.com/la-republica/20261205/como-rd-enfrentara-envejecimiento-poblacion_932683.html",
+   "https://remolacha.net/2026/12/embarazos-adolescentes-4/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2023/05/09/645a5e2b2bd2c.jpeg",
+  "huella": "1b18489c10303818",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-06T20:40:25+00:00",
+  "tema": "Lula da Silva anuncia que está libre de cáncer tras cirugía",
+  "titulo": "El presidente brasileño Lula da Silva asegura estar libre de cáncer tras someterse a cirugía",
+  "urls": [
+   "https://n.com.do/2026/12/06/lula-da-silva-asegura-estar-libre-de-cancer-de-piel-tras-someterse-a-cirugia/",
+   "https://hoy.com.do/el-mundo/lula-asegura-libre-cancer-piel-retirada-cinco-manchas_1111023.html",
+   "https://elnacional.com.do/mundo/lula-asegura-libre-cancer-piel-retirada-cinco-manchas_588103.html",
+   "https://acento.com.do/internacional/lula-asegura-estar-libre-de-cancer-de-piel-tras-la-retirada-de-cinco-manchas-9803225.html",
+   "https://almomento.net/brasil-operan-al-presidente-lula-de-un-cancer-de-piel/",
+   "https://remolacha.net/2026/12/lula-da-silva-8/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
   "carril": "global",
   "viral": 7
  }
