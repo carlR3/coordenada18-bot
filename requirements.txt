@@ -1,0 +1,7 @@
+requests
+feedparser
+trafilatura
+Pillow
+edge-tts
+yt-dlp[default]
+fonttools

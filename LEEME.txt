@@ -1,0 +1,65 @@
+BOT DE COORDENADA 18
+====================
+
+Cada hora, de 6:34 a. m. a 5:34 p. m. (hora de RD), el bot:
+  1. Lee los principales medios dominicanos y escoge 2 noticias que estén en al menos 2 medios.
+  2. Toma una foto limpia de la noticia (descarta las que traen logos o marcas de agua de otros
+     medios, texto encima, menores o sangre) y le pone el crédito «Foto: vía [medio]».
+  3. Redacta el título y el texto con las reglas de Coordenada 18 (presunción de inocencia,
+     sin encuesta, hashtags con #Coordenada18Noticias).
+  4. Arma la imagen con la plantilla azul y el logo.
+  5. Te manda a Telegram la imagen, el título (tócalo para copiarlo) y el texto.
+No repite noticias: guarda lo que ya mandó en estado/publicadas.json.
+
+
+INSTALACIÓN (una sola vez)
+--------------------------
+
+PASO 1. Bot de Telegram
+  1. En Telegram, busca @BotFather, toca «Iniciar» y escribe /newbot
+  2. Nombre: Coordenada 18 Bot
+  3. Usuario: uno que termine en «bot», por ejemplo coordenada18_noticias_bot
+  4. Copia el token que te da (una línea larga con dos puntos en medio).
+  5. Abre tu bot nuevo y toca «Iniciar». Así el bot sabe a quién mandarle las noticias.
+
+PASO 2. Clave de Gemini (gratis)
+  1. Entra a https://aistudio.google.com con tu cuenta de Google.
+  2. Toca «Get API key» y luego «Create API key». Cópiala.
+
+PASO 3. Subir el bot a GitHub
+  1. Crea tu cuenta gratis en https://github.com/signup
+  2. Ve a https://github.com/new
+     Nombre: coordenada18-bot  ·  marca «Private»  ·  toca «Create repository»
+  3. En la página que sale, toca «uploading an existing file».
+  4. Descomprime el .zip y arrastra TODO lo que hay dentro de la carpeta (también la carpeta .github).
+  5. Abajo, toca «Commit changes».
+
+PASO 4. Guardar las claves (quedan escondidas)
+  En tu repositorio: Settings → Secrets and variables → Actions → «New repository secret».
+  Crea estas dos:
+    Name: GEMINI_API_KEY   ·   Secret: la clave de Gemini
+    Name: TELEGRAM_TOKEN   ·   Secret: el token de BotFather
+
+PASO 5. Primera ronda (prueba)
+  En tu repositorio: pestaña «Actions» → «Ronda de noticias» → «Run workflow» → «Run workflow».
+  En 2 o 3 minutos te llegan 2 noticias a Telegram. Desde ahí el bot corre solo cada hora.
+
+
+USO DIARIO
+----------
+Por cada noticia te llegan 3 mensajes:
+  1. La imagen: tócala y guárdala.
+  2. El título: tócalo y se copia.
+  3. El texto con hashtags: déjalo presionado y toca «Copiar».
+
+Si una ronda no encuentra noticias nuevas confirmadas en 2 medios y con foto limpia, te avisa
+y lo intenta otra vez en la próxima hora.
+
+
+CAMBIOS FÁCILES
+---------------
+• Más o menos noticias por ronda: al correrla a mano, en «Run workflow» cambia «2» por otro número.
+• Horario: en .github/workflows/ronda.yml, la línea cron "34 10-21 * * *" está en hora UTC
+  (RD = UTC − 4). Por ejemplo, "34 11-23 * * *" va de 7:34 a. m. a 7:34 p. m.
+• Pausar el bot: Actions → «Ronda de noticias» → «···» → «Disable workflow».
+• Medios: la lista FUENTES está al principio de bot.py.
