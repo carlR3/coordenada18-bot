@@ -3,37 +3,6 @@
   "reel": true,
   "fb_img": true,
   "tiktok": true,
-  "fecha": "2026-11-29T22:24:30+00:00",
-  "tema": "Arrestan al empresario Eliezer Salvador tras investigación por la muerte de Melissa Medina",
-  "titulo": "Arrestan en la región Este al empresario Eliezer Salvador por caso de Melissa Medina",
-  "urls": [
-   "https://hoy.com.do/el-pais/eliezer-salvador-chey-habria-sido-arrestado-domingo_1110295.html",
-   "https://eldia.com.do/arrestan-a-eliezer-salvador-en-la-region-este/",
-   "https://listindiario.com/la-republica/20261129/apresan-empresario-eliezer-salvador_931975.html"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c9ed379a24.r_d.253-122-28436.jpeg",
-  "huella": "193931313313372b",
-  "figuras": []
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "fecha": "2026-11-29T22:24:52+00:00",
-  "tema": "Policía Nacional aclara que video viral de hombres con machetes en camión fue generado con IA",
-  "titulo": "Policía Nacional desmiente video viral de hombres con machetes en camión institucional",
-  "urls": [
-   "https://n.com.do/2026/11/29/policia-nacional-desmiente-video-falso-camion-institucional/",
-   "https://elnuevodiario.com.do/pn-asegura-es-falso-video-de-hombres-con-machetes-en-camion-institucional-y-alerta-sobre-contenido-de-ia/",
-   "https://cdn.com.do/nacionales/policia-nacional-desmiente-video-de-hombres-armados-en-camion-y-alerta-sobre-ia/"
-  ],
-  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/11/Policia-3.webp",
-  "huella": "f2f4f9e96c68583c",
-  "figuras": []
- },
- {
-  "reel": true,
-  "fb_img": true,
-  "tiktok": true,
   "fecha": "2026-11-30T11:42:06+00:00",
   "tema": "El Partido Popular gana las elecciones generales en España y se encamina a formar nuevo gobierno",
   "titulo": "El Partido Popular y Vox ganan las elecciones en España y logran la mayoría absoluta",
@@ -2529,5 +2498,44 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-06T22:29:01+00:00",
+  "tema": "Cardi B demanda por US$10 millones tras cancelar show en Jamaica",
+  "titulo": "Cardi B enfrenta demanda de US$10 millones por cancelar un concierto en Jamaica",
+  "urls": [
+   "https://n.com.do/2026/12/06/cardi-b-enfrenta-demanda-de-us10-millones-por-cancelar-show-en-jamaica/",
+   "https://noticiassin.com/vida-y-estilo/farandula/2026/12/06/cardi-b-enfrenta-demanda-de-us10-millones-por-cancelar-show-en-jamaica-2183656/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/MARLENY-PLANTILLA-3-13-1200x675.webp",
+  "huella": "0c086cfdf3b2b333",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-06T22:31:11+00:00",
+  "tema": "Director de la CIA afirma que autores de operación contra Maduro operan en Cuba",
+  "titulo": "Director de la CIA asegura que equipo que capturó a Maduro ahora vigila a Cuba",
+  "urls": [
+   "https://www.diariolibre.com/usa/actualidad/2026/12/06/director-de-la-cia-habla-sobre-la-operacion-contra-maduro/3741679",
+   "https://elnuevodiario.com.do/director-de-la-cia-dice-que-los-autores-de-operacion-contra-maduro-trabajan-ahora-en-cuba/",
+   "https://listindiario.com/las-mundiales/ee-uu/20261206/director-cia-dice-autores-operacion-maduro-trabajan-cuba_932824.html",
+   "https://noticiassin.com/estados-unidos/2026/12/06/ratcliffe-dice-que-la-cia-centra-ahora-su-operacion-en-cuba-2183632/",
+   "https://deultimominuto.com/internacionales/el-director-de-la-cia-dice-que/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/Youtube-Manuela-DW-2026-12-06T165140.680-1200x675.webp",
+  "huella": "1a1a0aaea669e1b6",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8
  }
 ]
