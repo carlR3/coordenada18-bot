@@ -2,56 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "tiktok": true,
-  "fecha": "2026-11-29T15:17:04+00:00",
-  "tema": "Colombia entrega a la República Dominicana a César Augusto Rodríguez Severino (Dondy), imputado en la Operación Rompeolas",
-  "titulo": "Colombia entrega a República Dominicana a César Augusto Rodríguez Severino, vinculado a la Operación Rompeolas",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/justicia/2026/11/29/colombia-entrega-a-rd-a-un-vinculado-a-operacion-rompeolas/3734767",
-   "https://n.com.do/2026/11/29/colombia-entrega-a-las-autoridades-a-dondy-imputado-en-la-operacion-rompeolas/",
-   "https://eldia.com.do/colombia-entrega-a-las-autoridades-a-un-dominicano-vinculado-a-la-operacion-rompeolas/",
-   "https://elnacional.com.do/nacionales/judicial/colombia-entrega-dominicano-vinculado-operacion-rompeolas_587489.html",
-   "https://listindiario.com/la-republica/justicia/20261129/colombia-entrega-republica-dominicana-dominicano-vinculado-operacion-rompeolas_931919.html",
-   "https://noticiassin.com/pais/justicia/2026/11/29/colombia-entrega-a-rd-a-dominicano-ligado-a-operacion-rompeolas-2179020/",
-   "https://panorama.com.do/colombia-entrega-a-dondy-requerido-por-el-caso-rompeolas/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/11/dondy.webp",
-  "huella": "aaaaa6a6a68692d2",
-  "figuras": []
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "fecha": "2026-11-29T15:17:35+00:00",
-  "tema": "Pedernales integra todos sus circuitos al Sistema Eléctrico Nacional Interconectado tras 26 años de generación aislada",
-  "titulo": "Pedernales se integra por completo al Sistema Eléctrico Nacional tras más de 26 años de generación aislada",
-  "urls": [
-   "https://www.diariolibre.com/economia/energia/2026/11/29/pedernales-incorpora-todos-sus-circuitos-al-seni/3734774",
-   "https://elnuevodiario.com.do/pedernales-queda-conectado-en-su-totalidad-al-sistema-electrico-nacional-interconectado/",
-   "https://noticiassin.com/pais/provincias/2026/11/29/pedernales-se-integra-por-completo-al-sistema-electrico-nacional-interconectado-2179014/"
-  ],
-  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/11/232600d5-b4a0-421d-b885-8ae3a773b65e.jpeg?resize=1200%2C853&quality=100&ssl=1",
-  "huella": "5696912d7b9a065c",
-  "figuras": []
- },
- {
-  "reel": true,
-  "fb_img": true,
-  "tiktok": true,
-  "fecha": "2026-11-29T16:23:57+00:00",
-  "tema": "Colombia entrega a la República Dominicana a \"Dondy\", supuesto testaferro en la Operación Rompeolas",
-  "titulo": "Colombia entrega a República Dominicana a César Augusto Rodríguez, imputado en la Operación Rompeolas",
-  "urls": [
-   "https://hoy.com.do/el-pais/colombia-entrega-rd-dominicano-dondy-supuesto-testaferro-operacion-rompeolas_1110277.html",
-   "https://remolacha.net/2026/11/cesar-augusto-rodriguez-severino/"
-  ],
-  "foto": "https://remolacha.net/wp-content/uploads/2026/11/cesar-augusto-rodriguez-severino.jpg",
-  "huella": "2d3832169f8e0d0d",
-  "figuras": []
- },
- {
-  "reel": false,
-  "fb_img": true,
   "fecha": "2026-11-29T16:25:55+00:00",
   "tema": "Nayib Bukele lanza una fuerte advertencia a las pandillas de Haití y exige la liberación de aerotécnicos",
   "titulo": "Nayib Bukele exige a pandillas de Haití devolver aerotécnicos o atenerse a consecuencias",
@@ -2501,5 +2451,43 @@
   "carril_reel": "global",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-06T16:28:22+00:00",
+  "tema": "Incendio de camión en túnel de China deja 26 muertos",
+  "titulo": "Incendio de tráiler en un túnel en China deja 26 muertos y 10 heridos",
+  "urls": [
+   "https://deultimominuto.com/internacionales/incendio-de-trailer-en-tunel/",
+   "https://remolacha.net/2026/12/incendio-de-camion-en-un-tunel-deja-26-muertos-en-china/"
+  ],
+  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/agentes-resguardan-tunel-ocurrio-siniestro.jpg",
+  "huella": "0e1c0d2d29df2623",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-06T16:29:16+00:00",
+  "tema": "Israel elimina a jefe del brazo armado de Hamás en Gaza",
+  "titulo": "Israel reporta la muerte de Nafez Sabih, jefe del brazo armado de Hamás en Gaza",
+  "urls": [
+   "https://n.com.do/2026/12/06/israel-mata-a-jefe-militar-de-hamas-y-otras-cinco-personas-en-gaza/",
+   "https://elnacional.com.do/mundo/israel-dice-mato-destacado-miliciano-hamas-ataque-gaza_588085.html",
+   "https://acento.com.do/rfi/israel-anuncia-haber-asesinado-al-jefe-militar-de-hamas-en-gaza-9803128.html",
+   "https://remolacha.net/2026/12/nafiz-sobaih/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/gaza-1.webp",
+  "huella": "e6e2960610c1e6e1",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8
  }
 ]
