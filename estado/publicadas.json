@@ -1,51 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "fecha": "2026-11-29T20:29:10+00:00",
-  "tema": "Nayib Bukele exige la liberación de técnicos salvadoreños y lanza ultimátum a pandillas en Haití",
-  "titulo": "Nayib Bukele lanza ultimátum a pandillas de Haití y exige liberar a militares salvadoreños",
-  "urls": [
-   "https://www.diariolibre.com/mundo/america-latina/2026/11/29/bukele-llama-a-pandillas-haitianas-a-rendirse/3734873",
-   "https://cdn.com.do/internacionales/bukele-exige-a-bandas-haitianas-liberar-vivos-a-los-tecnicos/",
-   "https://deultimominuto.com/internacionales/bukele-pandillas-haiti-19/",
-   "https://remolacha.net/2026/11/nayib-bukele-27/"
-  ],
-  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/11/Bukele-1.webp",
-  "huella": "0b0b657316064e1e",
-  "figuras": []
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "tiktok": true,
-  "fecha": "2026-11-29T21:24:06+00:00",
-  "tema": "Indomet y el COE destacan el cierre de la temporada ciclónica 2026 con baja actividad de huracanes",
-  "titulo": "Temporada ciclónica 2026 cierra con la menor cantidad de huracanes desde 1925 en el Atlántico",
-  "urls": [
-   "https://n.com.do/2026/11/29/coe-lecciones-estrategicas-temporada-ciclonica-2026/",
-   "https://elnuevodiario.com.do/indomet-temporada-ciclonica-de-2026-cierra-con-la-menor-cantidad-de-huracanes-en-el-atlantico-desde-1925/",
-   "https://hoy.com.do/el-pais/indomet-temporada-ciclonica-2026-cierra-menor-cantidad-huracanes-atlantico-1925_1110290.html"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/11/Funcionario-dominicano-en-reunion-de-trabajo.webp",
-  "huella": "48c9c9e9f1d03d2d",
-  "figuras": []
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "fecha": "2026-11-29T21:25:04+00:00",
-  "tema": "Carlos Guzmán se juramenta en el PRM tras admitir errores del pasado",
-  "titulo": "Carlos Guzmán se juramenta en el PRM tras abandonar las filas de la Fuerza del Pueblo",
-  "urls": [
-   "https://n.com.do/2026/11/29/carlos-guzman-admite-errores-del-pasado-al-juramentarse-en-el-prm/",
-   "https://deultimominuto.com/nacionales/politica/carlos-guzman-se-juramenta/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/11/Carlos-Guzman-e1795984912117.webp",
-  "huella": "0080140c0d327277",
-  "figuras": []
- },
- {
   "reel": true,
   "fb_img": true,
   "tiktok": true,
@@ -2520,5 +2474,60 @@
   "carril_reel": "global",
   "carril": "global",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-06T21:27:52+00:00",
+  "tema": "Ataques armados dejan más de 80 muertos en Nigeria",
+  "titulo": "Más de 80 muertos dejan ataques armados en varias comunidades del centro de Nigeria",
+  "urls": [
+   "https://n.com.do/2026/12/06/ataques-aldeas-nigeria-80-muertos/",
+   "https://almomento.net/nigeria-al-menos-80-muertos-en-oleada-de-ataques-armados/"
+  ],
+  "foto": "https://almomento.net/wp-content/uploads/2026/12/80.jpg?w=1024",
+  "huella": "2edbce1e0e4a6a93",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-06T21:29:20+00:00",
+  "tema": "Inflación interanual se sitúa en 4.91% y suben precios de alimentos",
+  "titulo": "Inflación interanual se sitúa en 4.91 % al cierre de noviembre según el Banco Central",
+  "urls": [
+   "https://hoy.com.do/economia/platanos-pollo-pasajes-aereos-precios-aumentaron-noviembre_1111012.html",
+   "https://elnacional.com.do/economia/inflacion-interanual-republica-dominicana-situo-4-91-noviembre_588104.html",
+   "https://almomento.net/inflacion-interanual-se-situo-en-4-91-en-noviembre-segun-bc/",
+   "https://remolacha.net/2026/12/banco-central-reporta-inflacion-de-0-49-en-noviembre/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/01/08/696067c97d63b.jpeg",
+  "huella": "7cbc9e36ed3e6df9",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-06T21:32:09+00:00",
+  "tema": "Yailin La Más Viral llena coliseo Teo Cruz entre lluvia y euforia",
+  "titulo": "Yailín la Más Viral llena el Coliseo Teo Cruz con un multitudinario concierto",
+  "urls": [
+   "https://listindiario.com/entretenimiento/conciertos/20261206/yailin-mas-viral-gobierna-coliseo-teo-cruz-chiviricas_932823.html",
+   "https://noticiassin.com/vida-y-estilo/musica/2026/12/06/yailin-llena-el-teo-cruz-pese-a-la-lluvia-y-con-invitados-2183611/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9
  }
 ]
