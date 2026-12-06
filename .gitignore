@@ -1,0 +1,7 @@
+__pycache__/
+salida/
+explicador/node_modules/
+explicador/public/fonts/
+explicador/public/sfx/
+explicador/public/logo_c18.png
+explicador/public/run_*/
