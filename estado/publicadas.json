@@ -1,46 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-11-30T21:25:39+00:00",
-  "tema": "Luis Abinader encabeza inicio de construcción de la Autopista del Ámbar entre Santiago y Puerto Plata",
-  "titulo": "Presidente Luis Abinader encabeza inicio de la Autopista del Ámbar en la región Norte",
-  "urls": [
-   "https://www.diariolibre.com/politica/gobierno/2026/11/30/inicio-de-la-autopista-del-ambar-en-puerto-plata-con-abnader/3736021",
-   "https://n.com.do/2026/11/30/abinader-da-primer-palazo-para-construccion-de-autopista-del-ambar-por-un-monto-de-rd28800-millones/",
-   "https://elnacional.com.do/nacionales/abinader-da-primer-picazo-construccion-carretera-ambar-unira-santiago-puerto-plata_587599.html",
-   "https://acento.com.do/actualidad/arranca-construccion-de-la-autopista-del-ambar-que-conectara-santiago-y-puerto-plata-con-rd28800-millones-9799741.html",
-   "https://cdn.com.do/nacionales/autopista-del-ambar-unira-santiago-y-puerto-plata-en-35-minutos/",
-   "https://almomento.net/abinader-deja-iniciado-trabajos-construccion-autopista-ambar/",
-   "https://eldinero.com.do/390430/abinader-inicia-construccion-de-la-autopista-del-ambar-con-inversion-de-rd28800-millones/",
-   "https://panorama.com.do/abinader-da-inicio-a-la-construccion-de-la-autopista-del-ambar/",
-   "https://remolacha.net/2026/11/abinader-da-inicio-a-construccion-de-la-autopista-del-ambar/",
-   "https://presidencia.gob.do/noticias/presidente-luis-abinader-da-inicio-la-construccion-de-la-autopista-del-ambar-de-333"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-15.41.58-scaled-1024x682.webp",
-  "huella": "000034357052d21f",
-  "figuras": []
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-11-30T21:28:17+00:00",
-  "tema": "República Dominicana alcanza cifra récord de US$13,304 millones en exportaciones de bienes",
-  "titulo": "Las exportaciones dominicanas alcanzaron un récord de 13,304 millones de dólares entre enero y octubre",
-  "urls": [
-   "https://acento.com.do/economia/exportaciones-dominicanas-alcanzan-us-13304-millones-entre-enero-y-octubre-9799605.html",
-   "https://eldinero.com.do/390402/exportaciones-dominicanas-de-bienes-alcanzan-us13304-1-millones-entre-enero-y-octubre/",
-   "https://remolacha.net/2026/11/rd-alcanza-record-de-us13304-millones-en-exportaciones/",
-   "https://presidencia.gob.do/noticias/exportaciones-dominicanas-de-bienes-alcanzan-usd-133041-millones-entre-enero-y-octubre"
-  ],
-  "foto": "https://media.eldinero.com.do/wp-content/uploads/2026/11/30144105/Vladimir-Pimentel-2.jpg",
-  "huella": "17870f674647471b",
-  "figuras": []
- },
- {
   "reel": true,
   "fb_img": true,
   "ig_img": true,
@@ -2521,5 +2480,68 @@
   "video": null,
   "carril": "dominicano",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-07T21:43:56+00:00",
+  "tema": "El artista Luis Miguel anuncia concierto en Santo Domingo con su Tour 2027",
+  "titulo": "El cantante Luis Miguel confirma su regreso a Santo Domingo para octubre de 2027",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/07/luis-miguel-en-concierto-en-santo-domingo-con-tour-2027/3742614",
+   "https://acento.com.do/espectaculos/luis-miguel-regresara-a-republica-dominicana-en-octubre-de-2027-con-concierto-en-el-olimpico-9803902.html",
+   "https://cdn.com.do/entretenimiento/luis-miguel-volvera-a-republica-dominicana-en-octubre-de-2027/",
+   "https://remolacha.net/2026/12/luis-miguel-estadio-olimpico-2027/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/04/luis-miguel-en-santo-domingo-en-2027-esto-es-lo-que-se-sabe-ee598e93-focus-min0.08-0.42-1200-675.png",
+  "huella": "ddd5b07050f0686c",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-07T21:46:15+00:00",
+  "tema": "Padre de Melissa Medina exige 100 millones e indemnización por femenicidio",
+  "titulo": "Padres de Melissa Medina se querellan contra Eliezer Salvador y exigen 100 millones de pesos",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/07/indemnizacion-de-100-millones-por-muerte-de-melissa-medina/3742425",
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/07/padre-de-melissa-medina-se-querella-contra-eliezer-salvador-matos/3742372",
+   "https://hoy.com.do/el-pais/coercion-eliezer-salvador-padres-melissa-medina-piden-indemnizacion-100-millones-pesos_1111121.html",
+   "https://hoy.com.do/el-pais/padres-melissa-medina-querellan-eliezer-salvador_1111119.html",
+   "https://elnacional.com.do/nacionales/judicial/familia-exige-rd-100-millones-muerte-melissa-medina_588192.html",
+   "https://listindiario.com/la-republica/justicia/20261207/familia-melissa-medina-reclama-indemnizacion-rd-100-millones-prision-preventiva-eliezer-salvador_932928.html",
+   "https://almomento.net/padre-melissa-medina-reclama-indemnizacion-de-100-millones/",
+   "https://remolacha.net/2026/12/familia-de-melissa-medina-pide-rd100-millones/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/30/6b0dcaf4e1340.jpeg",
+  "huella": "8a8a8aa8ac86928a",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-07T21:59:06+00:00",
+  "tema": "El pelotero Emmanuel Clase y Luis Ortiz son declarados culpables en juicio de la MLB",
+  "titulo": "Emmanuel Clase es hallado culpable en juicio federal por amañar lanzamientos en la MLB",
+  "urls": [
+   "https://www.diariolibre.com/deportes/beisbol/2026/12/07/mlb-clase-y-ortiz-son-declarados-culpables-en-el-juicio/3742485",
+   "https://eldia.com.do/fraude-sobornos-y-lavado-de-dinero-los-cargos-contra-emmanuel-clase/",
+   "https://elnacional.com.do/deportes/declaran-culpable-dominicano-emmanuel-clase-amanar-lanzamientos-mlb_588194.html",
+   "https://listindiario.com/el-deporte/beisbol/20261207/emmanuel-clase-luis-ortiz-son-hallados-culpables-caso-apuestas-deportivas_932933.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
