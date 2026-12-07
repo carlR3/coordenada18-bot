@@ -1,41 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-11-30T22:43:25+00:00",
-  "tema": "Banco Central mantiene la tasa de política monetaria en 5.50 % anual",
-  "titulo": "Banco Central mantiene en 5.50 % su tasa de política monetaria por cuarto mes consecutivo",
-  "urls": [
-   "https://noticiassin.com/economia/2026/11/30/republica-dominicana-mantiene-en-550-su-tasa-de-politica-monetaria-2179964/",
-   "https://acento.com.do/economia/bcrd-mantiene-en-5-50-la-tasa-de-politica-monetaria-en-noviembre-9799789.html",
-   "https://deultimominuto.com/economia/bcrd-tasa-politica-monetaria/",
-   "https://eldinero.com.do/390448/banco-central-mantiene-su-tasa-de-politica-monetaria-en-5-50-anual-9/",
-   "https://panorama.com.do/banco-central-mantiene-tasa-de-interes-en-5-50-y-peso-se-aprecia-3-6-en-noviembre/"
-  ],
-  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/11/el-bcrd-sube-la-tasa-de-politica-monetaria-a-550-anual-c212a9b0-focus-0-0-1200-675.webp",
-  "huella": "b39eb3f1747434a8",
-  "figuras": []
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-11-30T22:44:36+00:00",
-  "tema": "Selección de República Dominicana se enfrenta a Malí en el Mundial sub-17",
-  "titulo": "Selección dominicana se enfrenta este martes a Mali en los dieciseisavos del Mundial Sub-17 de Catar",
-  "urls": [
-   "https://elnacional.com.do/deportes/rd-choca-este-martes-con-mali-en-partido-vital-del-mundial-sub-17_587604.html",
-   "https://acento.com.do/deportes/dominicanos-ante-mali-este-martes-por-dieciseisavos-de-final-9799818.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/11/30/6b0de347398c2.webp",
-  "huella": "58586c67646c242c",
-  "figuras": []
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_img": true,
@@ -2542,6 +2506,73 @@
   "video": null,
   "carril_reel": "global",
   "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-07T23:35:21+00:00",
+  "tema": "Gobierno autoriza extradición a EE. UU. del hijo del exsenador Noé Sterling por narcotráfico",
+  "titulo": "Poder Ejecutivo autoriza extradición a Estados Unidos de Noé Martín Sterling Villalón por narcotráfico",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/07/poder-ejecutivo-autoriza-extradicion-de-noe-sterling-villalon/3742710",
+   "https://n.com.do/2026/12/07/abinader-autoriza-la-extradicion-de-noe-sterling-villalon-a-estados-unidos/",
+   "https://hoy.com.do/el-pais/ejecutivo-dispone-extradicion-dominicano-estados-unidos-cargos-narcotrafico_1111166.html",
+   "https://eldia.com.do/poder-ejecutivo-dispone-extradicion-de-noe-martin-sterling-villalon-a-ee-uu-por-cargos-de-narcotrafico/",
+   "https://elnacional.com.do/nacionales/abinader-firma-extradicion-hijo-exsenador-solicitado-narcotrafico_588203.html",
+   "https://cdn.com.do/nacionales/poder-ejecutivo-autoriza-extradicion-a-ee-uu-por-narcotrafico/",
+   "https://panorama.com.do/gobierno-autoriza-extradicion-de-dominicano-a-ee-uu-por-narcotrafico/",
+   "https://remolacha.net/2026/12/noe-martin-sterling-villalon-2/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/11/30/arrestan-a-excandidato-a-alcalde-de-barahona-solicitado-en-extradicion-79456844-focus-0-0-1200-675.jpg",
+  "huella": "57d3c6ac9b8f958d",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-07T23:36:18+00:00",
+  "tema": "Subastan la mítica chaqueta de Michael Jackson en 'Thriller' por US$13.3 millones",
+  "titulo": "Subastan la icónica chaqueta de Michael Jackson usada en Thriller por 13.3 millones de dólares",
+  "urls": [
+   "https://n.com.do/2026/12/07/chaqueta-de-michael-jackson-en-thriller-se-vende-por-us133-millones-en-subasta/",
+   "https://remolacha.net/2026/12/chaqueta-de-michael-jackson/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/descarga.webp",
+  "huella": "dcce8a8a8acccc33",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-07T23:46:27+00:00",
+  "tema": "Tigres del Licey nombran a Luis 'Pipe' Urueta como su nuevo dirigente",
+  "titulo": "Los Tigres del Licey designan al colombiano Luis Pipe Urueta como nuevo dirigente",
+  "urls": [
+   "https://www.diariolibre.com/deportes/beisbol/2026/12/07/lidom-licey-nombra-a-luis-pipe-urueta-como-su-dirigente/3742657",
+   "https://n.com.do/2026/12/07/licey-nombra-a-luis-pipe-urueta-como-su-dirigente/",
+   "https://hoy.com.do/deportes/gilbert-gomez-pipe-urueta-asi-gesto-cambio-mando-licey-72-horas_1111158.html",
+   "https://hoy.com.do/deportes/tigres-licey-oficializan-regreso-luis-pipe-urueta-nuevo-dirigente_1111151.html",
+   "https://hoy.com.do/deportes/despidieron-gilbert-gomez-exmanager-tigres-licey-audo-vicente-responde_1111168.html",
+   "https://hoy.com.do/deportes/licey-designa-wellington-cepeda-dirigente-interino-sustitucion-gilbert-gomez_1111004.html",
+   "https://eldia.com.do/licey-nombra-a-luis-pipe-urueta-como-su-dirigente/",
+   "https://elnacional.com.do/deportes/licey-contrata-manager-despidieron-aguilas-luis-pipe-urueta_588202.html",
+   "https://acento.com.do/deportes/luis-urueta-regresa-como-dirigente-de-los-tigres-del-licey-9804021.html",
+   "https://remolacha.net/2026/12/licey-luis-pipe-urueta/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
   "viral": 9
  }
 ]
