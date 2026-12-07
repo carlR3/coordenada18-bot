@@ -2597,5 +2597,58 @@
   "carril_reel": "global",
   "carril": "global",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-07T00:22:47+00:00",
+  "tema": "Aprehenden a dos hombres vinculados a doble homicidio en Galván, Bahoruco, con prueba balística",
+  "titulo": "La Policía arrestó a dos hombres acusados de un doble homicidio en Galván",
+  "urls": [
+   "https://n.com.do/2026/12/06/policia-arresta-dos-hombres-doble-homicidio-galvan-bahoruco/",
+   "https://elnuevodiario.com.do/policia-apresa-dos-hombres-por-doble-homicidio-en-galvan-vinculan-pistola-ocupada-al-caso/",
+   "https://eldia.com.do/prueba-balistica-vincula-arma-incautada-a-uno-de-los-detenidos-por-doble-homicidio-en-galvan/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Retratos-policiales-con-emblema-DICRIM.webp",
+  "huella": "ccc6e6c4ecacaccc",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-07T00:23:10+00:00",
+  "tema": "Autoferia Popular 2026 supera los 19,800 millones de pesos en solicitudes de préstamos",
+  "titulo": "Autoferia Popular recibe solicitudes por más de 19 mil millones de pesos",
+  "urls": [
+   "https://www.diariolibre.com/economia/consumo/2026/12/06/autoferia-popular-recibe-rd19800-mm-en-solicitudes-de-prestamos/3741615",
+   "https://eldia.com.do/autoferia-popular-2026-registra-rd19800-millones-en-solicitudes-de-financiamiento/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/AND07952-1200x675.webp",
+  "huella": "66c5974b68c4c484",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-07T00:29:51+00:00",
+  "tema": "República Dominicana donará cinco vehículos blindados para despliegue militar en Haití",
+  "titulo": "Gobierno dominicano donará cinco vehículos blindados a El Salvador para operaciones militares en Haití",
+  "urls": [
+   "https://hoy.com.do/el-pais/republica-dominicana-donara-vehiculos-blindados-despliegue-militar-haiti_1111019.html",
+   "https://listindiario.com/la-republica/20261206/vicepresidente-salvador-anuncia-rd-donara-5-vehiculos-blindados-trabajos-haiti_932829.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
