@@ -2611,5 +2611,60 @@
   "video": null,
   "carril": "dominicano",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-08T01:56:11+00:00",
+  "tema": "Donald Trump prevé un cambio político en Cuba en los próximos dos años",
+  "titulo": "Donald Trump pronostica un cambio político en Cuba antes de finalizar su mandato presidencial",
+  "urls": [
+   "https://elnuevodiario.com.do/trump-preve-un-cambio-politico-en-cuba-en-los-proximos-dos-anos/",
+   "https://noticiassin.com/mundo/2026/12/08/trump-preve-un-cambio-politico-en-cuba-en-dos-anos-2184371/",
+   "https://acento.com.do/internacional/trump-preve-cambio-politico-en-cuba-en-los-proximos-dos-anos-o-quiza-mucho-antes-9804057.html"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/11/Donald_Trump_EEUU-5.webp?resize=900%2C599&quality=80&ssl=1",
+  "huella": "0f1716a76d6e6969",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-08T01:58:43+00:00",
+  "tema": "Imputan a menores de 17 y 13 años por el asesinato de chef inmigrante en metro de Nueva York",
+  "titulo": "Acusan de asesinato a adolescente de 17 años por muerte de chef chino en Nueva York",
+  "urls": [
+   "https://n.com.do/2026/12/07/acusan-de-asesinato-a-adolescente-de-17-anos-por-muerte-de-chef-chino-en-metro-de-nueva-york/",
+   "https://remolacha.net/2026/12/liang-jie-cai-4/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/dims.apnews-8.webp",
+  "huella": "268b8badade36394",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-08T02:08:42+00:00",
+  "tema": "Donald Trump prevé un cambio político en Cuba en los próximos dos años",
+  "titulo": "Donald Trump prevé un cambio político en Cuba antes de que concluya su mandato",
+  "urls": [
+   "https://elnuevodiario.com.do/trump-preve-un-cambio-politico-en-cuba-en-los-proximos-dos-anos/",
+   "https://noticiassin.com/mundo/2026/12/08/trump-preve-un-cambio-politico-en-cuba-en-dos-anos-2184371/",
+   "https://acento.com.do/internacional/trump-preve-cambio-politico-en-cuba-en-los-proximos-dos-anos-o-quiza-mucho-antes-9804057.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8
  }
 ]
