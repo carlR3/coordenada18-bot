@@ -2574,5 +2574,42 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-08T00:36:56+00:00",
+  "tema": "Fiscalía pide 20 años de cárcel para Pumarol por crimen en Naco y psiquiatra advierte perfil homicida",
+  "titulo": "Ministerio Público pide 20 años de prisión para Jean André Pumarol por ataque en Naco",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/07/fiscalia-pide-20-anos-de-carcel-para-pumarol-por-ataque-mortal-en-naco/3742602",
+   "https://hoy.com.do/el-pais/juicio-jean-andre-pumarol-entra-etapa-final-ultimos-tres-testigos_1111110.html",
+   "https://cdn.com.do/nacionales/psiquiatra-forense-advierte-del-riesgo-que-representa-jean-pumarol/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/06/22/6a395e7e34282.r_d.1334-606-0.jpeg",
+  "huella": "a214367757737232",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-08T00:37:21+00:00",
+  "tema": "Embajadora de EE. UU. sostiene reunión con Guido Gómez Mazara en Indotel tras roce por Viettel",
+  "titulo": "Embajadora de EE. UU. y Guido Gómez Mazara se reúnen tras desacuerdo por Viettel",
+  "urls": [
+   "https://elnacional.com.do/nacionales/nuevo-capitulo-embajadora-ee-uu-visita-guido-gomez-mazara-roce-viettel_588177.html",
+   "https://listindiario.com/la-republica/20261207/embajadora-eeuu-reune-guido-gomez-mazara-instalaciones-indotel_932927.html",
+   "https://almomento.net/embajadora-eu-y-guido-gomez-se-reunen-tras-polemica-viettel/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/12/07/6b16e852a8ee2.r_d.156-275-0.jpeg",
+  "huella": "8787919d9ddd8dad",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8
  }
 ]
