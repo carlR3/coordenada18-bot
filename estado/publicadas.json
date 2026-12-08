@@ -4,57 +4,6 @@
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
-  "fecha": "2026-12-01T15:50:48+00:00",
-  "tema": "El Ministerio de Turismo informa que el turismo inmobiliario en la República Dominicana supera los 11,000 millones de dólares en inversión y genera más de 34,000 empleos directos.",
-  "titulo": "El turismo inmobiliario supera los 11 mil millones de dólares en inversiones y genera 34 mil empleos en el país",
-  "urls": [
-   "https://eldinero.com.do/390498/turismo-inmobiliario-supera-los-us11000-millones-en-inversion-y-genera-mas-de-34000-empleos-directos-en-rd/",
-   "https://panorama.com.do/turismo-inmobiliario-genera-us11000-millones-en-inversion-y-mas-de-34000-empleos-directos/"
-  ],
-  "foto": "https://media.eldinero.com.do/wp-content/uploads/2026/12/01105255/Andres-Marranzini-Grullon-presidente-de-ADETI.jpg",
-  "huella": "f38bcc969733332f",
-  "figuras": [
-   "c1"
-  ],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-01T15:53:19+00:00",
-  "tema": "Entrenadores de béisbol alertan que un posible draft internacional de la MLB reduciría drásticamente la firma de prospectos dominicanos.",
-  "titulo": "Entrenadores advierten que draft de MLB reduciría drásticamente las firmas de prospectos dominicanos",
-  "urls": [
-   "https://elnuevodiario.com.do/entrenadores-alertan-draft-de-mlb-reduciria-drasticamente-firmas-de-peloteros-dominicanos/",
-   "https://eldia.com.do/entrenadores-advierten-que-draft-de-mlb-reduciria-de-unas-500-a-entre-150-y-170-las-firmas-de-dominicanos/",
-   "https://noticiassin.com/deportes/mas-deportes/2026/12/01/draft-internacional-de-mlb-reduciria-firmas-de-prospectos-dominicanos-2180345/"
-  ],
-  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/07/Mivhed-entrego-el-estadio-de-beisbol-numero-3-del-Centro-Olimpico-JPD-Foto-Fuente-Externa-4.jpeg?resize=1200%2C854&ssl=1",
-  "huella": "bf47010307030101",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-01T15:56:52+00:00",
-  "tema": "El expelotero Fernando Tatis Jr. debuta este martes con las Estrellas Orientales frente a los Tigres del Licey en la pelota invernal dominicana.",
-  "titulo": "Fernando Tatis Jr. debuta este martes con las Estrellas Orientales frente al Licey",
-  "urls": [
-   "https://acento.com.do/deportes/llego-diciembre-y-la-pelota-sigue-estrellas-visitan-al-licey-aguilas-reciben-a-gigantes-y-escogido-enfrenta-a-toros-9800102.html",
-   "https://acento.com.do/deportes/fernando-tatis-jr-debuta-hoy-con-las-estrellas-orientales-ante-el-licey-jugara-en-el-campocorto-y-bateara-segundo-9800087.html",
-   "https://deultimominuto.com/deportes/beisbol/fernando-tatis-jr-campo-corto2/"
-  ],
-  "figuras": [],
-  "video": "https://www.tiktok.com/@mlbavengers1/video/7712990578413227285"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
   "fecha": "2026-12-01T18:26:58+00:00",
   "tema": "La República Dominicana clasifica invicta a la Copa Mundial de Baloncesto FIBA tras vencer a Chile",
   "titulo": "La selección dominicana de baloncesto vence a Chile y consigue su pase al Mundial Catar 2027",
@@ -2724,5 +2673,70 @@
   "carril_reel": "dominicano",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-08T18:30:02+00:00",
+  "tema": "Falla técnica en el Metro de Santo Domingo",
+  "titulo": "Metro de Santo Domingo restablece servicio tras falla en el sistema de cambiavías",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/ciudad/2026/12/08/suspension-del-servicio-del-metro-santo-domingo-por-averia-tecnica/3743446",
+   "https://n.com.do/2026/12/08/estacion-pena-batlle-y-juan-bosch-de-la-linea-1-del-metro-estan-fuera-de-servicio-ante-incidencia-tecnica/",
+   "https://hoy.com.do/el-pais/puedes-abordar-metro-restablece-servicio-dos-estaciones-linea-1_1111240.html",
+   "https://hoy.com.do/el-pais/hay-carros-hay-motores-odisea-pasajeros-falla-metro_1111234.html",
+   "https://acento.com.do/actualidad/restablecen-circulacion-de-trenes-en-la-linea-1-del-metro-de-santo-domingo-9804434.html",
+   "https://remolacha.net/2026/12/resuelven-maco-en-el-metro-de-santo-domingo/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Pena-Battle.webp",
+  "huella": "32638564d2d1c514",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-08T18:32:21+00:00",
+  "tema": "Operativo Navidad Segura 2026 con 23 mil agentes",
+  "titulo": "Gobierno despliega más de 23,000 agentes en operativo preventivo para las festividades navideñas",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/sucesos/2026/12/08/despliegue-policial-para-navidad-segura-2026/3743426",
+   "https://n.com.do/2026/12/08/defensa-civil-santiago-operativo-navidad-2026/",
+   "https://n.com.do/2026/12/08/mas-de-19000-agentes-policiales-formaran-parte-del-operativo-preventivo-navidad-segura-cercana-a-la-gente-2026/",
+   "https://eldia.com.do/gobierno-pone-en-marcha-operativo-navidad-segura-2026-con-mas-de-23-mil-agentes-en-las-calles/",
+   "https://acento.com.do/actualidad/gobierno-despliega-mas-de-23-mil-policias-y-militares-por-navidad-9804396.html",
+   "https://almomento.net/autoridades-ponen-en-marcha-operativo-navidad-segura-2026/",
+   "https://remolacha.net/2026/12/policias-navidad-segura-2026/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/08/despliegue-policial-para-navidad-segura-2026-b4f6ed30-focus-0-0-1200-675.jpg",
+  "huella": "92b31387a9e82d29",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-08T18:40:03+00:00",
+  "tema": "Operativo Navidad Segura 2026 con 23 mil agentes",
+  "titulo": "Gobierno lanza operativo navideño con más de 23 mil policías y militares en las calles",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/sucesos/2026/12/08/despliegue-policial-para-navidad-segura-2026/3743426",
+   "https://n.com.do/2026/12/08/defensa-civil-santiago-operativo-navidad-2026/",
+   "https://n.com.do/2026/12/08/mas-de-19000-agentes-policiales-formaran-parte-del-operativo-preventivo-navidad-segura-cercana-a-la-gente-2026/",
+   "https://eldia.com.do/gobierno-pone-en-marcha-operativo-navidad-segura-2026-con-mas-de-23-mil-agentes-en-las-calles/",
+   "https://acento.com.do/actualidad/gobierno-despliega-mas-de-23-mil-policias-y-militares-por-navidad-9804396.html",
+   "https://almomento.net/autoridades-ponen-en-marcha-operativo-navidad-segura-2026/",
+   "https://remolacha.net/2026/12/policias-navidad-segura-2026/"
+  ],
+  "figuras": [],
+  "video": "https://n.com.do/2026/12/08/defensa-civil-santiago-operativo-navidad-2026/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7
  }
 ]
