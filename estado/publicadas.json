@@ -2666,5 +2666,63 @@
   "carril_reel": "global",
   "carril": "global",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-08T14:48:15+00:00",
+  "tema": "Vicepresidenta Raquel Peña y ministro David Collado inauguran operaciones de cruceros en La Romana",
+  "titulo": "La Romana inicia operaciones del crucero MSC Ópera como puerto madre con proyección de tres millones de cruceristas",
+  "urls": [
+   "https://elnuevodiario.com.do/cavaalta-abre-sus-puertas-en-casa-de-campo-la-romana/",
+   "https://cdn.com.do/estilos-de-vida/propeep-enciende-la-navidad-en-el-parque-duarte-de-la-romana/",
+   "https://presidencia.gob.do/noticias/vicepresidenta-raquel-pena-y-ministro-david-collado-inauguran-operaciones-msc-cruceros-en"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Fotografia-Principal-Javier-Sanchez-Servando-Sanchez-Jose-Antonio-Alvarez-y-Jose-Antonio-Alvarez-hijo-1.jpeg?resize=1200%2C1200&quality=100&ssl=1",
+  "huella": "c15324a4b5b5b4ce",
+  "figuras": [
+   "c1"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "fecha": "2026-12-08T14:49:43+00:00",
+  "tema": "Haití arranca operativo para blindar su frontera con República Dominicana",
+  "titulo": "Haití inicia operativo con empresa de EE. UU. para vigilar la frontera con República Dominicana",
+  "urls": [
+   "https://eldia.com.do/migracion-detiene-a-mas-de-10-mil-extranjeros-indocumentados-en-ocho-dias/",
+   "https://almomento.net/empresa-de-ee-uu-vigilara-frontera-haiti-r-dominicana/",
+   "https://remolacha.net/2026/12/haiti-arranca-operativo-para-blindar-su-frontera-con-rd/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/nnn-1200x675.webp",
+  "huella": "c666a4b3b1a0a4a4",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 10
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-08T14:58:51+00:00",
+  "tema": "Bad Bunny es elegido 'Icono del Año 2026' por la revista TIME",
+  "titulo": "La revista TIME elige al cantante Bad Bunny como su Icono del Año 2026",
+  "urls": [
+   "https://n.com.do/2026/12/08/bad-bunny-icono-del-ano-2026-revista-time/",
+   "https://deultimominuto.com/entretenimiento/bad-bunny-16-2/",
+   "https://remolacha.net/2026/12/bad-bunny-time-2/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
