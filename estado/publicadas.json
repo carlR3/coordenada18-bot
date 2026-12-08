@@ -2710,5 +2710,61 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-08T22:34:57+00:00",
+  "tema": "Avanzada de bandas armadas en Carrefour provoca desplazamientos masivos en Haití",
+  "titulo": "Resistencia armada de pandillas en Carrefour provoca desplazamiento masivo de miles en Haití",
+  "urls": [
+   "https://elnuevodiario.com.do/la-resistencia-armada-de-las-bandas-en-la-localidad-de-carrefour-abre-otra-crisis-en-haiti/",
+   "https://noticiassin.com/mundo/haiti/2026/12/08/bandas-armadas-provocan-desplazamiento-masivo-en-carrefour-haiti-2185046/",
+   "https://almomento.net/pandillas-armadas-en-haiti-mantienen-pais-sumido-en-crisis/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/8634f5f890305621d61e20e71eff358f8a1fe33ew.jpg?resize=1200%2C1200&quality=100&ssl=1",
+  "huella": "446c9c9a93a4876b",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-08T22:37:32+00:00",
+  "tema": "Embajada de EE. UU. tramitó casi 300 mil visas a dominicanos durante 2026",
+  "titulo": "Embajada de Estados Unidos tramitó casi 300 mil visas de no inmigrante en 2026",
+  "urls": [
+   "https://n.com.do/2026/12/08/embajada-de-estados-unidos-en-rd-tramito-casi-300-mil-visas-de-no-inmigrante-en-2026/",
+   "https://listindiario.com/economia/bolsillo/20261208/campos-afirma-legacion-estadounidense-tramitado-300-000-visas-inmigrantes-ciudadanos-dominicanos_933072.html"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Mujer-dando-un-discurso-oficial.webp",
+  "huella": "b3b333232797cf8f",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-08T22:41:14+00:00",
+  "tema": "Gobierno anuncia plan de financiamiento para instalar paneles solares en colmados",
+  "titulo": "Gobierno anuncia plan de financiamiento para paneles solares en los colmados del país",
+  "urls": [
+   "https://www.diariolibre.com/economia/energia/2026/12/08/luis-abinader-plantea-financiamiento-de-paneles-solares-a-colmados/3743428",
+   "https://acento.com.do/economia/abinader-anuncia-financiamiento-para-instalar-paneles-solares-y-baterias-en-colmados-9804492.html",
+   "https://deultimominuto.com/economia/gobierno-apoya-a-colmados/",
+   "https://eldinero.com.do/391217/presidente-de-la-cndu-destaca-respaldo-de-abinader-al-comercio-detallista-y-su-aporte-a-la-estabilidad-de-precios/"
+  ],
+  "figuras": [],
+  "video": "https://deultimominuto.com/economia/gobierno-apoya-a-colmados/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 6
  }
 ]
