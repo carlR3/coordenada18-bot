@@ -2734,5 +2734,66 @@
   "video": null,
   "carril": "global",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-09T01:57:15+00:00",
+  "tema": "Bad Bunny arremete contra la Casa Blanca y operativos de ICE",
+  "titulo": "Bad Bunny arremete contra la Casa Blanca por usar su tema en campaña sobre deportaciones",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/farandula/bad-bunny-casa-blanca-show-comedia-mundo-rie_588307.html",
+   "https://cdn.com.do/en-desarrollo/bad-bunny-critica-a-la-casa-blanca-por-usar-su-musica-en-videos-de-deportaciones/",
+   "https://remolacha.net/2026/12/bad-bunny-quillao-con-la-migra/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/08/17/6a83586746cee.jpeg",
+  "huella": "b1cbcbcf97938f4f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-09T01:58:02+00:00",
+  "tema": "OEA advierte que Haití no puede celebrar elecciones por crisis de pandillas",
+  "titulo": "La OEA advierte que Haití no podrá celebrar elecciones si la violencia no disminuye para marzo",
+  "urls": [
+   "https://www.diariolibre.com/mundo/estados-unidos/2026/12/08/haiti-en-busca-de-celebrar-elecciones-pero-debe-mejorar-seguridad/3743762",
+   "https://eldia.com.do/la-oea-considera-dificil-que-haiti-celebre-elecciones-en-marzo-si-no-mejora-la-seguridad/",
+   "https://elnacional.com.do/mundo/elecciones-haiti-estan-veremos-oea-dice-marzo-sigue-inseguridad-habria-comicios_588316.html",
+   "https://listindiario.com/las-mundiales/haiti/20261208/oea-considera-dificil-haiti-celebre-elecciones-marzo_933129.html",
+   "https://panorama.com.do/la-oea-considera-dificil-que-haiti-celebre-elecciones-en-marzo-si-no-mejora-la-seguridad/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/08/6b18b29b6ffa3.jpeg",
+  "huella": "9294d5d935978c24",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-09T02:03:28+00:00",
+  "tema": "Aníbal Bravo aclara su estado tras alarma de salud: 'Hay Comandante para rato'",
+  "titulo": "Merenguero Aníbal Bravo aclara que está hospitalizado pero en condición de salud estable",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/08/anibal-bravo-se-encuentra-hospitalizado-pero-su-salud-es-estable/3743828",
+   "https://hoy.com.do/vivir/alegria/anibal-bravo-comandante-permanece-hospitalizado-da-detalles-sobre-salud_1111300.html",
+   "https://elnacional.com.do/fama-y-vida/anibal-bravo-aclara-su-estado-de-salud-tras-pedirse-oraciones_588313.html",
+   "https://deultimominuto.com/entretenimiento/anibal-bravo-hospitalizado/",
+   "https://remolacha.net/2026/12/anibal-bravo-hospital/"
+  ],
+  "figuras": [],
+  "video": "https://www.instagram.com/reel/Dgs6Ev4gmfa/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7
  }
 ]
