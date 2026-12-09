@@ -3,56 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-02T20:46:15+00:00",
-  "tema": "Aumento del consumo con tarjetas durante el Black Friday en noviembre",
-  "titulo": "Consumo con tarjetas alcanza RD$109,587 millones en noviembre impulsado por el Black Friday",
-  "urls": [
-   "https://n.com.do/2026/12/02/black-friday-consumo-tarjetas-republica-dominicana-2026/",
-   "https://hoy.com.do/economia/black-friday-dinamiza-consumo-tarjetas-noviembre-informa-bcrd_1110669.html",
-   "https://eldia.com.do/black-friday-dinamiza-el-consumo-con-tarjetas-en-establecimientos-comerciales-informa-banco-central/",
-   "https://eldinero.com.do/390660/banco-central-informa-que-el-black-friday-dinamiza-el-consumo-con-tarjetas-en-establecimientos-comerciales-en-noviembre/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/11/27/6b09932ed7ec2.r_d.2500-1666-2400.jpeg",
-  "huella": "d19190343574dd1a",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-02T20:46:44+00:00",
-  "tema": "Indotel y Promipyme entregan millones en créditos y anuncian becas en Villa Duarte",
-  "titulo": "Indotel y Promipyme entregan 233 millones de pesos en créditos y mil becas en Villa Duarte",
-  "urls": [
-   "https://eldinero.com.do/390703/indotel-y-promipyme-entregan-rd233-millones-en-creditos-y-anuncian-mil-becas-en-villa-duarte/",
-   "https://presidencia.gob.do/noticias/indotel-y-promipyme-anuncian-mil-becas-y-entregan-rd-233-millones-en-creditos"
-  ],
-  "foto": "https://media.eldinero.com.do/wp-content/uploads/2026/12/02163305/Guido-Gomez-Mazara-y-Fabricio-Gomez-Mazara-junto-a-autoridades-locales-entregando-creditos-a-emprendedores.jpeg",
-  "huella": "ce8ebab0a286929e",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-02T20:51:15+00:00",
-  "tema": "Aumento del consumo con tarjetas durante el Black Friday en noviembre",
-  "titulo": "Consumo con tarjetas alcanzó los 109,587 millones de pesos durante el pasado mes de noviembre",
-  "urls": [
-   "https://n.com.do/2026/12/02/black-friday-consumo-tarjetas-republica-dominicana-2026/",
-   "https://hoy.com.do/economia/black-friday-dinamiza-consumo-tarjetas-noviembre-informa-bcrd_1110669.html",
-   "https://eldia.com.do/black-friday-dinamiza-el-consumo-con-tarjetas-en-establecimientos-comerciales-informa-banco-central/",
-   "https://eldinero.com.do/390660/banco-central-informa-que-el-black-friday-dinamiza-el-consumo-con-tarjetas-en-establecimientos-comerciales-en-noviembre/"
-  ],
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-02T23:24:50+00:00",
   "tema": "Port Samaná recibe su segundo crucero de la temporada superando los 5,500 pasajeros",
@@ -2903,6 +2853,62 @@
   "carril_reel": "dominicano",
   "carril": "ambos",
   "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-09T22:45:21+00:00",
+  "tema": "Marco Rubio tilda de 'ingrato' a Zelenski por cuestionar el apoyo de Estados Unidos",
+  "titulo": "Marco Rubio tilda de ingrato a Zelenski tras cuestionar el apoyo de Estados Unidos",
+  "urls": [
+   "https://n.com.do/2026/12/09/marco-rubio-tilda-de-ingrato-a-zelenski-por-cuestionar-apoyo-de-estados-unidos/",
+   "https://almomento.net/rubio-califica-de-ingrata-critica-zelenski-a-trump-por-la-guerra/",
+   "https://almomento.net/eeuu-rubio-acusa-a-zelenski-de-comportarse-como-un-ingrato/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/dims.apnews-11.webp",
+  "huella": "cfd79f9b9fcbd3db",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-09T22:47:26+00:00",
+  "tema": "Voraz incendio consume almacén de cosméticos en Villa Consuelo",
+  "titulo": "Al menos 16 unidades de bomberos combaten incendio en Villa Consuelo",
+  "urls": [
+   "https://listindiario.com/la-republica/20261209/reportan-incendio-almacen-villa-consuelo_933185.html",
+   "https://acento.com.do/actualidad/incendio-afecta-almacen-de-productos-cosmeticos-en-villa-consuelo-9805204.html"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/09/6b199ce021f38.jpeg",
+  "huella": "3430313323a77533",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-09T22:52:44+00:00",
+  "tema": "Atentado a tiros presuntamente dirigido al abogado Abelardo De La Espriella deja una víctima fatal en Colombia",
+  "titulo": "Abelardo de la Espriella denuncia atentado con dron en Pasto que deja un muerto",
+  "urls": [
+   "https://almomento.net/colombia-de-la-espriella-denuncia-atentado-en-su-contra/",
+   "https://panorama.com.do/muere-una-mujer-en-un-ataque-que-presuntamente-tenia-como-objetivo-a-abelardo-de-la-espriella/"
+  ],
+  "figuras": [],
+  "video": "https://www.tiktok.com/@revistasemana/video/7717404939689004309",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 7,
   "tipo": "otro"
  }
 ]
