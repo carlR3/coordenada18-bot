@@ -3,54 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-02T15:46:32+00:00",
-  "tema": "El AILA y las operaciones aéreas operan con normalidad tras superar la falla en el sistema TopSky",
-  "titulo": "El IDAC restablece el tránsito aéreo tras una falla técnica que afectó 16 vuelos",
-  "urls": [
-   "https://listindiario.com/la-republica/gobierno/20261201/idac-restablece-transito-aereo-luego-falla-sistema-topsky_932293.html",
-   "https://noticiassin.com/pais/nacional/2026/12/02/restablecen-operaciones-aereas-en-el-aila-tras-falla-de-control-aereo-2180972/",
-   "https://deultimominuto.com/nacionales/aila-opera-con-normalidad/",
-   "https://presidencia.gob.do/noticias/el-idac-restablece-transito-aereo-luego-de-falla-en-el-sistema-topsky-que-tuvo-una"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2020/08/02/6431296a866e8.jpeg",
-  "huella": "d6d19636138eb6b6",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-02T15:48:32+00:00",
-  "tema": "Bad Bunny repite como el artista más escuchado del mundo en Spotify en 2026",
-  "titulo": "Bad Bunny vuelve a ser el artista más escuchado del mundo en Spotify este 2026",
-  "urls": [
-   "https://eldia.com.do/bad-bunny-volvio-a-ser-el-artista-mas-escuchado-en-2026-en-el-mundo-en-spotify/",
-   "https://listindiario.com/entretenimiento/musica/20261202/bad-bunny-repite-artista-numero-1-mundo-spotify-quinta-vez_932336.html"
-  ],
-  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/02/21/6999f65e21c7f.r_d.865-621-0.jpeg",
-  "huella": "ca4eec2e4e4e0f8f",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-02T15:50:11+00:00",
-  "tema": "Nelfa Núñez y Sophía Sanabria conducirán la alfombra roja de Premios Soberano 2027",
-  "titulo": "Nelfa Núñez y Sophía Sanabria conducirán la alfombra roja de Premios Soberano 2027",
-  "urls": [
-   "https://n.com.do/2026/12/02/nelfa-nunez-y-sophia-sanabria-las-dos-caras-que-conduciran-la-alfombra-roja-de-premios-soberano-2027/",
-   "https://cdn.com.do/entretenimiento/nelfa-nunez-debuta-y-sophia-sanabria-repite-en-premios-soberano-2027/"
-  ],
-  "figuras": [],
-  "video": "https://cdn.com.do/entretenimiento/nelfa-nunez-debuta-y-sophia-sanabria-repite-en-premios-soberano-2027/"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-02T18:32:08+00:00",
   "tema": "Inauguración de unidad de salud mental para niños y adolescentes en el hospital José Manuel Rodríguez",
@@ -2861,6 +2813,45 @@
   "video": null,
   "carril_reel": "global",
   "carril": "global",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-09T17:12:56+00:00",
+  "tema": "MICM y CECCOM destruyen mercancías ilegales valoradas en cientos de millones de pesos",
+  "titulo": "Autoridades destruyen 52.7 millones de productos ilícitos valorados en cientos de millones de pesos",
+  "urls": [
+   "https://elnuevodiario.com.do/micm-y-ceccom-destruyen-mercancias-ilegales-valoradas-en-mas-de-rd656-6-millones/",
+   "https://noticiassin.com/pais/nacional/2026/12/09/micm-y-ceccom-destruyen-52-7-millones-de-productos-ilicitos-2185441/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Autoridades-presentes-durante-la-destruccion-de-la-mercancia.jpeg?resize=1200%2C854&quality=100&ssl=1",
+  "huella": "8db24d5bdd9d654f",
+  "figuras": [
+   "c3"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-09T17:14:45+00:00",
+  "tema": "Multitud se aglomera en Palacio de Justicia exigiendo libertad del urbano Lil Naay en Operación Criptox",
+  "titulo": "Aumentan la seguridad en el Palacio de Justicia por protestas de seguidores del urbano Lil Naay",
+  "urls": [
+   "https://hoy.com.do/el-pais/free-lil-naay-multitud-pide-liberacion-artista-imputado-caso-criptox_1111365.html",
+   "https://hoy.com.do/el-pais/aplazaron-coercion-lil-naay-otros-implicados-criptox_1110982.html",
+   "https://listindiario.com/la-republica/20261209/aumentan-seguridad-palacio-justicia-aglomeracion-fans-apoyo-lil-naa-huan62_933160.html",
+   "https://acento.com.do/actualidad/bajo-fuerte-custodia-trasladan-a-imputados-de-la-operacion-criptox-para-conocer-medida-de-coercion-9804996.html",
+   "https://acento.com.do/actualidad/manifestantes-exigen-libertad-para-imputados-en-operacion-criptox-frente-al-palacio-de-justicia-9804952.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/09/6b19736221986.jpeg",
+  "huella": "329b1b928765efcc",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
   "viral": 9
  }
 ]
