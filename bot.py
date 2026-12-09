@@ -966,8 +966,14 @@ Reel (un video de 15 a 20 segundos que tiene que atrapar en el primer segundo):
 - "busqueda_video": de 3 a 6 palabras para encontrar un video de este hecho en TikTok o X (nombres propios y lugar, sin fechas ni signos).
 - Las mismas reglas legales de arriba.
 
+Texto para grupos de Facebook ("grupos"):
+- Un texto aparte para acompañar la publicación cuando se comparte en grupos de Facebook: entre 35 y 40 palabras exactas, en un solo párrafo.
+- Cuenta la noticia con otras palabras: no repitas oraciones ni frases del pie ni del título (los grupos bloquean el texto repetido). Mismos hechos, otra redacción.
+- Sin hashtags, sin emojis, sin enlaces, sin preguntas ni llamados a comentar, y sin mencionar a Coordenada 18.
+- Las mismas reglas legales de arriba.
+
 Responde solo con JSON con esta forma:
-{"categoria": "...", "titulo": "...", "alerta": false, "urgente": false, "pie": "párrafo 1\\n\\npárrafo 2", "hashtags": ["#...", "#..."], "guion": "...", "gancho": "...", "cifra": {"valor": "...", "texto": "..."}, "claves": ["..."], "fuerza": 7, "tema": "...", "busqueda_video": "..."}"""
+{"categoria": "...", "titulo": "...", "alerta": false, "urgente": false, "pie": "párrafo 1\\n\\npárrafo 2", "hashtags": ["#...", "#..."], "guion": "...", "gancho": "...", "cifra": {"valor": "...", "texto": "..."}, "claves": ["..."], "fuerza": 7, "tema": "...", "busqueda_video": "...", "grupos": "..."}"""
 
 
 def redactar(noticia, articulos):
@@ -1014,7 +1020,10 @@ def redactar(noticia, articulos):
         fuerza = 5
     tema = sin_tildes(str(d.get("tema") or "otro").strip().lower()).replace(" ", "_")
     busqueda_video = " ".join(re.sub(r"[^\w\s]", " ", str(d.get("busqueda_video") or "")).split()[:6])
+    pie_limpio = re.sub(r"</?a\b[^>]*>", "", pie, flags=re.I)
+    grupos = texto_para_grupos(str(d.get("grupos") or ""), pie_limpio, re.sub(r"</?a>", "", titulo, flags=re.I))
     return {
+        "grupos": grupos,
         "guion": guion,
         "gancho": gancho,
         "cifra": cifra,
@@ -1031,6 +1040,83 @@ def redactar(noticia, articulos):
         "pie": ajustar_pie(re.sub(r"</?a\b[^>]*>", "", pie, flags=re.I),
                            " ".join(etiquetas[:5])),  # Instagram ya no deja más de 5 hashtags
     }
+
+
+# ----------------------------------------------------------------------------- texto para grupos de Facebook
+#
+# Hay grupos que bloquean solas las publicaciones compartidas con menos de 35 palabras, y no deja
+# repetir el texto de la noticia tal cual. Cada noticia trae aparte un texto de 35 a 40 palabras,
+# con otra redacción, para pegarlo al compartir.
+
+GRUPOS_MIN, GRUPOS_MAX = 35, 40
+
+
+def contar_palabras(texto):
+    return len(re.findall(r"[0-9A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+(?:[.,'’-][0-9A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)*", texto))
+
+
+def _repite_frases(texto, pie, titulo, n=6):
+    """True si el texto copia 6 palabras seguidas del pie o del título."""
+    def trozos(t):
+        p = sin_tildes(t.lower())
+        p = re.findall(r"\w+", p)
+        return {" ".join(p[i:i + n]) for i in range(len(p) - n + 1)}
+    return bool(trozos(texto) & (trozos(pie) | trozos(titulo)))
+
+
+def _limpiar_grupos(t):
+    t = re.sub(r"</?[a-zA-Z][^>]*>", "", t)
+    t = re.sub(r"#\w+|https?://\S+|[\U0001F300-\U0001FAFF\u2600-\u27BF]", "", t)
+    return " ".join(t.split()).strip()
+
+
+def texto_para_grupos(propuesta, pie, titulo):
+    """Deja el texto entre 35 y 40 palabras y sin frases copiadas del pie; si no cumple, se lo pide de nuevo a Gemini."""
+    texto = _limpiar_grupos(propuesta)
+    for intento in range(3):
+        n = contar_palabras(texto)
+        if GRUPOS_MIN <= n <= GRUPOS_MAX and not _repite_frases(texto, pie, titulo):
+            return texto
+        try:
+            d = como_objeto(gemini(
+                f"Noticia:\n{titulo}\n\n{pie}\n\n"
+                + (f"Este texto no sirve ({n} palabras"
+                   + (", y copia frases de la noticia" if texto and _repite_frases(texto, pie, titulo) else "")
+                   + f"):\n{texto}\n\n" if texto else "")
+                + f"Escribe un texto de entre {GRUPOS_MIN} y {GRUPOS_MAX} palabras (cuéntalas) para compartir esta "
+                  "noticia en grupos de Facebook. Un solo párrafo, con otras palabras: no repitas frases del título ni "
+                  "del texto de la noticia. Mismos hechos, tono neutral de noticiero, presunción de inocencia. Sin "
+                  "hashtags, sin emojis, sin enlaces, sin preguntas ni llamados a comentar. "
+                  'Responde solo con JSON: {"grupos": "..."}',
+                temperatura=0.7, rapido=True))
+            texto = _limpiar_grupos(str(d.get("grupos") or ""))
+        except Exception as e:  # noqa: BLE001
+            log(f"  texto para grupos: {e}")
+            break
+    if contar_palabras(texto) > GRUPOS_MAX:  # se corta al final de una oración o de una coma, sin bajar de 35
+        trozos, corto = re.split(r"(?<=[.!?,;])\s+", texto), ""
+        for tr in trozos:
+            if contar_palabras((corto + " " + tr).strip()) > GRUPOS_MAX:
+                break
+            corto = (corto + " " + tr).strip()
+        if contar_palabras(corto) >= GRUPOS_MIN:
+            texto = corto.rstrip(",;") + ("" if corto.endswith((".", "!", "?")) else ".")
+    return texto if contar_palabras(texto) >= 20 else ""
+
+
+def enviar_texto_grupos(cid, nota, responder_a=None):
+    """Manda el texto para grupos en su propio mensaje, en bloque para copiarlo de un toque."""
+    t = nota.get("grupos") or ""
+    if not t:
+        return
+    datos = {"chat_id": cid, "parse_mode": "HTML", "disable_web_page_preview": True,
+             "text": f"👥 Texto para grupos de Facebook ({contar_palabras(t)} palabras):\n<code>{html.escape(t)}</code>"}
+    if responder_a:
+        datos["reply_to_message_id"] = responder_a
+    try:
+        tg("sendMessage", data=datos)
+    except Exception as e:  # noqa: BLE001
+        log(f"  no se pudo mandar el texto para grupos: {e}")
 
 
 LIMITE_PIE = 1024  # Telegram no acepta más en el texto de una foto o un video
@@ -1309,6 +1395,7 @@ def publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril="
                    f"Se habría publicado en: {' y '.join(sorted(redes | ({'tiktok'} if 'instagram' in redes else set()))).title()} "
                    f"(carril {carril_noticia}, {noticia.get('viral', '?')}/10: {noticia.get('porque', '')})"
                    + aviso_video(nota))
+        enviar_texto_grupos(cid, nota, enviado["message_id"])
         return
     lineas, info = [], {}
     if meta_activo() and not APROBAR:
@@ -1344,6 +1431,7 @@ def publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril="
             else:
                 lineas.append(f"⏸️ Reel en TikTok: ya salieron {LIMITE_TIKTOK} en 24 horas, que es lo más que deja.")
     _responder(cid, enviado["message_id"], "\n".join(lineas) + aviso_video(nota))
+    enviar_texto_grupos(cid, nota, enviado["message_id"])
     REEL_EN_RONDA[0] += 1
     historial.append({
         "reel": True, **info,
@@ -1407,6 +1495,7 @@ def enviar(cid, nota, n, ruta_img, ruta_video=None, dur=0):
     tg("sendMessage", data={"chat_id": cid, "parse_mode": "HTML", "disable_web_page_preview": True,
                             "text": f"🗞️ Noticia {n} · {nota['categoria']}\n<code>{html.escape(nota['titulo_limpio'])}</code>"
                                     + enlaces_video(nota)})
+    enviar_texto_grupos(cid, nota)
     if botones:
         pendientes = _leer_json(PENDIENTES, [])
         ahora = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
