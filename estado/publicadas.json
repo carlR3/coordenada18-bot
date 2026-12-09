@@ -2795,5 +2795,63 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-09T03:57:27+00:00",
+  "tema": "Yeni Berenice cuestiona sentencia de desindexación",
+  "titulo": "Yeni Berenice rechaza sentencia que ordena a medios desindexar informaciones",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/08/berenice-cuestiona-sentencia-que-ordena-a-medios-desindexar-noticias/3743822",
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/08/diario-libre-recurre-ante-el-tc-por-sentencia-de-noticias/3743745",
+   "https://n.com.do/2026/12/08/yeni-berenice-rechaza-sentencia-que-ordena-a-medios-retirar-publicaciones-sobre-caso-penal/",
+   "https://elnuevodiario.com.do/yeni-berenice-la-prensa-no-tiene-que-borrar-una-noticia-que-ha-sido-producida-con-veracidad/",
+   "https://hoy.com.do/el-pais/ministerio-publico-recurrira-fallo-obliga-medios-desindexar-informaciones-buscadores_1111294.html"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/07/COLLAGE-5-1.png",
+  "huella": "491414d8d0f4e4b5",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-09T03:57:57+00:00",
+  "tema": "Alerta por riesgos cardíacos en Navidad",
+  "titulo": "Advierten que exceso de alcohol y fiestas pueden causar el síndrome del corazón festivo",
+  "urls": [
+   "https://n.com.do/2026/12/08/advierten-sobre-riesgos-cardiacos-por-consumo-excesivo-de-alcohol-durante-las-fiestas/",
+   "https://hoy.com.do/vivir/salud/alcohol-comidas-abundantes-poco-sueno-habitos-fiestas-navidenas-afectar-corazon_1111269.html",
+   "https://almomento.net/alertan-sobre-riesgos-cardiacos-por-exceso-de-alcohol-en-fiestas/",
+   "https://remolacha.net/2026/12/romo-navidad/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2019/12/Infarto.jpg",
+  "huella": "1f02001896432140",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-09T04:00:31+00:00",
+  "tema": "Aumentan a 23 las víctimas de Eliezer Salvador",
+  "titulo": "Ministerio Público identifica a 23 posibles víctimas de Eliezer Salvador por anulación química",
+  "urls": [
+   "https://elnuevodiario.com.do/yeni-berenice-revela-que-aumentan-a-23-las-posibles-victimas-de-eliezer-salvador/",
+   "https://listindiario.com/la-republica/justicia/20261208/yeni-berenice-ministerio-publico-identificado-23-posibles-victimas-eliezer-salvador_933057.html",
+   "https://almomento.net/otras-23-mujeres-habrian-sido-victimas-de-eliezer-salvador/"
+  ],
+  "figuras": [],
+  "video": "https://elnuevodiario.com.do/yeni-berenice-revela-que-aumentan-a-23-las-posibles-victimas-de-eliezer-salvador/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 10
  }
 ]
