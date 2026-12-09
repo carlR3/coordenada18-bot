@@ -3,54 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-02T12:44:48+00:00",
-  "tema": "El Banco Popular da inicio a su Autoferia 2026 con tasas de interés desde 8.25%",
-  "titulo": "Banco Popular inicia su Autoferia 2026 con financiamientos y tasas desde 8.25%",
-  "urls": [
-   "https://listindiario.com/la-republica/20261202/banco-popular-inicia-autoferia-2026-tasas-8-25_932287.html",
-   "https://almomento.net/banco-popular-inicia-autoferia-2026-con-tasas-desde-8-25/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/01/6b0f6429bf964.jpeg",
-  "huella": "018f4dc8caca4a72",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-02T12:46:24+00:00",
-  "tema": "El Indomet pronostica un ambiente soleado y temperaturas calurosas para este miércoles en gran parte del país",
-  "titulo": "Indomet pronostica un día caluroso y soleado con chubascos aislados por la tarde en varias provincias",
-  "urls": [
-   "https://eldia.com.do/ambiente-soleado-predominara-este-miercoles-con-chubascos-aislados-en-varias-localidades-del-pais/",
-   "https://deultimominuto.com/el-tiempo/indomet-pronostica/",
-   "https://panorama.com.do/indomet-pronostica-ambiente-soleado-y-temperaturas-calurosas-2/"
-  ],
-  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/Horizonte-tropical-entre-palmeras.png",
-  "huella": "4c7973550f3e6d6e",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-02T12:50:41+00:00",
-  "tema": "El Banco Popular da inicio a su Autoferia 2026 con tasas de interés desde 8.25%",
-  "titulo": "El Banco Popular arranca su Autoferia 2026 con tasas desde el 8.25 por ciento",
-  "urls": [
-   "https://listindiario.com/la-republica/20261202/banco-popular-inicia-autoferia-2026-tasas-8-25_932287.html",
-   "https://almomento.net/banco-popular-inicia-autoferia-2026-con-tasas-desde-8-25/"
-  ],
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-02T15:46:32+00:00",
   "tema": "El AILA y las operaciones aéreas operan con normalidad tras superar la falla en el sistema TopSky",
   "titulo": "El IDAC restablece el tránsito aéreo tras una falla técnica que afectó 16 vuelos",
@@ -2853,5 +2805,62 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-09T15:26:25+00:00",
+  "tema": "RD supera los 11 millones de visitantes en 2026",
+  "titulo": "República Dominicana supera los 11 millones de visitantes entre enero y noviembre de 2026",
+  "urls": [
+   "https://elnuevodiario.com.do/rd-supera-los-11-millones-de-visitantes-y-se-acerca-a-la-meta-de-125-millones-en-2026/",
+   "https://remolacha.net/2026/12/turismo-enero-noviembre-2026/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Ministro-de-Turismo-David-Collado-nuevo-record-en-la-llegada-de-turistas-Foto-Fuente-Externa.jpeg?resize=1200%2C854&quality=100&ssl=1",
+  "huella": "a68f5b35a466c48c",
+  "figuras": [
+   "c1"
+  ],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-09T15:28:59+00:00",
+  "tema": "Declaraciones de Karen Yapoort sobre su fe y superación",
+  "titulo": "La comunicadora Karen Yapoort reflexiona sobre sus obstáculos del año y atribuye sus logros a su fe",
+  "urls": [
+   "https://eldia.com.do/karen-yaport-asegura-que-su-fe-le-permitio-superar-los-obstaculos-que-enfrento-este-ano/",
+   "https://elnacional.com.do/fama-y-vida/farandula/karen-yapoort-diablo-poco-confundido_588336.html",
+   "https://remolacha.net/2026/12/karen-yapoort-diablo/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/09/karen-yapoort-1200x675.webp",
+  "huella": "2d6d6d6c6c4c3c7c",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-09T15:39:38+00:00",
+  "tema": "Crece la violencia y crisis por pandillas en Haití",
+  "titulo": "Tensión en Haití: tropas de El Salvador y la Policía enfrentan a pandillas en Carrefour",
+  "urls": [
+   "https://n.com.do/2026/12/09/haiti-civiles-se-arman-para-frenar-el-avance-de-las-pandillas-en-sus-comunidades/",
+   "https://hoy.com.do/el-mundo/haiti/bandas-armadas-resisten-salir-carrefour-haiti_1111336.html",
+   "https://listindiario.com/las-mundiales/20261209/pandilleros-carrefour-crean-nueva-crisis_933131.html",
+   "https://almomento.net/fuerzas-haitianas-ultiman-54-pandilleros-en-puerto-principe/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 9
  }
 ]
