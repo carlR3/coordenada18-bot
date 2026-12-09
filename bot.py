@@ -95,6 +95,16 @@ FUENTES = [
     ("El Dinero", ["https://eldinero.com.do/feed/"]),
     ("Panorama", ["https://panorama.com.do/feed/"]),
     ("Remolacha", ["https://remolacha.net/feed/"]),
+    # Farándula y espectáculos dominicanos (9/12/2026: en Instagram y TikTok salía casi solo lo institucional;
+    # esto es lo que de verdad se comenta en RD). Mismo nombre de medio = cuenta como el mismo medio.
+    ("Diario Libre", ["https://www.diariolibre.com/rss/revista/farandula.xml", "https://www.diariolibre.com/rss/revista.xml"]),
+    ("Listín Diario", ["https://listindiario.com/rss/entretenimiento", "https://listindiario.com/rss/la-vida"]),
+    ("CDN", ["https://cdn.com.do/temas/espectaculos/feed/", "https://cdn.com.do/category/entretenimiento/feed/"]),
+    ("El Caribe", ["https://www.elcaribe.com.do/seccion/entretenimiento/feed/"]),
+    ("Hoy", ["https://hoy.com.do/category/entretenimiento/feed/", "https://hoy.com.do/category/alegria/feed/"]),
+    ("El Nuevo Diario", ["https://elnuevodiario.com.do/category/farandula/feed/"]),
+    ("N Digital", ["https://n.com.do/category/entretenimiento/feed/"]),
+    ("El Día", ["https://eldia.com.do/category/entretenimiento/feed/"]),
     # Fuentes oficiales (las notas de prensa del Gobierno). Todas cuentan como un solo medio: "Presidencia".
     ("Presidencia", ["html:https://presidencia.gob.do/noticias"]),
     ("Presidencia", ["html:https://presidencia.gob.do/taxonomy/term/72"]),   # Turismo (MITUR)
@@ -105,6 +115,14 @@ FUENTES = [
 # de los enlaces a noticias (lo mismo que haría RSSHub, pero sin servidor aparte).
 # Google Noticias solo sirve para confirmar que otros medios también tienen la noticia.
 GOOGLE_NEWS = "https://news.google.com/rss?hl=es-419&gl=DO&ceid=DO:es-419"
+# Más confirmaciones de lo que se comenta en RD (virales y farándula)
+GOOGLE_NEWS_RD = [
+    "https://news.google.com/rss/search?q=viral+dominicano+when:1d&hl=es-419&gl=DO&ceid=DO:es-419",
+    "https://news.google.com/rss/search?q=far%C3%A1ndula+dominicana+when:1d&hl=es-419&gl=DO&ceid=DO:es-419",
+]
+# Política e institucional en Instagram y TikTok: lo institucional nunca (va solo a la historia de Instagram)
+# y la política, como mucho POLITICA_RD_24H en 24 horas (9/12/2026: casi todo lo que salía era de eso).
+POLITICA_RD_24H = int(os.getenv("POLITICA_RD_24H", "") or 2)
 
 # Modelos de Gemini, en orden. Si uno está saturado, se pasa al siguiente enseguida.
 MODELOS_FLASH = ["gemini-flash-latest", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
@@ -418,7 +436,8 @@ def _bajar(url):
 
 def leer_medios(urls_publicadas):
     ahora = dt.datetime.now(dt.timezone.utc)
-    urls = list(dict.fromkeys([u.removeprefix("html:") for _, us in FUENTES for u in us] + [GOOGLE_NEWS]))
+    urls = list(dict.fromkeys([u.removeprefix("html:") for _, us in FUENTES for u in us] + [GOOGLE_NEWS]
+                              + GOOGLE_NEWS_RD))
     with ThreadPoolExecutor(max_workers=16) as ex:
         bajados = dict(zip(urls, ex.map(_bajar, urls)))
     items, vistos = [], set()
@@ -467,8 +486,9 @@ def leer_medios(urls_publicadas):
             n += 1
         log(f"  {etiqueta}: {n} titulares{de_donde}")
     # Google Noticias (solo para confirmar)
-    try:
-        contenido = bajados[GOOGLE_NEWS]
+    for gurl in [GOOGLE_NEWS] + GOOGLE_NEWS_RD:
+      try:
+        contenido = bajados[gurl]
         if isinstance(contenido, Exception):
             raise contenido
         n = 0
@@ -480,11 +500,14 @@ def leer_medios(urls_publicadas):
             f = _fecha(e)
             if f and ahora - f > dt.timedelta(hours=HORAS_VENTANA * 2):
                 continue
+            if e.get("link", "") in vistos:
+                continue
+            vistos.add(e.get("link", ""))
             items.append({"medio": medio.strip(), "titulo": t.strip(), "link": e.get("link", ""),
                           "fecha": f, "resumen": "", "imagenes": [], "directo": False})
             n += 1
-        log(f"  Google Noticias: {n} titulares")
-    except Exception as e:  # noqa: BLE001
+        log(f"  Google Noticias{'' if gurl == GOOGLE_NEWS else ' (virales RD)'}: {n} titulares")
+      except Exception as e:  # noqa: BLE001
         log(f"  Google Noticias: no se pudo leer ({e})")
     return items
 
@@ -595,7 +618,10 @@ def seleccionar(items, historial, cantidad):
         "que hablan del mismo hecho y pon todos sus ids).\n"
         "- Ordénalas por lo que más va a dar de qué hablar (ver el olfato viral de abajo), y entre "
         "parecidas, la más reciente.\n"
-        "- Que por lo menos la mitad sean de carril \"dominicano\" o \"ambos\" (Instagram y TikTok las necesitan).\n"
+        "- Que por lo menos la mitad sean de carril \"dominicano\" o \"ambos\" (Instagram y TikTok las necesitan), "
+        "y que esas sean de lo que se comenta en RD (famosos y farándula, peloteros, sucesos, polémicas, "
+        "historias humanas, lo insólito, videos que circulan), NO de Gobierno ni de política: lo institucional "
+        "y lo político no va a Instagram ni a TikTok.\n"
         "- Descarta columnas de opinión, editoriales, contenido patrocinado, horóscopos, obituarios, "
         "noticias de suicidios y noticias centradas en abuso sexual o en menores víctimas.\n"
         "- No repitas temas ya publicados (salvo lo dicho arriba de los que salieron solo en imagen).\n\n"
@@ -606,6 +632,10 @@ def seleccionar(items, historial, cantidad):
         '"efecto_linea": "favorable" o "neutral" o "desfavorable" (desfavorable SOLO si critica o culpa '
         'directamente a alguien de la línea editorial; si no, neutral), '
         '"figuras": [nombres de la cuota relacionados con la noticia, o lista vacía], '
+        '"tipo": "institucional" (anuncios, actos, inauguraciones, ruedas de prensa, cifras y alertas oficiales, '
+        'operativos anunciados, nombramientos y gestiones de Gobierno, ministerios, embajadas o instituciones) '
+        'o "politica" (partidos, políticos, funcionarios, elecciones, leyes, pleitos políticos) o "otro" '
+        '(todo lo demás: famosos, sucesos, deportes, historias humanas, lo insólito, videos que circulan), '
         '"carril": "dominicano" o "global" o "ambos", '
         '"viral": de 1 a 10 (qué tanto va a dar de qué hablar en su carril; 9-10 = todo el mundo lo va a '
         'comentar; 5 = normal; 1-3 = ruedas de prensa, anuncios, actos), '
@@ -642,17 +672,35 @@ def seleccionar(items, historial, cantidad):
             viral = max(1, min(10, int(n.get("viral", 5))))
         except (TypeError, ValueError):
             viral = 5
+        tipo = sin_tildes(str(n.get("tipo") or "otro").strip().lower())
+        tipo = tipo if tipo in ("institucional", "politica") else "otro"
         elegidas.append({"tema": n.get("tema", directos[0]["titulo"]),
                          "categoria": n.get("categoria", "NACIONALES"), "grupo": grupo, "figuras": figuras,
-                         "carril": carril, "viral": viral, "porque": str(n.get("porque", ""))[:80]})
+                         "carril": carril, "viral": viral, "porque": str(n.get("porque", ""))[:80], "tipo": tipo})
 
     # Las que ayudan a llegar al mínimo de la semana van primero
     def falta(e):
         return any(cuenta.get(f, 0) < next((d.get("minimo", 2) for d in linea.get("destacar_cada_semana", [])
                                              if d["nombre"] == f), 2) for f in e["figuras"])
     elegidas.sort(key=lambda e: (0 if falta(e) else 1, -e["viral"]))
+    # Instagram y TikTok son para lo que se comenta en RD: lo institucional no va (solo la historia de
+    # Instagram) y la política, como mucho POLITICA_RD_24H en 24 horas
+    hace24 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)
+    politica_rd = sum(1 for h in historial if h.get("tipo") == "politica" and dt.datetime.fromisoformat(h["fecha"]) > hace24
+                      and any(h.get(k) for k in ("ig_img", "ig_reel", "tiktok", "tiktok_reel")))
+    for e in elegidas:
+        if e["tipo"] == "politica" and e["carril"] != "global":
+            if politica_rd < POLITICA_RD_24H:
+                politica_rd += 1
+            else:
+                e["solo_historia"] = True
+        elif e["tipo"] == "institucional" and e["carril"] != "global":
+            e["solo_historia"] = True
+        if e.get("solo_historia") and e["carril"] == "ambos":
+            e["carril"], e["solo_historia"] = "global", False  # se queda en Facebook, sin Instagram ni TikTok
     for e in elegidas[:10]:
-        log(f"  [{e['viral']}/10 · {e['carril']}] {e['tema'][:70]} — {e['porque']}")
+        log(f"  [{e['viral']}/10 · {e['carril']} · {e['tipo']}{' · solo historia IG' if e.get('solo_historia') else ''}] "
+            f"{e['tema'][:70]} — {e['porque']}")
     if cuenta:
         # sin nombres: los registros de las rondas son públicos
         log("  cuota de la semana: " + ", ".join(f"{codigo_figura(linea, k)} {v}" for k, v in cuenta.items()))
@@ -1093,7 +1141,7 @@ def pool_del_reel(candidatas, carril):
     """Todas las noticias que dan de qué hablar (REEL_VIRAL_MIN o más): primero las del carril que le toca a
     la ronda y después las del otro, cada grupo de la más viral a la menos. Así el bot busca video real entre
     todas (no solo en un carril) y el reel sale en la red que le corresponde a la noticia que lo tenga."""
-    buenas = [c for c in candidatas if c.get("viral", 5) >= REEL_VIRAL_MIN]
+    buenas = [c for c in candidatas if c.get("viral", 5) >= REEL_VIRAL_MIN and not c.get("solo_historia")]
     return sorted(buenas, key=lambda c: (0 if c.get("carril") in (carril, "ambos") else 1, -c.get("viral", 5))), carril
 
 
@@ -1303,7 +1351,7 @@ def publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril="
         "tema": noticia["tema"], "titulo": nota["titulo_limpio"],
         "urls": [g["link"] for g in noticia["grupo"] if g["directo"]],
         "figuras": noticia.get("figuras", []), "video": (nota.get("clip") or {}).get("url"),
-        "carril_reel": carril, "carril": carril_noticia, "viral": noticia.get("viral"),
+        "carril_reel": carril, "carril": carril_noticia, "viral": noticia.get("viral"), "tipo": noticia.get("tipo"),
     })
     guardar_historial(historial)
     log(f"  ✔ reel publicado ({', '.join(sorted(redes))}): {nota['titulo_limpio']}")
@@ -1785,8 +1833,10 @@ def publicar_tiktok(imagen, texto, titulo=None, video=False):
             if usuario else "enviada (TikTok la está procesando)")
 
 
-def publicar_noticia(ruta_img, ruta_video, texto, historial, titulo=None, carril="ambos", viral=5):
-    """Publica la imagen y el reel en Facebook e Instagram. Devuelve (líneas para Telegram, datos)."""
+def publicar_noticia(ruta_img, ruta_video, texto, historial, titulo=None, carril="ambos", viral=5,
+                     solo_historia=False):
+    """Publica la imagen y el reel en Facebook e Instagram. Devuelve (líneas para Telegram, datos).
+    solo_historia: noticia institucional o política de más → en Instagram solo historia, y nada en TikTok."""
     lineas, info = [], {}
     hace24 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)
     reels_fb = sum(1 for h in historial if h.get("fb_reel") and dt.datetime.fromisoformat(h["fecha"]) > hace24)
@@ -1809,7 +1859,8 @@ def publicar_noticia(ruta_img, ruta_video, texto, historial, titulo=None, carril
     reserva = 1 if ruta_video else 0  # se guarda cupo para el reel
     if not IG_IMAGENES:
         pass  # las imágenes ya no van a Instagram (ver IG_IMAGENES); los reels sí
-    elif not IG_IMAGENES_FEED and cupo_ig > reserva and carril != "global" and viral >= IG_FEED_VIRAL_MIN:
+    elif not IG_IMAGENES_FEED and cupo_ig > reserva and carril != "global" and viral >= IG_FEED_VIRAL_MIN \
+            and not solo_historia:
         try:  # dominicana y fuerte: al feed de Instagram
             if not foto_id:
                 with open(ruta_img, "rb") as f:
@@ -1841,7 +1892,9 @@ def publicar_noticia(ruta_img, ruta_video, texto, historial, titulo=None, carril
         lineas.append("⏸️ Imagen en Instagram: no se subió para no pasar el límite de 50 publicaciones al día.")
 
     # Imagen en TikTok (como foto): TikTok es para el público dominicano, no van las noticias de carril global
-    if tiktok_activo() and carril == "global":
+    if tiktok_activo() and solo_historia:
+        lineas.append("⏸️ TikTok: noticia institucional o política; TikTok queda para lo que se comenta en RD.")
+    elif tiktok_activo() and carril == "global":
         lineas.append("⏸️ TikTok: esta noticia es de carril global (para Facebook); TikTok queda para lo dominicano.")
     elif tiktok_activo() and TIKTOK_EN_RONDA[0] >= TIKTOK_POR_RONDA:
         lineas.append("⏸️ TikTok: en cada ronda sube solo la noticia más importante, para repartirlas por todo el día.")
@@ -2235,7 +2288,7 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
                 log("    publicando en Facebook e Instagram…")
                 lineas, publicado = publicar_noticia(ruta_img, ruta_video, nota["pie"], historial,
                                                      nota.get("titulo_limpio"), noticia.get("carril", "ambos"),
-                                                     noticia.get("viral", 5))
+                                                     noticia.get("viral", 5), noticia.get("solo_historia", False))
                 if nota.get("reel_error"):
                     lineas.append(f"⚠️ El reel no salió (se publicó solo la imagen): {nota['reel_error'][:250]}")
                 elif ruta_video:
@@ -2252,7 +2305,7 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
                 "urls": [g["link"] for g in noticia["grupo"] if g["directo"]],
                 "foto": url_foto, "huella": huella_foto, "figuras": noticia.get("figuras", []),
                 "video": (nota.get("clip") or {}).get("url"),
-                "carril": noticia.get("carril"), "viral": noticia.get("viral"),
+                "carril": noticia.get("carril"), "viral": noticia.get("viral"), "tipo": noticia.get("tipo"),
             })
             guardar_historial(historial)
 
