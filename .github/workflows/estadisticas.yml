@@ -7,8 +7,8 @@ on:
       - estadisticas.py
       - .github/workflows/estadisticas.yml
   schedule:
-    # cada lunes a las 5:07 a. m. de RD
-    - cron: "7 9 * * 1"
+    # cada día a las 5:07 a. m. de RD: así el olfato y el evaluador aprenden de lo de ayer, no de hace una semana
+    - cron: "7 9 * * *"
 
 permissions:
   contents: write

@@ -19,6 +19,10 @@ on:
         description: "Reel de muestra: lo manda solo a Telegram, sin publicar nada"
         type: boolean
         default: false
+      prueba:
+        description: "Prueba del equipo de agentes: manda a Telegram con la nota del examen, sin publicar nada"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -70,6 +74,9 @@ jobs:
           CANTIDAD: ${{ inputs.cantidad || '2' }}
           SOLO_PUBLICAR: ${{ inputs.solo_publicar && 'true' || 'false' }}
           REEL_MUESTRA: ${{ inputs.reel_muestra && 'true' || 'false' }}
+          PRUEBA: ${{ inputs.prueba && 'true' || 'false' }}
+          AGENTES: ${{ vars.AGENTES }}
+          NOTA_MINIMA: ${{ vars.NOTA_MINIMA }}
           REELS: ${{ vars.REELS }}
           REELS_MAX_DIA: ${{ vars.REELS_MAX_DIA }}
           IG_IMAGENES: ${{ vars.IG_IMAGENES }}

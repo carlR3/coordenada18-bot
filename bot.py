@@ -59,6 +59,7 @@ import requests
 import trafilatura
 from PIL import Image
 
+import c18_agentes
 import c18_clip
 import c18_reel
 import c18_olfato
@@ -127,6 +128,9 @@ REEL_HORAS_ENTRE = float(os.getenv("REEL_HORAS_ENTRE", "") or 0.75)
 REEL_FUERZA = int(os.getenv("REEL_FUERZA", "") or 8)  # una noticia urgente así de fuerte no espera su turno
 REEL_MUESTRA = os.getenv("REEL_MUESTRA", "").strip().lower() == "true"
 REEL_EN_RONDA = [0]
+# PRUEBA=true: hace la ronda completa y manda todo a Telegram con la nota del evaluador, pero NO publica
+# en Facebook, Instagram ni TikTok, no hace reel y no guarda nada en el historial (para probar cambios).
+PRUEBA = os.getenv("PRUEBA", "").strip().lower() == "true"
 # Imágenes en Instagram: encendidas (Carlos las quiere, 30/11/2026). IG_IMAGENES=no las apaga.
 IG_IMAGENES = os.getenv("IG_IMAGENES", "").strip().lower() not in ("no", "0", "false", "apagado")
 # Desde el 6/12/2026 las imágenes van a Instagram como HISTORIAS (la cuenta se ve activa sin llenar el feed de
@@ -922,7 +926,7 @@ Responde solo con JSON con esta forma:
 {"categoria": "...", "titulo": "...", "alerta": false, "urgente": false, "pie": "párrafo 1\\n\\npárrafo 2", "hashtags": ["#...", "#..."], "guion": "...", "gancho": "...", "cifra": {"valor": "...", "texto": "..."}, "claves": ["..."], "fuerza": 7, "tema": "...", "busqueda_video": "..."}"""
 
 
-def redactar(noticia, articulos):
+def _fuentes(noticia, articulos):
     fuentes = []
     for a in articulos:
         fuentes.append(f"### {a['medio']}: {a['titulo']}\n{a['texto'] or a['resumen']}")
@@ -930,8 +934,18 @@ def redactar(noticia, articulos):
     if otros:
         fuentes.append("### Otros titulares sobre el mismo hecho:\n" +
                        "\n".join(f"- {g['medio']}: {g['titulo']}" for g in otros))
+    return "\n\n".join(fuentes)
+
+
+def _borrador(noticia, articulos, anterior=None, correcciones=None):
     prompt = (f"Hora actual en RD: {ahora_rd().strftime('%d/%m/%Y %I:%M %p')}.\n"
-              f"Categoría sugerida: {noticia['categoria']}.\n\nFuentes:\n\n" + "\n\n".join(fuentes))
+              f"Categoría sugerida: {noticia['categoria']}.\n\nFuentes:\n\n" + _fuentes(noticia, articulos))
+    if anterior and correcciones:
+        prompt += ("\n\nYA HABÍAS ESCRITO ESTA VERSIÓN y el jefe de calidad la devolvió:\n"
+                    f"Título: {anterior.get('titulo')}\nGancho: {anterior.get('gancho')}\n"
+                    f"Texto: {anterior.get('pie')}\nGuion: {anterior.get('guion')}\n\n"
+                    "Correcciones obligatorias:\n" + "\n".join(f"- {c}" for c in correcciones) +
+                    "\n\nEscríbela otra vez completa aplicando las correcciones, con las mismas reglas.")
     d = como_objeto(gemini(prompt, sistema=SISTEMA_REDACCION, temperatura=0.5))
 
     categoria = str(d.get("categoria", noticia["categoria"])).upper()
@@ -983,6 +997,56 @@ def redactar(noticia, articulos):
         "pie": ajustar_pie(re.sub(r"</?a\b[^>]*>", "", pie, flags=re.I),
                            " ".join(etiquetas[:5])),  # Instagram ya no deja más de 5 hashtags
     }
+
+
+def redactar(noticia, articulos):
+    """El redactor escribe; las barreras (código) y el evaluador (otro agente) la revisan antes de que salga.
+    Si hay fallas o el examen sale bajo, se reescribe una vez con las correcciones. Si una falla grave sigue
+    después de reescribir, la noticia no sale (c18_agentes.Bloqueada). Con AGENTES=no, solo el redactor."""
+    nota = _borrador(noticia, articulos)
+    if not c18_agentes.ACTIVO:
+        return nota
+    medios = {m for m, _ in FUENTES}
+    limite = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=2)
+    fresca = any(g.get("fecha") and g["fecha"] > limite for g in noticia["grupo"])
+    arreglos, fallas = c18_agentes.barreras(nota, medios, fresca)
+    examen = None
+    try:
+        examen = c18_agentes.evaluar(nota, _fuentes(noticia, articulos), gemini, noticia.get("carril", "ambos"))
+    except Exception as e:  # noqa: BLE001  (el evaluador nunca detiene la ronda)
+        log(f"    evaluador no disponible: {str(e)[:150]}")
+    reescrita = False
+    if fallas or (examen and (examen["nota"] < c18_agentes.NOTA_MINIMA or examen["veto_legal"])):
+        correcciones = list(fallas)
+        if examen:
+            if examen["veto_legal"] and examen["motivo_veto"]:
+                correcciones.append("Problema legal: " + examen["motivo_veto"])
+            correcciones += examen["mejoras"]
+        log(f"    evaluador: {examen['nota'] if examen else '?'}/10, se reescribe → " + " | ".join(correcciones)[:400])
+        try:
+            nueva = _borrador(noticia, articulos, nota, correcciones)
+            arreglos2, fallas2 = c18_agentes.barreras(nueva, medios, fresca)
+            examen2 = None
+            try:
+                examen2 = c18_agentes.evaluar(nueva, _fuentes(noticia, articulos), gemini, noticia.get("carril", "ambos"))
+            except Exception as e:  # noqa: BLE001
+                log(f"    evaluador no disponible en la reescritura: {str(e)[:150]}")
+            # Se queda la reescritura si no empeoró (o si la primera tenía fallas graves)
+            graves1 = any(c18_agentes.es_grave(f) for f in fallas) or bool(examen and examen["veto_legal"])
+            if graves1 or not examen or not examen2 or examen2["nota"] >= examen["nota"]:
+                nota, arreglos, fallas, examen, reescrita = nueva, arreglos2, fallas2, examen2 or examen, True
+        except ErrorGemini as e:
+            log(f"    no se pudo reescribir: {e}")
+    graves = [f for f in fallas if c18_agentes.es_grave(f)]
+    if examen and examen["veto_legal"]:
+        graves.append("riesgo legal: " + (examen["motivo_veto"] or "según el evaluador"))
+    if graves:
+        contar("bloqueada por las reglas de Coordenada 18")
+        raise c18_agentes.Bloqueada("; ".join(graves))
+    nota["examen"] = examen
+    nota["examen_txt"] = c18_agentes.resumen(examen, arreglos, reescrita)
+    log("    " + nota["examen_txt"])
+    return nota
 
 
 LIMITE_PIE = 1024  # Telegram no acepta más en el texto de una foto o un video
@@ -1178,6 +1242,9 @@ def reel_de_la_ronda(candidatas, historial, cid):
         log(f"\n  → {noticia['tema']}")
         try:
             nota = redactar(noticia, articulos)
+        except c18_agentes.Bloqueada as e:
+            log(f"    🚫 bloqueada por las reglas: {e}")
+            continue
         except ErrorGemini as e:
             log(f"    no se pudo redactar: {e}")
             continue
@@ -1304,6 +1371,7 @@ def publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril="
         "urls": [g["link"] for g in noticia["grupo"] if g["directo"]],
         "figuras": noticia.get("figuras", []), "video": (nota.get("clip") or {}).get("url"),
         "carril_reel": carril, "carril": carril_noticia, "viral": noticia.get("viral"),
+        "examen": (nota.get("examen") or {}).get("nota"),
     })
     guardar_historial(historial)
     log(f"  ✔ reel publicado ({', '.join(sorted(redes))}): {nota['titulo_limpio']}")
@@ -1358,7 +1426,8 @@ def enviar(cid, nota, n, ruta_img, ruta_video=None, dur=0):
                                timeout=300))
     tg("sendMessage", data={"chat_id": cid, "parse_mode": "HTML", "disable_web_page_preview": True,
                             "text": f"🗞️ Noticia {n} · {nota['categoria']}\n<code>{html.escape(nota['titulo_limpio'])}</code>"
-                                    + enlaces_video(nota)})
+                                    + enlaces_video(nota)
+                                    + (f"\n{html.escape(nota['examen_txt'])}" if nota.get("examen_txt") else "")})
     if botones:
         pendientes = _leer_json(PENDIENTES, [])
         ahora = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
@@ -2093,7 +2162,10 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
     inicio = time.time()
     cid = None if sin_enviar else chat_id()  # primero: si no hay chat, no se gasta nada
     LEIDOS_RONDA.clear()
-    if cid and meta_activo():
+    if PRUEBA and cid:
+        tg("sendMessage", data={"chat_id": cid, "text": "🧪 RONDA DE PRUEBA (equipo de agentes): lo que llegue "
+                                "ahora NO se publica en ninguna red. Es solo para que veas cómo quedan."})
+    if cid and meta_activo() and not PRUEBA:
         try:
             procesar_aprobaciones(cid)
         except Exception as e:  # noqa: BLE001
@@ -2195,6 +2267,9 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
 
         try:
             nota = redactar(noticia, articulos)
+        except c18_agentes.Bloqueada as e:
+            log(f"    🚫 bloqueada por las reglas: {e}")
+            continue
         except ErrorGemini as e:
             log(f"    no se pudo redactar: {e}")
             contar("Gemini no pudo redactarla")
@@ -2224,6 +2299,9 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
         # Se manda enseguida, sin esperar a la otra noticia
         if not sin_enviar:
             enviados = enviar(cid, nota, n, ruta_img, ruta_video, dur)
+            if PRUEBA:
+                _responder(cid, enviados[0]["message_id"], "🧪 Prueba: no se publicó en ninguna red.")
+                continue
             if REEL_MUESTRA:
                 _responder(cid, enviados[-1]["message_id"],
                            ("🎬 Reel de muestra: no se publicó nada en Facebook, Instagram ni TikTok."
@@ -2253,11 +2331,12 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
                 "foto": url_foto, "huella": huella_foto, "figuras": noticia.get("figuras", []),
                 "video": (nota.get("clip") or {}).get("url"),
                 "carril": noticia.get("carril"), "viral": noticia.get("viral"),
+                "examen": (nota.get("examen") or {}).get("nota"),
             })
             guardar_historial(historial)
 
     # Reel de la ronda: entre las noticias del momento, la que tenga VIDEO REAL
-    if not sin_enviar and candidatas:
+    if not sin_enviar and candidatas and not PRUEBA:
         hacer, motivo = quiere_reel({}, historial)
         if hacer:
             try:
@@ -2278,7 +2357,7 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
             + (f" No respondieron: {', '.join(FALLIDOS)}." if FALLIDOS else "")
             + (f" Noticias descartadas y por qué:\n{detalle}" if detalle else
                " Ninguna noticia salió en 2 medios a la vez.")})
-    if not sin_enviar:
+    if not sin_enviar and not PRUEBA:
         guardar_historial(historial)
     log(f"\nListo: {len(hechas)} noticia(s) en {time.time() - inicio:.0f} s.")
     return hechas
