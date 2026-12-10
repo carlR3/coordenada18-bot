@@ -4,57 +4,6 @@
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
-  "fecha": "2026-12-02T23:24:50+00:00",
-  "tema": "Port Samaná recibe su segundo crucero de la temporada superando los 5,500 pasajeros",
-  "titulo": "Port Samaná recibe su segundo crucero y supera los 5,500 pasajeros en ocho días",
-  "urls": [
-   "https://www.diariolibre.com/economia/turismo/2026/12/02/port-samana-recibe-su-segundo-crucero/3738311",
-   "https://noticiassin.com/pais/provincias/2026/12/02/port-samana-recibe-su-segundo-crucero-y-supera-5500-pasajeros-2181391/",
-   "https://remolacha.net/2026/12/port-samana-4/"
-  ],
-  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-6.48.26-PM-1200x675.webp",
-  "huella": "08e56562efecc326",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-02T23:25:14+00:00",
-  "tema": "Senado conforma Comisión Especial para estudiar el proyecto de reforma a la Ley de Función Pública",
-  "titulo": "El Senado conforma una comisión especial para estudiar la reforma a la Ley de Función Pública",
-  "urls": [
-   "https://n.com.do/2026/12/02/senado-conforma-comision-especial-para-estudio-ley-de-funcion-publica/",
-   "https://elnacional.com.do/nacionales/senado-forma-comision-estudio-proyecto-modifica-ley-funcion-publica_587808.html",
-   "https://acento.com.do/actualidad/senado-estudia-reforma-de-la-ley-de-funcion-publica-9801185.html",
-   "https://remolacha.net/2026/12/senado-conforma-comision-especial-para-estudio-ley-de-funcion-publica/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-4.35.59-PM.webp",
-  "huella": "77273fae6e74b5cf",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-02T23:28:53+00:00",
-  "tema": "Port Samaná recibe su segundo crucero de la temporada superando los 5,500 pasajeros",
-  "titulo": "Port Samaná recibe su segundo crucero y supera los 5,500 pasajeros en ocho días",
-  "urls": [
-   "https://www.diariolibre.com/economia/turismo/2026/12/02/port-samana-recibe-su-segundo-crucero/3738311",
-   "https://noticiassin.com/pais/provincias/2026/12/02/port-samana-recibe-su-segundo-crucero-y-supera-5500-pasajeros-2181391/",
-   "https://remolacha.net/2026/12/port-samana-4/"
-  ],
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
   "fecha": "2026-12-03T12:52:27+00:00",
   "tema": "El presidente Luis Abinader viaja este jueves a Florida para participar como orador principal en la gala benéfica de la fundación de Romeo Santos",
   "titulo": "El presidente Luis Abinader participará este jueves en la gala benéfica de la fundación del artista Romeo Santos en Florida.",
@@ -2909,6 +2858,82 @@
   "carril_reel": "global",
   "carril": "global",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-10T00:44:44+00:00",
+  "tema": "Denuncia de agresión sexual desencadenó la tragedia de Los Mina con cuatro muertos",
+  "titulo": "Un tiroteo y enfrentamiento deja cuatro muertos, incluyendo dos policías, en el sector Los Mina",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/09/pedro-rodriguez-martinez-es-el-hombre-que-se-atrinchero-en-los-mina/3744950",
+   "https://n.com.do/2026/12/09/querella-por-agresion-sexual-habria-originado-conflicto-que-dejo-cuatro-muertos-en-los-mina-segun-pn/",
+   "https://hoy.com.do/el-pais/pedro-rodriguez-protagonista-tiroteo-dejo-cuatro-muertos-sde_1111416.html",
+   "https://hoy.com.do/el-pais/tiroteo-dejo-cuatro-muertos-sde-origino-supuesta-agresion-sexual-nina-dice-policia_1111414.html",
+   "https://eldia.com.do/consternacion-en-los-mina-por-tragedia-que-deja-varias-victimas-mortales/",
+   "https://eldia.com.do/hombre-que-se-atrinchero-en-los-mina-y-mato-a-tres-personas-estaba-profugo-imputado-por-delitos-sexuales/",
+   "https://eldia.com.do/una-denuncia-por-presunta-violacion-sexual-desencadeno-disputa-que-termino-con-cuatro-muertos-en-los-mina/",
+   "https://elnacional.com.do/nacionales/policiales/tenia-orden-arresto-abuso-infantil-historia-detras-tiroteo-mina_588401.html",
+   "https://listindiario.com/la-republica/ciudad/20261209/presunta-denuncia-violacion-habria-sido-detonante-conflicto-mina-residentes_933222.html",
+   "https://acento.com.do/actualidad/tiroteo-en-los-mina-policia-identifica-a-los-cuatro-fallecidos-y-revela-que-origino-el-incidente-9805352.html",
+   "https://cdn.com.do/en-desarrollo/cuatro-muertos-en-los-mina-por-conflicto-ligado-a-querella/",
+   "https://remolacha.net/2026/12/el-detonante-de-la-tragedia-en-los-mina-video/",
+   "https://remolacha.net/2026/12/duena-de-casa-cuenta-como-encontro-al-autor-del-tiroteo-en-los-mina/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/09/pedro-rodriguez-martinez-es-el-hombre-que-se-atrinchero-en-los-mina-53322a63-focus-0-0-1200-675.jpg",
+  "huella": "8b8ccd242644c48c",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-10T00:45:24+00:00",
+  "tema": "Flexibilizan los horarios de venta de bebidas alcohólicas en RD por Navidad",
+  "titulo": "Interior y Policía flexibiliza horario para venta de bebidas alcohólicas por Navidad",
+  "urls": [
+   "https://www.diariolibre.com/politica/gobierno/2026/12/09/horarios-venta-alcohol-navidad-se-flexibilizan-en-el-pais/3744773",
+   "https://eldia.com.do/la-medida-estara-vigente-hasta-el-5-de-enero-de-2027-e-incluye-la-eliminacion-de-las-restricciones-de-horario-durante-las-madrugadas-de-navidad-y-ano-nuevo/",
+   "https://remolacha.net/2026/12/amplian-horario-de-venta-de-romo-en-navidad/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Policia-Nacional-operativo-1200x675.webp",
+  "huella": "61594b697c76f2f0",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-10T00:48:28+00:00",
+  "tema": "Atrincheramiento y tiroteo activo en la avenida Ecológica deja un policía herido",
+  "titulo": "Un agente policial herido durante operativo contra personas armadas atrincheradas en la avenida Ecológica",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/09/varias-personas-atrincheradas-en-la-avenida-ecologica/3744970",
+   "https://n.com.do/2026/12/09/pn-reporta-agente-herido-durante-intervencion-con-personas-atrincheradas-en-avenida-ecologica/",
+   "https://hoy.com.do/el-pais/policia-reporta-agente-herido-tiroteo-atrincheramiento-avenida-ecologica_1111425.html",
+   "https://hoy.com.do/el-pais/reportan-tiroteo-avenida-ecologica-sde_1111406.html",
+   "https://eldia.com.do/nuevo-incidente-en-santo-domingo-este-hombres-armados-se-atrincheran-en-la-avenida-ecologica-y-hieren-a-un-policia/",
+   "https://elnacional.com.do/nacionales/tiroteo-avenida-ecologica-personas-estarian-atrincheradas-reportan-herido_588400.html",
+   "https://listindiario.com/la-republica/ciudad/20261209/policia-grupo-armado-esta-atrincherado-avenida-ecologica_933224.html",
+   "https://acento.com.do/actualidad/reportan-nuevo-tiroteo-en-santo-domingo-este-esta-vez-en-la-avenida-ecologica-9805379.html",
+   "https://deultimominuto.com/nacionales/policia-reporta-agente/",
+   "https://panorama.com.do/reportan-tiroteo-durante-operativo-policial-en-avenida-ecologica/",
+   "https://remolacha.net/2026/12/hieren-policia-durante-incidente-en-la-avenida-ecologica/"
+  ],
+  "figuras": [],
+  "video": "https://n.com.do/2026/12/09/pn-reporta-agente-herido-durante-intervencion-con-personas-atrincheradas-en-avenida-ecologica/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 10,
   "tipo": "otro"
  }
 ]
