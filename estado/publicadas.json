@@ -1,40 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-03T20:51:19+00:00",
-  "tema": "República Dominicana asume la presidencia pro tempore del Comité Latinoamericano de Seguridad Interior (Clasi)",
-  "titulo": "La República Dominicana asume desde Bruselas la presidencia del Comité Latinoamericano de Seguridad Interior",
-  "urls": [
-   "https://n.com.do/2026/12/03/rd-asume-presidencia-del-comite-latinoamericano-de-seguridad-interior/",
-   "https://eldinero.com.do/390844/republica-dominicana-asume-la-presidencia-del-clasi-y-prioriza-la-cooperacion-regional-en-seguridad/",
-   "https://panorama.com.do/rd-asume-la-presidencia-pro-tempore-del-comite-latinoamericano-de-seguridad-interior/",
-   "https://presidencia.gob.do/noticias/la-republica-dominicana-asume-la-presidencia-pro-tempore-del-comite-latinoamericano-de"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-2.03.18-PM.webp",
-  "huella": "747574345474f4b5",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-03T20:52:04+00:00",
-  "tema": "Gobierno inicia el pago del doble sueldo (sueldo 13) para servidores públicos",
-  "titulo": "Gobierno inicia este jueves el pago de la regalía pascual con un monto de 35,619 millones de pesos",
-  "urls": [
-   "https://www.diariolibre.com/economia/consumo/2026/12/03/gobierno-tiene-previsto-iniciar-hoy-el-pago-del-doble-sueldo/3739192",
-   "https://elnacional.com.do/economia/uasd-empieza-pagar-doble-sueldo_587878.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/03/6b11b9496de82.jpeg",
-  "huella": "460101035159c8c8",
-  "figuras": [],
-  "video": null
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
@@ -2853,5 +2818,44 @@
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "tiktok": true,
+  "fecha": "2026-12-10T20:56:27+00:00",
+  "tema": "Reportan presunto asalto y despliegue del DICRIM en plaza comercial de Piantini",
+  "titulo": "Agentes policiales rodean plaza comercial en Piantini ante alerta de presunto asalto",
+  "urls": [
+   "https://n.com.do/2026/12/10/reportan-presunto-asalto-en-plaza-comercial-en-piantini-agentes-del-dicrim-rodearon-el-lugar/",
+   "https://deultimominuto.com/nacionales/asalto-plaza-piantini/"
+  ],
+  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/Escena-urbana-con-tiendas-y-vehiculos.png",
+  "huella": "6e2252580b1c1f7d",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-10T20:57:40+00:00",
+  "tema": "Gadi Eisenkot desplaza a Netanyahu y asume como primer ministro de Israel",
+  "titulo": "Gadi Eisenkot asume como primer ministro de Israel tras derrotar a Benjamin Netanyahu en el Parlamento",
+  "urls": [
+   "https://n.com.do/2026/12/10/eisenkot-derrota-a-netanyahu-en-una-votacion-historica-en-israel/",
+   "https://elnacional.com.do/mundo/gadi-eisenkot-primer-ministro-israel-derrotar-netanyahu-urnas-parlamento_588493.html",
+   "https://acento.com.do/bbc-news-mundo/gadi-eisenkot-reemplaza-a-netanyahu-como-primer-ministro-de-israel-tras-ganar-la-votacion-en-el-parlamento-9806008.html",
+   "https://remolacha.net/2026/12/eisenkot/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/10/6b1b0c6158b69.jpeg",
+  "huella": "1919396969cd3d7c",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "politica"
  }
 ]
