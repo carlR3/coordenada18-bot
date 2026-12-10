@@ -4,63 +4,6 @@
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
-  "fecha": "2026-12-03T18:34:33+00:00",
-  "tema": "Operación Criptox destapa red de narcotráfico que operaba con catálogos digitales y precios",
-  "titulo": "Ministerio Público vincula red de <a class='text-amber-400'>Operación Criptox con plantaciones de marihuana en San José de Ocoa",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/justicia/2026/12/03/operacion-criptox-investigan-vinculos-con-plantaciones-de-marihuana/3739151",
-   "https://www.diariolibre.com/actualidad/justicia/2026/12/03/conoce-quienes-son-los-imputados-en-la-operacion-criptox/3738894",
-   "https://eldia.com.do/red-criminal-del-caso-criptox-usaba-catalogo-con-precios-y-promociones-como-el-mejor-paladar-para-vender-drogas/",
-   "https://eldia.com.do/red-del-caso-criptox-gano-mas-de-rd3-1-millones-publicitando-drogas-como-alimentos-de-primera-necesidad/",
-   "https://eldia.com.do/drogas-con-precios-en-dolares-y-catalogos-digitales-el-negocio-que-destapa-la-operacion-criptox/",
-   "https://remolacha.net/2026/12/miembros-operacion-criptox/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/1b15edb1-9281-4ffa-a8d9-e338ae31b96d-1200x675.webp",
-  "huella": "bc59594b872f676e",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-03T18:36:18+00:00",
-  "tema": "El Estado dominicano se querella contra la minera Falconbridge por lavado y estafa",
-  "titulo": "El Estado se querella contra ejecutivos de Falcondo por un fraude superior a RD$13,000 millones",
-  "urls": [
-   "https://www.diariolibre.com/economia/negocios/2026/12/03/el-estado-se-querella-contra-la-minera-falconbridge/3739100",
-   "https://listindiario.com/la-republica/justicia/20261203/apoderan-procuraduria-denuncia-penal-ejecutivos-falcondo-presunta-defraudacion-tributaria-superior-rd-13-000-millones_932490.html",
-   "https://almomento.net/estado-dominicano-demanda-a-falcondo-por-lavado-y-estafa/",
-   "https://remolacha.net/2026/12/gobierno-acusa-a-falcondo-de-defraudacion-tributaria/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2026/07/13/6a558c8d5e9f6.jpeg",
-  "huella": "2c18386868d1c6cb",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-03T18:43:48+00:00",
-  "tema": "Operación Criptox destapa red de narcotráfico que operaba con catálogos digitales y precios",
-  "titulo": "Operación Criptox: Ministerio Público vincula red de narcotráfico digital con plantaciones de marihuana en Ocoa",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/justicia/2026/12/03/operacion-criptox-investigan-vinculos-con-plantaciones-de-marihuana/3739151",
-   "https://www.diariolibre.com/actualidad/justicia/2026/12/03/conoce-quienes-son-los-imputados-en-la-operacion-criptox/3738894",
-   "https://eldia.com.do/red-criminal-del-caso-criptox-usaba-catalogo-con-precios-y-promociones-como-el-mejor-paladar-para-vender-drogas/",
-   "https://eldia.com.do/red-del-caso-criptox-gano-mas-de-rd3-1-millones-publicitando-drogas-como-alimentos-de-primera-necesidad/",
-   "https://eldia.com.do/drogas-con-precios-en-dolares-y-catalogos-digitales-el-negocio-que-destapa-la-operacion-criptox/",
-   "https://remolacha.net/2026/12/miembros-operacion-criptox/"
-  ],
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
   "fecha": "2026-12-03T20:51:19+00:00",
   "tema": "República Dominicana asume la presidencia pro tempore del Comité Latinoamericano de Seguridad Interior (Clasi)",
   "titulo": "La República Dominicana asume desde Bruselas la presidencia del Comité Latinoamericano de Seguridad Interior",
@@ -2884,6 +2827,31 @@
   "carril_reel": "global",
   "carril": "global",
   "viral": 10,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-10T19:02:50+00:00",
+  "tema": "Policías caídos en cumplimiento del deber en SDE",
+  "titulo": "Tres agentes de la Policía Nacional murieron durante operativos violentos en Santo Domingo Este",
+  "urls": [
+   "https://hoy.com.do/el-pais/dieron-vida-proteger-personas-sanas-trabajo-son-tres-policias-caidos-sde_1111487.html",
+   "https://eldia.com.do/caidos-en-el-cumplimiento-del-deber/",
+   "https://eldia.com.do/nueve-hijos-en-la-orfandad-y-mas-de-55-anos-de-servicio-el-rostro-humano-detras-de-los-tres-policias-caidos-en-santo-domingo-este/",
+   "https://listindiario.com/la-republica/20261210/12-horas-murieron-tres-policias-balaceras_933279.html",
+   "https://noticiassin.com/pais/nacional/2026/12/10/director-general-de-la-policia-lamenta-muerte-de-tres-agentes-2186415/",
+   "https://panorama.com.do/director-de-la-pn-lamenta-muerte-de-tres-agentes-y-asegura-que-continuaran-los-operativos/",
+   "https://panorama.com.do/al-menos-20-policias-han-perdido-la-vida-en-2026-ocho-en-cumplimiento-de-sus-funciones/",
+   "https://remolacha.net/2026/12/nueve-hijos-quedan-huerfanos-tras-muerte-de-policias/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/10/6b1ad81fe4c75.jpeg",
+  "huella": "15994bcb9ba2a6e6",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
   "tipo": "otro"
  }
 ]
