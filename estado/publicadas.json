@@ -1,21 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-03T20:56:12+00:00",
-  "tema": "República Dominicana asume la presidencia pro tempore del Comité Latinoamericano de Seguridad Interior (Clasi)",
-  "titulo": "República Dominicana asume la presidencia del Clasi para liderar seguridad regional desde Bruselas",
-  "urls": [
-   "https://n.com.do/2026/12/03/rd-asume-presidencia-del-comite-latinoamericano-de-seguridad-interior/",
-   "https://eldinero.com.do/390844/republica-dominicana-asume-la-presidencia-del-clasi-y-prioriza-la-cooperacion-regional-en-seguridad/",
-   "https://panorama.com.do/rd-asume-la-presidencia-pro-tempore-del-comite-latinoamericano-de-seguridad-interior/",
-   "https://presidencia.gob.do/noticias/la-republica-dominicana-asume-la-presidencia-pro-tempore-del-comite-latinoamericano-de"
-  ],
-  "figuras": [],
-  "video": null
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_img": true,
@@ -2857,5 +2841,64 @@
   "carril": "global",
   "viral": 8,
   "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-10T22:56:26+00:00",
+  "tema": "El exponente urbano Lil Naay sale de prisión tras acuerdo y asegura que cambiará de rumbo",
+  "titulo": "Lil Naay sale en libertad tras acuerdo con la Fiscalía por el caso Criptox",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/10/glizzy-zaza-lil-naay-alcanza-acuerdo-con-el-ministerio-publico/3745806",
+   "https://elnuevodiario.com.do/lil-naay-sale-de-prision-y-promete-ser-diferente-tras-caso-criptox/",
+   "https://elnacional.com.do/nacionales/judicial/gracias-oraban-bandido-lil-naay-habla-salir-carcel_588501.html",
+   "https://deultimominuto.com/entretenimiento/naay-libertad-promete-cambios/",
+   "https://remolacha.net/2026/12/lil-naay-queda-en-libertad/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/10/6b1b2a06ec550.jpeg",
+  "huella": "a422326261616261",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-10T22:57:04+00:00",
+  "tema": "Consternación y angustia por la desaparición de la estudiante universitaria Francheska Peralta",
+  "titulo": "Policía mantiene la búsqueda de Francheska Peralta y desmiente rumores sobre su hallazgo",
+  "urls": [
+   "https://hoy.com.do/el-pais/policia-dice-continua-busqueda-joven-francheska-peralta_1111427.html",
+   "https://listindiario.com/la-republica/20261210/desaparicion-francheska-peralta-continua-investigacion_933314.html",
+   "https://cdn.com.do/nacionales/uasd-expresa-preocupacion-por-desaparicion-de-francheska-peralta/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/09/6b19f4b33c928.jpeg",
+  "huella": "72736a68e8b03c7e",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-10T23:01:46+00:00",
+  "tema": "El FBI nombra a Donald Trump como 'agente especial honorario' durante graduación de la agencia",
+  "titulo": "El FBI designa a Donald Trump como agente especial honorario durante una graduación en Virginia",
+  "urls": [
+   "https://www.diariolibre.com/usa/actualidad/2026/12/10/donald-trump-nombrado-agente-especial-fbi/3745688",
+   "https://n.com.do/2026/12/10/el-fbi-nombra-a-trump-agente-especial-honorario-durante-ceremonia-de-graduacion-de-agencia/",
+   "https://remolacha.net/2026/12/trump-es-nombrado-agente-honorario-del-fbi/"
+  ],
+  "figuras": [],
+  "video": "https://n.com.do/2026/12/10/el-fbi-nombra-a-trump-agente-especial-honorario-durante-ceremonia-de-graduacion-de-agencia/",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
