@@ -32,7 +32,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
+      # ref: la rama al día → la ronda arranca con el historial más nuevo, aunque haya esperado en cola detrás de otra
+      # (sin esto toma el historial de cuando se programó y al final GitHub rechaza el guardado)
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -107,4 +111,4 @@ jobs:
           git config user.name "coordenada18-bot"
           git config user.email "coordenada18-bot@users.noreply.github.com"
           git add estado/
-          git diff --cached --quiet || (git commit -m "Historial de la ronda" && git push)
+          git diff --cached --quiet || (git commit -m "Historial de la ronda" && (git push || (git pull -q --rebase && git push)))
