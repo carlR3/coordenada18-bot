@@ -4,40 +4,6 @@
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
-  "fecha": "2026-12-03T23:17:24+00:00",
-  "tema": "Expresidente Iván Duque elogia gestión de Luis Abinader y lo califica como un demócrata integral",
-  "titulo": "Iván Duque define a Luis Abinader como un demócrata integral y destaca su vocación de servicio",
-  "urls": [
-   "https://n.com.do/2026/12/03/ivan-duque-expresa-su-admiracion-a-abinader-y-lo-define-como-un-democrata-integral/",
-   "https://elnacional.com.do/nacionales/expresidente-colombia-resalta-merito-presidente-abinader_587884.html"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/Retrato-profesional-ante-estanteria-de-libros.webp",
-  "huella": "555d30b9c9c8c8cc",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-03T23:18:36+00:00",
-  "tema": "Apresan a presunto responsable del asesinato a tiros de dirigente del PLD y acompañante en Bahoruco",
-  "titulo": "Un detenido por muerte a tiros de dirigente del PLD y su acompañante en Bahoruco",
-  "urls": [
-   "https://hoy.com.do/el-pais/detenido-muerte-dirigente-pld-acompanante-bahoruco-habria-sido-viejas-rinas_1110805.html",
-   "https://listindiario.com/la-republica/20261203/matan-tiros-dirigente-pld-hombre-galvan-provincia-bahoruco_932483.html",
-   "https://almomento.net/matan-a-balazos-dirigente-pld-y-su-acompanante-en-bahoruco/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/12/03/6b117b5cf22cc.r_d.250-313-0.jpeg",
-  "huella": "22a1a3a3ebc9c9c8",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
   "fecha": "2026-12-04T11:32:46+00:00",
   "tema": "Indomet pronostica cielo soleado con chubascos y tronadas en varias provincias este viernes",
   "titulo": "Indomet prevé mañana soleada y aguaceros con tronadas en la tarde para varias provincias este viernes",
@@ -2899,6 +2865,57 @@
   "carril_reel": "global",
   "carril": "global",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-11T00:42:57+00:00",
+  "tema": "Festival Presidente 2026: jornada laboral reducida",
+  "titulo": "El MAP dispuso que las oficinas estatales cierren a las 2:00 de la tarde por el Festival Presidente",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/10/map-reduce-jornada-laboral-por-festival-presidente/3745961",
+   "https://n.com.do/2026/12/10/map-dispone-jornada-laboral-en-el-sector-publico-hasta-las-200-pm-por-el-festival-presidente/",
+   "https://hoy.com.do/el-pais/map-reduce-jornada-laboral-sector-publico-festival-presidente-hora_1111511.html",
+   "https://eldia.com.do/el-festival-presidente-inicia-este-viernes-con-con-una-cartelera-que-reunira-a-artistas-nacionales-e-internacionales/",
+   "https://elnacional.com.do/nacionales/recoger-temprano-gobierno-manda-empleados-publicos-casas-festival-presidente_588499.html",
+   "https://elnacional.com.do/fama-y-vida/tendencias/cuidado-calor-esto-debes-evitar-deshidratacion-festival-presidente_588472.html",
+   "https://listindiario.com/la-republica/gobierno/20261210/gobierno-reduce-jornada-laboral-instituciones-festival-presidente_933343.html",
+   "https://listindiario.com/entretenimiento/conciertos/20261210/programacion-festival-presidente-2026-cartel-horarios-escenarios_933322.html",
+   "https://acento.com.do/actualidad/festival-presidente-2026-intrant-anuncia-rutas-alternas-y-restricciones-de-transito-este-11-y-12-de-diciembre-9805988.html",
+   "https://eldinero.com.do/391515/festival-presidente-2026-proyecta-el-talento-y-el-turismo-dominicano-ante-el-mundo/",
+   "https://panorama.com.do/intrant-pide-a-vehiculos-de-carga-utilizar-la-circunvalacion-por-festival-presidente/",
+   "https://remolacha.net/2026/12/horario-laboral-festival-presidente/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2025/09/MAP-5.jpg",
+  "huella": "8c80aca4c0b4806a",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-11T00:44:58+00:00",
+  "tema": "Mosquitos prefieren a personas que beben cerveza",
+  "titulo": "Estudio revela que los mosquitos prefieren picar a quienes beben cerveza y comparten cama",
+  "urls": [
+   "https://hoy.com.do/el-mundo/mosquitos-prefieren-personas-beben-cerveza-comparten-cama_1111514.html",
+   "https://elnacional.com.do/fama-y-vida/ciencia-y-tecnologia/mosquitos-prefieren-quienes-beben-cerveza-comparten-cama_588507.html",
+   "https://listindiario.com/la-vida/salud/20261210/mosquitos-prefieren-personas-beben-cerveza-comparten-cama_933350.html",
+   "https://remolacha.net/2026/12/cerveza-mosquitos/",
+   "https://www.diariolibre.com/revista/buena-vida/2026/12/10/los-mosquitos-prefieren-a-las-personas-que-toman-cerveza/3745872"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1b1c2ab224c.r_d.999-678-9615.jpeg",
+  "huella": "1f0f0f1e1d1f3f4f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
