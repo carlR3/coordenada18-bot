@@ -2962,5 +2962,67 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-11T04:09:41+00:00",
+  "tema": "Asaltan tienda de lujo en Piantini y roban más de 100 mil dólares",
+  "titulo": "Asaltantes armados roban más de 100 mil dólares en tienda de lujo en Piantini",
+  "urls": [
+   "https://n.com.do/2026/12/10/policia-nacional-activo-la-busqueda-de-responsables-asalto-a-tienda-en-piantini/",
+   "https://hoy.com.do/el-pais/asaltantes-entran-tienda-articulos-lujo-piantini_1111563.html",
+   "https://elnacional.com.do/nacionales/asalto-piantini-amordazan-empleado-roban-us-100-000-joyas-lujo_588504.html",
+   "https://listindiario.com/la-republica/ciudad/20261210/registra-asalto-plaza-piantini_933362.html",
+   "https://remolacha.net/2026/12/duena-de-tienda-en-piantini-relata-como-fue-perpetrado-el-asalto-video/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/images-55.jpg",
+  "huella": "c76363dbd7371d5f",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-11T04:10:07+00:00",
+  "tema": "Dictan tres meses de prisión preventiva a Eliezer Salvador",
+  "titulo": "Dictan tres meses de prisión preventiva a Eliezer Salvador por la muerte de Melissa Medina",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/10/dictan-tres-meses-de-prision-preventiva-a-eliezer-salvador/3746287",
+   "https://listindiario.com/la-republica/justicia/20261210/dictan-tres-meses-prision-preventiva-conta-chey-muerte-melissa-medina_933418.html",
+   "https://cdn.com.do/nacionales/tribunal-sigue-audiencia-de-coercion-por-muerte-de-melissa-medina/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/11/dictan-tres-meses-de-prision-preventiva-a-eliezer-salvador-6e53bd75-focus-0-0-1200-675.jpg",
+  "huella": "61cc8aaaa82cb098",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-11T04:21:26+00:00",
+  "tema": "Asaltan tienda de lujo en Piantini y roban más de 100 mil dólares",
+  "titulo": "Asaltan tienda de lujo en Piantini y roban más de cien mil dólares en artículos",
+  "urls": [
+   "https://n.com.do/2026/12/10/policia-nacional-activo-la-busqueda-de-responsables-asalto-a-tienda-en-piantini/",
+   "https://hoy.com.do/el-pais/asaltantes-entran-tienda-articulos-lujo-piantini_1111563.html",
+   "https://elnacional.com.do/nacionales/asalto-piantini-amordazan-empleado-roban-us-100-000-joyas-lujo_588504.html",
+   "https://listindiario.com/la-republica/ciudad/20261210/registra-asalto-plaza-piantini_933362.html",
+   "https://remolacha.net/2026/12/duena-de-tienda-en-piantini-relata-como-fue-perpetrado-el-asalto-video/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
