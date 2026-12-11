@@ -4,55 +4,6 @@
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
-  "fecha": "2026-12-04T19:43:57+00:00",
-  "tema": "Dirección General de Juegos de Azar insta a denunciar pago irregular de sobrepremios en bancas",
-  "titulo": "Dirección General de Juegos de Azar prohíbe sobrepremios y fija multas millonarias a bancas",
-  "urls": [
-   "https://listindiario.com/la-republica/20261204/dgja-establece-nuevas-medidas-prevenir-lavado-activos-bancas-loteria_932626.html",
-   "https://noticiassin.com/pais/nacional/2026/12/04/dgja-llama-a-denunciar-sobrepremios-en-bancas-de-loteria-2182626/",
-   "https://acento.com.do/noticias/juegos-de-azar-pide-denunciar-el-pago-de-sobrepremios-en-bancas-de-loteria-y-apuestas-deportivas-9802379.html"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2026/10/29/6ae3da148ab1c.jpeg",
-  "huella": "b7e78d1d393d776f",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-04T19:45:14+00:00",
-  "tema": "Arrestan en EE. UU. a hombre buscado por el homicidio de su pareja en RD",
-  "titulo": "Arrestan en Estados Unidos a Adepoju Andrew Adedayo por la muerte de su pareja en RD",
-  "urls": [
-   "https://elnacional.com.do/nacionales/judicial/arrestan-estados-unidos-hombre-requerido-matar-carbonizar-pareja-rd_587975.html",
-   "https://noticiassin.com/pais/nacional/2026/12/04/ee-uu-arresta-a-solicitado-por-matar-e-incinerar-a-pareja-dominicana-2182644/"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/04/6b1311bb19095.jpeg",
-  "huella": "633333374743131b",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-04T19:49:15+00:00",
-  "tema": "Dirección General de Juegos de Azar insta a denunciar pago irregular de sobrepremios en bancas",
-  "titulo": "DGJA establece nuevas medidas para prevenir el lavado de activos en bancas de lotería",
-  "urls": [
-   "https://listindiario.com/la-republica/20261204/dgja-establece-nuevas-medidas-prevenir-lavado-activos-bancas-loteria_932626.html",
-   "https://noticiassin.com/pais/nacional/2026/12/04/dgja-llama-a-denunciar-sobrepremios-en-bancas-de-loteria-2182626/",
-   "https://acento.com.do/noticias/juegos-de-azar-pide-denunciar-el-pago-de-sobrepremios-en-bancas-de-loteria-y-apuestas-deportivas-9802379.html"
-  ],
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
   "fecha": "2026-12-04T21:25:16+00:00",
   "tema": "Gobierno congela los precios de los combustibles para la semana del 4 al 11 de diciembre con subsidio",
   "titulo": "El Gobierno mantiene congelados los precios de los principales combustibles con un nuevo subsidio estatal",
@@ -2912,6 +2863,65 @@
   "carril_reel": "global",
   "carril": "global",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-11T20:51:03+00:00",
+  "tema": "Gobierno mantiene subsidio y congela precios de los combustibles esta semana",
+  "titulo": "Gobierno mantendrá congelados los combustibles principales con subsidio de 366.2 millones de pesos",
+  "urls": [
+   "https://acento.com.do/actualidad/precios-de-los-combustibles-se-mantendran-sin-variacion-2-9806749.html",
+   "https://deultimominuto.com/economia/gobierno-congela-combustibles-10/",
+   "https://eldinero.com.do/391648/gobierno-destina-rd366-2-millones-para-mantener-congelados-precios-de-los-combustibles/"
+  ],
+  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/05/Combustibles-PORT-CDN-1068x600-1.jpg",
+  "huella": "b4b4b4b4acb48ced",
+  "figuras": [
+   "c3"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-11T20:51:41+00:00",
+  "tema": "Trump anuncia tregua navideña entre Rusia y Ucrania con canje masivo de prisioneros",
+  "titulo": "Putin acepta tregua navideña y canje de prisioneros con Ucrania, según Trump",
+  "urls": [
+   "https://n.com.do/2026/12/11/trump-alto-fuego-rusia-ucrania-navidad-2026/",
+   "https://cdn.com.do/internacionales/trump-dice-que-putin-acepta-treguas-y-canje-de-3-404-prisioneros/",
+   "https://almomento.net/putin-y-trump-acuerdan-alto-el-fuego-ucrania-por-festividades/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Donald_Trump.webp",
+  "huella": "524e4e6d6c6cda9c",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-11T20:58:41+00:00",
+  "tema": "Trump anuncia tregua navideña entre Rusia y Ucrania con canje masivo de prisioneros",
+  "titulo": "Vladímir Putin y Donald Trump acuerdan treguas navideñas y un canje de prisioneros",
+  "urls": [
+   "https://n.com.do/2026/12/11/trump-alto-fuego-rusia-ucrania-navidad-2026/",
+   "https://cdn.com.do/internacionales/trump-dice-que-putin-acepta-treguas-y-canje-de-3-404-prisioneros/",
+   "https://almomento.net/putin-y-trump-acuerdan-alto-el-fuego-ucrania-por-festividades/"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=1472953751627886",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 9,
   "tipo": "otro"
  }
 ]
