@@ -4,42 +4,6 @@
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
-  "fecha": "2026-12-04T15:40:21+00:00",
-  "tema": "Presidente Abinader entregará títulos de propiedad e inaugurará diversas obras este domingo en Azua",
-  "titulo": "El presidente Luis Abinader entregará 570 títulos e inaugurará varias obras en Azua y Santo Domingo",
-  "urls": [
-   "https://n.com.do/2026/12/04/abinader-entregara-titulos-de-propiedad-e-inaugurara-varias-obras-este-domingo-en-azua/",
-   "https://elnuevodiario.com.do/presidente-abinader-entregara-titulos-de-propiedad-e-inaugurara-varias-obras-en-azua/",
-   "https://noticiassin.com/pais/provincias/2026/12/04/abinader-entregara-570-titulos-e-inaugurara-obras-en-azua-2182441/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/ABINADER-ENTREGARA-e1796397624354.webp",
-  "huella": "f0c8db9945745072",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-04T15:43:04+00:00",
-  "tema": "ADP resuelve dejar sin efecto paralizaciones y retomar el horario habitual en las escuelas a partir del lunes",
-  "titulo": "La ADP suspende los recortes de horario y retomará la docencia regular desde el 7 de diciembre",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/educacion/2026/12/04/escuelas-retomaran-su-horario-habitual-tras-disposicion-de-la-adp/3740056",
-   "https://elnacional.com.do/nacionales/adp-recula-deja-efecto-paralizaciones-escuelas-publica-gran-santo-domingo_587935.html",
-   "https://listindiario.com/la-republica/educacion/20261204/adp-advierte-retomara-paros-proximo-lunes_932578.html",
-   "https://cdn.com.do/nacionales/clases-volveran-a-su-horario-regular-a-partir-del-7-de-diciembre/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/03/6b1219eaa74a2.jpeg",
-  "huella": "c6465a1a5646dced",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
   "fecha": "2026-12-04T17:31:27+00:00",
   "tema": "Ministro de Defensa confirma que paracaidista accidentado en Dajabón se encuentra estable",
   "titulo": "Paracaidista militar sufre accidente en Dajabón y el Ministerio de Defensa confirma que está estable",
@@ -2932,6 +2896,74 @@
   "figuras": [],
   "video": null,
   "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-11T17:15:41+00:00",
+  "tema": "Embargan cuentas de la ADP por RD$800 millones tras paros docentes",
+  "titulo": "Embargan las cuentas bancarias de la ADP tras reclamos judiciales de asociaciones de padres por huelgas",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/11/embargan-cuentas-de-la-adp-por-reclamo-de-rd800-millones/3746820",
+   "https://elnacional.com.do/nacionales/embargan-cuentas-adp-rd-1-600-millones-paralizacion-docencia-boca-chica_588553.html",
+   "https://elnacional.com.do/nacionales/rafael-santos-afirma-narcosindicalismo-apodera-adp-igual-decada-anos-70_588571.html",
+   "https://listindiario.com/la-republica/educacion/20261211/adp-denuncia-acciones-embargo-cuentas-paralizacion-docencia_933438.html"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/08/20/adp-denuncia-condiciones-inadecuadas-para-inicio-ano-escolar-ae95b969-focus-0.02-min0.5-1200-675.jpg",
+  "huella": "830f06b79c436724",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-11T17:18:49+00:00",
+  "tema": "Pívot dominicano Ángel Delgado regresa a la Liga Española de Baloncesto",
+  "titulo": "El pívot dominicano Ángel Delgado regresa a la Liga española tras fichar por el club Lleida",
+  "urls": [
+   "https://www.diariolibre.com/deportes/baloncesto/2026/12/11/el-pivot-dominicano-angel-delgado-regresa-a-la-liga-espanola/3746591",
+   "https://hoy.com.do/deportes/baloncesto/angel-delgado-vuelve-liga-espanola-ficha-lleida-salir-fondo-tabla_1111583.html",
+   "https://listindiario.com/el-deporte/20261211/pivot-dominicano-angel-delgado-regresa-liga-espanola-ficha-lleida_933425.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/05/690c0df798377.jpeg",
+  "huella": "631e1b034b4b4f4e",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-11T17:23:28+00:00",
+  "tema": "Incendio de gran magnitud en tienda de repuestos en la 27 de Febrero",
+  "titulo": "Bomberos sofocan incendio en tienda de repuestos cercana a estación de gas en la 27 de Febrero",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/11/bomberos-combaten-incendio-en-tienda-de-repuestos-lbc-auto-parts/3746804",
+   "https://n.com.do/2026/12/11/bomberos-logran-controlar-incendio-en-repuesto-de-vehiculos/",
+   "https://n.com.do/2026/12/11/bomberos-incendio-planta-gas-27-febrero-privada/",
+   "https://hoy.com.do/el-pais/incendio-afecta-empresa-autopartes-proximo-estacion-glp-27-febrero_1111602.html",
+   "https://hoy.com.do/el-pais/desvian-transito-avenida-27-febrero-incendio-son-rutas-alternas_1111606.html",
+   "https://elnacional.com.do/nacionales/incendio-registra-proximo-estacion-gas-avenida-27-febrero_588577.html",
+   "https://listindiario.com/la-republica/20261211/reporta-incendio-cerca-estacion-gas-avenida-27-febrero_933440.html",
+   "https://noticiassin.com/pais/nacional/2026/12/11/digesett-anuncia-desvio-temporal-en-la-27-de-febrero-por-incendio-2187163/",
+   "https://acento.com.do/actualidad/reportan-incendio-de-gran-magnitud-en-la-27-de-febrero-9806474.html",
+   "https://deultimominuto.com/nacionales/reportan-incendio-en-edificacion/",
+   "https://panorama.com.do/bomberos-controlan-en-un-90-incendio-registrado-en-la-avenida-27-febrero/",
+   "https://panorama.com.do/atencion-conductores-digesett-habilita-desvio-en-la-27-de-febrero-con-privada-por-incendio/"
+  ],
+  "figuras": [],
+  "video": "https://n.com.do/2026/12/11/bomberos-incendio-planta-gas-27-febrero-privada/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
  }
