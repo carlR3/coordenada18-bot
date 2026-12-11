@@ -4,112 +4,6 @@
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
-  "fecha": "2026-12-04T17:31:27+00:00",
-  "tema": "Ministro de Defensa confirma que paracaidista accidentado en Dajabón se encuentra estable",
-  "titulo": "Paracaidista militar sufre accidente en Dajabón y el Ministerio de Defensa confirma que está estable",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/nacional/2026/12/04/accidente-paracaidista-dajabon-durante-ejercicio-militar/3740101",
-   "https://www.diariolibre.com/actualidad/nacional/2026/12/04/paracaidista-sufre-accidente-en-dajabon-durante-ejercicios-militares/3740020",
-   "https://n.com.do/2026/12/04/ministro-de-defensa-confirma-estabilidad-de-paracaidista-accidentado-durante-ejercicios-militares-en-dajabon/",
-   "https://n.com.do/2026/12/04/paracaidista-resulta-lesionado-durante-ejercicios-militares-en-la-zona-fronteriza-de-dajabon/",
-   "https://hoy.com.do/el-pais/provincias/ministro-defensa-revela-encuentra-raso-accidente-paracaidas_1110881.html",
-   "https://hoy.com.do/el-pais/cae-paracaidista-ejercicios-militares-frontera_1110876.html",
-   "https://eldia.com.do/ministro-de-defensa-confirma-que-soldado-accidentado-en-salto-en-paracaidas-esta-estable/",
-   "https://listindiario.com/la-republica/20261204/encuentra-estable-militar-le-fallo-paracaidas-practica-frontera_932614.html",
-   "https://listindiario.com/la-republica/20261204/cae-militar-fallar-paracaidas-ejercicio-fuerzas-armadas-dajabon_932610.html",
-   "https://acento.com.do/actualidad/paracaidista-accidentado-durante-ejercicios-militares-en-dajabon-permanece-estable-9802251.html",
-   "https://acento.com.do/actualidad/paracaidista-sufre-accidente-durante-ejercicios-militares-en-dajabon-9802219.html",
-   "https://panorama.com.do/ministro-de-defensa-asegura-que-paracaidista-accidentado-en-dajabon-se-encuentra-estable/",
-   "https://remolacha.net/2026/12/fallo-paracaidas/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/04/paracaidista-sufre-accidente-en-dajabon-durante-ejercicios-militares-3ecce8e2-focus-0-0-1200-675.png",
-  "huella": "0800001000000000",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-04T17:32:04+00:00",
-  "tema": "Senado aprueba elevar en RD$75,000 millones el tope de emisión de deuda pública",
-  "titulo": "El Congreso aprueba aumentar en 75 mil millones de pesos el tope de deuda pública",
-  "urls": [
-   "https://www.diariolibre.com/politica/congreso-nacional/2026/12/04/senado-aprueba-aumento-del-tope-de-deuda-en-rd75000-millones/3740152",
-   "https://listindiario.com/la-republica/gobierno/20261204/congreso-autoriza-gobierno-ampliar-valores-deuda-antes-2027_932630.html",
-   "https://deultimominuto.com/nacionales/senado-aprueba-elevar/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/04/senado-aprueba-aumento-del-tope-de-deuda-en-mas-de-rd75000-millones-406cde50-focus-0-0-1200-675.jpg",
-  "huella": "3c0c664c4d5e1a21",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-04T17:36:51+00:00",
-  "tema": "Ministro de Defensa confirma que paracaidista accidentado en Dajabón se encuentra estable",
-  "titulo": "Un paracaidista militar resulta lesionado tras sufrir un accidente durante ejercicios en Dajabón",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/nacional/2026/12/04/accidente-paracaidista-dajabon-durante-ejercicio-militar/3740101",
-   "https://www.diariolibre.com/actualidad/nacional/2026/12/04/paracaidista-sufre-accidente-en-dajabon-durante-ejercicios-militares/3740020",
-   "https://n.com.do/2026/12/04/ministro-de-defensa-confirma-estabilidad-de-paracaidista-accidentado-durante-ejercicios-militares-en-dajabon/",
-   "https://n.com.do/2026/12/04/paracaidista-resulta-lesionado-durante-ejercicios-militares-en-la-zona-fronteriza-de-dajabon/",
-   "https://hoy.com.do/el-pais/provincias/ministro-defensa-revela-encuentra-raso-accidente-paracaidas_1110881.html",
-   "https://hoy.com.do/el-pais/cae-paracaidista-ejercicios-militares-frontera_1110876.html",
-   "https://eldia.com.do/ministro-de-defensa-confirma-que-soldado-accidentado-en-salto-en-paracaidas-esta-estable/",
-   "https://listindiario.com/la-republica/20261204/encuentra-estable-militar-le-fallo-paracaidas-practica-frontera_932614.html",
-   "https://listindiario.com/la-republica/20261204/cae-militar-fallar-paracaidas-ejercicio-fuerzas-armadas-dajabon_932610.html",
-   "https://acento.com.do/actualidad/paracaidista-accidentado-durante-ejercicios-militares-en-dajabon-permanece-estable-9802251.html",
-   "https://acento.com.do/actualidad/paracaidista-sufre-accidente-durante-ejercicios-militares-en-dajabon-9802219.html",
-   "https://panorama.com.do/ministro-de-defensa-asegura-que-paracaidista-accidentado-en-dajabon-se-encuentra-estable/",
-   "https://remolacha.net/2026/12/fallo-paracaidas/"
-  ],
-  "figuras": [],
-  "video": "https://n.com.do/2026/12/04/ministro-de-defensa-confirma-estabilidad-de-paracaidista-accidentado-durante-ejercicios-militares-en-dajabon/"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-04T18:28:34+00:00",
-  "tema": "Tribunal ordena a varios medios desindexar y retirar noticias sobre caso de explotación sexual",
-  "titulo": "Jueza ordena a siete medios desindexar noticias sobre un ciudadano que fue absuelto",
-  "urls": [
-   "https://listindiario.com/la-republica/justicia/20261204/jueza-ordena-medios-retirar-archivos-noticia-sobre-explotacion-mujeres_932632.html",
-   "https://acento.com.do/actualidad/tribunal-ordena-a-varios-medios-desindexar-noticias-sobre-explotacion-sexual-tras-recurso-de-luis-eduardo-lugo-begazo-9802314.html",
-   "https://cdn.com.do/nacionales/justicia/jueza-ordena-desindexar-noticias-de-2020-en-siete-medios/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2026/11/30/6b0e37be765c1.png",
-  "huella": "414dc44d095755cf",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-04T18:29:20+00:00",
-  "tema": "Incendio afecta viviendas en el Ensanche Kennedy; adulto mayor logra salir ileso",
-  "titulo": "Incendio destruye la vivienda de pareja de adultos mayores en el Ensanche Kennedy",
-  "urls": [
-   "https://n.com.do/2026/12/04/investigan-causas-del-incendio-que-afecto-vivienda-en-el-ensanche-kennedy/",
-   "https://hoy.com.do/el-pais/incendio-vivienda-ensanche-kennedy-despierta-residentes-adulto-mayor-logra-salir-ileso_1110879.html",
-   "https://acento.com.do/actualidad/incendio-afecta-al-menos-tres-viviendas-en-el-ensanche-kennedy-9802268.html",
-   "https://panorama.com.do/incendio-destruye-vivienda-de-pareja-de-adultos-mayores-en-el-ensanche-kennedy/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12df293b783.r_d.204-446-34985.png",
-  "huella": "663293626643309a",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
   "fecha": "2026-12-04T19:43:57+00:00",
   "tema": "Dirección General de Juegos de Azar insta a denunciar pago irregular de sobrepremios en bancas",
   "titulo": "Dirección General de Juegos de Azar prohíbe sobrepremios y fija multas millonarias a bancas",
@@ -2965,6 +2859,59 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fecha": "2026-12-11T18:52:36+00:00",
+  "tema": "Giro trágico en caso Francheska Peralta: tío revela que hay un presunto confeso asesino",
+  "titulo": "Familiares piden justicia y localizar el cuerpo de Francheska Peralta tras detención de taxista",
+  "urls": [
+   "https://hoy.com.do/el-pais/agonia-madre-francheska-peralta-me-muriendo-dolor-mi-nina-linda_1111611.html",
+   "https://cdn.com.do/nacionales/tio-de-francheska-lamenta-que-su-asesino-siguiera-en-las-calles/",
+   "https://remolacha.net/2026/12/caso-francheska-peralta/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1c3c925e623.r_d.2874-2043-2192.jpeg",
+  "huella": "3333223232333336",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-11T18:53:41+00:00",
+  "tema": "Vence plazo legal para que el Ministerio Público acuse formalmente en caso SeNaSa",
+  "titulo": "Ministerio Público debe presentar hoy acusación formal contra Santiago Hazim por el caso SeNaSa",
+  "urls": [
+   "https://n.com.do/2026/12/11/vence-plazo-ministerio-publico-acusacion-santiago-hazim-senasa/",
+   "https://listindiario.com/la-republica/20261211/viernes-vence-plazo-mp-presente-acusacion-santiago-hazim-imputados_933427.html"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/08/04/6a7289c522193.jpeg",
+  "huella": "3733333373712524",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "politica"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-11T18:59:07+00:00",
+  "tema": "Museo chileno compra el legendario 'vestido de la venganza' de Lady Di",
+  "titulo": "Museo chileno paga una suma récord por el \"vestido de la venganza\" de la princesa Diana",
+  "urls": [
+   "https://acento.com.do/rfi/museo-chileno-compra-vestido-de-la-venganza-de-diana-para-que-no-caiga-en-manos-de-un-privado-2-9806540.html",
+   "https://acento.com.do/rfi/museo-chileno-compra-vestido-de-la-venganza-de-diana-para-que-no-caiga-en-manos-de-un-privado-9806476.html"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=OuYeorz6oiA",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 7,
   "tipo": "otro"
  }
 ]
