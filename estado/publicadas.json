@@ -2917,5 +2917,50 @@
   "carril": "ambos",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-11T02:17:22+00:00",
+  "tema": "Gremio y denuncias por detención a equipo de prensa de RNN",
+  "titulo": "La Sociedad Dominicana de Diarios condena la agresión y detención a equipo de RNN en la Ecológica",
+  "urls": [
+   "https://hoy.com.do/el-pais/reporteros-necesitan-garantias-informar-advertencia-sdd-detencion-equipo-rnn_1111484.html",
+   "https://hoy.com.do/el-pais/reporteros-agredidos-dicrim-ecologica-recibieron-equipos-averias-criticas_1111503.html",
+   "https://hoy.com.do/el-pais/rnn-denuncia-maltratos-equipo-exige-sanciones-detencion-ecologica_1111478.html",
+   "https://hoy.com.do/el-pais/vocero-policia-pide-disculpas-detencion-periodista-rnn-ecologica_1111477.html",
+   "https://hoy.com.do/el-pais/trataron-animales-periodista-rnn-relata-ocurrido-detencion_1111467.html",
+   "https://listindiario.com/la-republica/20261210/director-policia-da-argumento-sobre-arresto-equipo-rnn-tiroteo_933315.html",
+   "https://listindiario.com/la-republica/20261210/aun-permanece-preso-equipo-prensa-noticias-rnn-apresados-cobertura_933273.html",
+   "https://acento.com.do/actualidad/asociacion-de-egresados-rechaza-que-medios-deleguen-coberturas-de-alto-riesgo-en-personas-sin-formacion-periodistica-9806196.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/10/6b1accac14f79.jpeg",
+  "huella": "0f4d4d0d4d4dadad",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-11T02:17:51+00:00",
+  "tema": "Pro Consumidor sanciona a 50 comercios chinos en RD",
+  "titulo": "Pro Consumidor eleva a 50 los comercios chinos sancionados por operar de manera irregular",
+  "urls": [
+   "https://www.diariolibre.com/economia/negocios/2026/12/10/se-elevan-a-50-los-negocios-chinos-sancionado-por-las-autoridades/3746015",
+   "https://hoy.com.do/economia/proconsumidor-penaliza-50-comercios-chinos-presuntas-irregularidades-ultimas-semanas_1111525.html",
+   "https://eldia.com.do/suman-50-los-comercios-chinos-sancionados-por-pro-consumidor/",
+   "https://almomento.net/pro-consumidor-eleva-a-50-los-comercios-chinos-sancionados/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1b4ec01b593.r_d.323-276-18575.jpeg",
+  "huella": "035e5875744d1939",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "institucional"
  }
 ]
