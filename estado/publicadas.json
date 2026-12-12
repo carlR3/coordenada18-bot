@@ -2885,5 +2885,66 @@
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-12T00:34:20+00:00",
+  "tema": "Don Omar revela que fue criado por un dominicano y expresa agradecimiento a RD",
+  "titulo": "El reguetonero Don Omar revela que fue criado por un dominicano y agradece respaldo",
+  "urls": [
+   "https://cdn.com.do/en-desarrollo/don-omar-agradece-a-rd-y-revela-que-fue-criado-por-un-dominicano/",
+   "https://deultimominuto.com/entretenimiento/don-omar-revela/"
+  ],
+  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/Don-Omar-revela-que-fue-criado-por-un-dominicano-y-agradece-a-RD-por-impulsar-su-carrera-1280x720.webp",
+  "huella": "2323e170b070ccce",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-12T00:34:58+00:00",
+  "tema": "Tiroteo en centro islámico de Milwaukee en EE. UU. deja dos muertos, incluido el atacante",
+  "titulo": "Ataque armado en mezquita de EE. UU. deja un muerto y un agresor abatido",
+  "urls": [
+   "https://elnuevodiario.com.do/dos-muertos-en-un-tiroteo-en-una-mezquita-de-milwaukee-ee-uu-incluido-el-atacante/",
+   "https://listindiario.com/las-mundiales/ee-uu/20261211/autor-tiroteo-centro-islamico-eeuu-mata-persona-abatido_933482.html",
+   "https://noticiassin.com/estados-unidos/2026/12/11/dos-muertos-en-un-tiroteo-en-una-mezquita-de-milwaukee-incluido-el-atacante-2187563/",
+   "https://acento.com.do/internacional/muere-autor-de-tiroteo-en-centro-islamico-de-eeuu-llevaba-esvastica-en-su-chaleco-antibalas-9806855.html"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/11/6b1c8c9807703.jpeg",
+  "huella": "676b0f0e4acc283c",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-12T00:37:55+00:00",
+  "tema": "Periodistas de RNN se querellan contra agentes policiales tras agresión en la avenida Ecológica",
+  "titulo": "Equipo de prensa de RNN se querella contra la Policía Nacional tras agresión en Santo Domingo Este",
+  "urls": [
+   "https://hoy.com.do/el-pais/reporteros-rnn-querellan-policia-califican-burla-palabras-director_1111641.html",
+   "https://eldia.com.do/equipo-de-prensa-de-rnn-presenta-querella-contra-agentes-policiales/",
+   "https://elnacional.com.do/nacionales/policiales/director-pn-arremete-falsos-comunicadores-defiende-capitan-muerto-mina_588591.html",
+   "https://cdn.com.do/nacionales/director-policial-defiende-historial-del-capitan-muerto-en-los-mina/"
+  ],
+  "figuras": [],
+  "video": "https://cdn.com.do/nacionales/director-policial-defiende-historial-del-capitan-muerto-en-los-mina/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
