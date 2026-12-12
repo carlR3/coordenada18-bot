@@ -4,43 +4,6 @@
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
-  "fecha": "2026-12-05T19:29:48+00:00",
-  "tema": "Ministerio de la Mujer realiza iniciativas navideñas encabezadas por Gloria Reyes",
-  "titulo": "Vicepresidenta Raquel Peña encabeza almuerzos navideños en Monte Cristi y Valverde",
-  "urls": [
-   "https://n.com.do/2026/12/05/raquel-pena-comparte-almuerzos-navidenos-con-mas-de-mil-personas-en-monte-cristi-y-valverde/",
-   "https://cdn.com.do/nacionales/regionales/raquel-pena-encabeza-almuerzos-navidenos-en-monte-cristi-y-valverde/",
-   "https://deultimominuto.com/nacionales/raquel-pena-comparte-almuerzos/",
-   "https://presidencia.gob.do/noticias/vicepresidenta-raquel-pena-encabeza-almuerzos-navidenos-en-duarte-y-la-vega"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-2.29.4-PM.webp",
-  "huella": "29a18b8d099b1a12",
-  "figuras": [
-   "c2"
-  ],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-05T19:30:15+00:00",
-  "tema": "Salud Pública confirma el primer caso de cólera en el país y mantiene vigilancia epidemiológica",
-  "titulo": "Salud Pública confirma el primer caso de cólera en el país durante el año 2026",
-  "urls": [
-   "https://eldia.com.do/salud-publica-confirma-primer-caso-positivo-de-colera-de-2026-en-la-altagracia-y-reporta-23-sospechosos/",
-   "https://remolacha.net/2026/12/colera-republica-dominicana/"
-  ],
-  "foto": "https://remolacha.net/wp-content/uploads/2026/12/Emergencia-enfermo-colera-dengue-hospital.jpeg",
-  "huella": "313173797838189b",
-  "figuras": [],
-  "video": null
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
   "fecha": "2026-12-05T20:21:43+00:00",
   "tema": "Aplazan para el miércoles conocimiento de medida de coerción contra Lil Naay e implicados en operación Criptox",
   "titulo": "Aplazan para el 9 de diciembre coerción a Lil Naay e implicados en la Operación Criptox",
@@ -2884,6 +2847,63 @@
   "carril_reel": "global",
   "carril": "ambos",
   "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "fecha": "2026-12-12T19:55:15+00:00",
+  "tema": "Recrean la casa de la película 'Up' con cientos de globos para romper récord mundial de vuelo",
+  "titulo": "Vuelan una réplica de la casa de Up con 609 globos de helio en California",
+  "urls": [
+   "https://n.com.do/2026/12/12/casa-voladora-up-globos-helio-record-mundial/",
+   "https://remolacha.net/2026/12/replica-de-la-casa-de-up-despega-con-609-globos-video/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/¡Como-en-la-pelicula-Recrean-la-casa-de-Up-para-batir-record-mundial-de-vuelo.webp",
+  "huella": "30303c183a359c33",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-12T19:56:24+00:00",
+  "tema": "Yailin La Más Viral arranca su gira por Europa con concierto multitudinario en España",
+  "titulo": "Yailin La Más Viral inicia su gira por Europa con concierto a casa llena en España",
+  "urls": [
+   "https://noticiassin.com/vida-y-estilo/conciertos/2026/12/12/yailin-la-mas-viral-inicia-su-gira-europea-en-girona-espana-2187910/",
+   "https://cdn.com.do/entretenimiento/yailin-la-mas-viral-inicia-el-viral-space-euro-tour-2026/",
+   "https://deultimominuto.com/entretenimiento/yailin-la-mas-viral-gira-2026/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/Yailin-1200x675.webp",
+  "huella": "893967c3693f0b9b",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-12T20:00:42+00:00",
+  "tema": "Policía Nacional prohíbe aguinaldos y fiestas con tarimas en las calles durante la Navidad",
+  "titulo": "Policía prohíbe fiestas con tarimas y aguinaldos en vías públicas durante la Navidad",
+  "urls": [
+   "https://eldia.com.do/policia-nacional-prohibe-aguinaldos-y-fiestas-con-tarimas-en-las-vias-publicas-durante-la-navidad/",
+   "https://noticiassin.com/pais/provincias/2026/12/12/olivence-minaya-prohibe-aguinaldos-y-fiestas-con-tarimas-en-calles-2187874/",
+   "https://remolacha.net/2026/12/aguinaldos-2/"
+  ],
+  "figuras": [],
+  "video": "https://noticiassin.com/pais/provincias/2026/12/12/olivence-minaya-prohibe-aguinaldos-y-fiestas-con-tarimas-en-calles-2187874/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
