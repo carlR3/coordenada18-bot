@@ -2946,5 +2946,71 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-12T02:19:07+00:00",
+  "tema": "Falla eléctrica interrumpe el clásico Águilas vs. Licey en el Quisqueya",
+  "titulo": "Una avería eléctrica interna en el Estadio Quisqueya retrasó 35 minutos el choque entre Águilas y Licey",
+  "urls": [
+   "https://www.diariolibre.com/deportes/beisbol/2026/12/11/estadio-quisqueya-falla-electrica-retrasa-juego-aguilas-vs-licey/3747243",
+   "https://elnuevodiario.com.do/averia-interrumpe-el-servicio-electrico-en-el-estadio-quisqueya-edesur-lo-atribuye-a-una-falla-interna/",
+   "https://noticiassin.com/pais/nacional/2026/12/12/edesur-asiste-al-estadio-quisqueya-tras-falla-electrica-interna-2187631/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/Abigail-youtube-2026-12-11T211439.339-1200x675.webp",
+  "huella": "06068f0b1b6ba705",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-12T02:19:57+00:00",
+  "tema": "Reportan en estado grave de salud al presidente nicaragüense Daniel Ortega",
+  "titulo": "Reportan en estado grave de salud al presidente de Nicaragua, Daniel Ortega",
+  "urls": [
+   "https://n.com.do/2026/12/11/daniel-ortega-estaria-hospitalizado-en-estado-grave-segun-medios-nicaraguenses/",
+   "https://elnuevodiario.com.do/el-presidente-de-nicaragua-esta-grave-de-salud-segun-prensa-nicaraguense/",
+   "https://eldia.com.do/el-presidente-de-nicaragua-daniel-ortega-esta-grave-de-salud-segun-la-prensa-de-nicaragua/",
+   "https://listindiario.com/las-mundiales/america/20261211/presidente-nicaragua-daniel-ortega-esta-grave-salud-reportes_933501.html",
+   "https://noticiassin.com/mundo/2026/12/12/daniel-ortega-esta-grave-y-hospitalizado-segun-prensa-nicaraguense-2187630/",
+   "https://acento.com.do/internacional/daniel-ortega-el-dictador-nicaraguense-esta-grave-de-salud-9806881.html",
+   "https://deultimominuto.com/internacionales/el-presidente-de-nicaragua/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2024/12/29203054/17038759818742-scaled.jpg?resize=1200%2C1200&quality=100&ssl=1",
+  "huella": "8fcdc5266ccc0b8b",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-12T02:29:26+00:00",
+  "tema": "Reportan en estado grave de salud al presidente nicaragüense Daniel Ortega",
+  "titulo": "Reportan en estado grave de salud al mandatario de Nicaragua Daniel Ortega",
+  "urls": [
+   "https://n.com.do/2026/12/11/daniel-ortega-estaria-hospitalizado-en-estado-grave-segun-medios-nicaraguenses/",
+   "https://elnuevodiario.com.do/el-presidente-de-nicaragua-esta-grave-de-salud-segun-prensa-nicaraguense/",
+   "https://eldia.com.do/el-presidente-de-nicaragua-daniel-ortega-esta-grave-de-salud-segun-la-prensa-de-nicaragua/",
+   "https://listindiario.com/las-mundiales/america/20261211/presidente-nicaragua-daniel-ortega-esta-grave-salud-reportes_933501.html",
+   "https://noticiassin.com/mundo/2026/12/12/daniel-ortega-esta-grave-y-hospitalizado-segun-prensa-nicaraguense-2187630/",
+   "https://acento.com.do/internacional/daniel-ortega-el-dictador-nicaraguense-esta-grave-de-salud-9806881.html",
+   "https://deultimominuto.com/internacionales/el-presidente-de-nicaragua/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
