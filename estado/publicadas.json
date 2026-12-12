@@ -3012,5 +3012,43 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-12T04:01:26+00:00",
+  "tema": "EE. UU. presiona a dirigentes de Cuba con exilio u operación militar",
+  "titulo": "EE. UU. evalúa una operación militar en Cuba y presiona la salida de sus líderes",
+  "urls": [
+   "https://elnuevodiario.com.do/ee-uu-analiza-plan-para-operacion-militar-que-cambie-el-poder-en-cuba-dice-the-atlantic/",
+   "https://hoy.com.do/el-mundo/estados-unidos/ee-uu-presiona-lideres-cubanos-exilio-turquia-amenaza-militar-nyt_1111617.html",
+   "https://acento.com.do/internacional/trump-presiona-a-dirigentes-de-cuba-para-que-se-exilien-en-turquia-o-afronten-ataque-militar-9806928.html"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/11/trump_atentado.webp?resize=900%2C600&quality=80&ssl=1",
+  "huella": "8891939c0c5c5c58",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-12T04:01:54+00:00",
+  "tema": "Grand slam de Franchy Cordero sella paliza del Escogido sobre los Toros",
+  "titulo": "Los Leones del Escogido aplastan a los Toros del Este con ofensiva de doce carreras",
+  "urls": [
+   "https://eldia.com.do/leones-derrotana-los-toros-con-bateo-largo-metraje/",
+   "https://deultimominuto.com/deportes/beisbol/escogido-aplasta-a-los-toros-con-grand-slam-de-franchy-cordero/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Leones-Marco-Hernandez-1200x675.webp",
+  "huella": "2f5ec6323a0e2696",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
