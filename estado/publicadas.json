@@ -2866,5 +2866,45 @@
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-13T00:47:44+00:00",
+  "tema": "Ecuador captura al padre de alias Fito en Quito",
+  "titulo": "Autoridades de Ecuador capturan en Quito al padre de alias Fito, acusado de presunto lavado",
+  "urls": [
+   "https://eldia.com.do/ecuador-captura-al-padre-del-narcotraficante-fito-lider-criminal-ecuatoriano-encarcelado-en-ee-uu/",
+   "https://cdn.com.do/internacionales/ecuador-captura-en-quito-al-padre-de-alias-fito/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/policia_ecuador-1200x675.webp",
+  "huella": "64e6e4e4cce6e4c4",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-13T00:48:40+00:00",
+  "tema": "Trump exige leyes juveniles severas tras asesinato de chef en NY",
+  "titulo": "Miles protestan en Estados Unidos para exigir justicia por la muerte de un chef agredido en Nueva York",
+  "urls": [
+   "https://n.com.do/2026/12/12/protestas-eeuu-justicia-muerte-jacky-liang/",
+   "https://listindiario.com/las-mundiales/ee-uu/20261212/trump-pide-cambiar-rapido-leyes-juveniles-asesinato-metro-nueva-york_933571.html",
+   "https://listindiario.com/la-republica/20261212/republica-dominicana-plantea-oea-combatir-crimen-organizado-atacando-financiacion_933545.html",
+   "https://cdn.com.do/internacionales/trump-pide-endurecer-las-leyes-juveniles-tras-muerte-en-el-metro-de-ny/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/image-2026-12-12T190145.358.webp",
+  "huella": "919505170d0d1376",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
