@@ -1,41 +1,5 @@
 [
  {
-  "reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-06T18:38:17+00:00",
-  "tema": "Primer caso de cólera en La Altagracia y muerte por dengue",
-  "titulo": "Salud Pública confirma la primera muerte por dengue y detecta un caso de cólera en el país",
-  "urls": [
-   "https://n.com.do/2026/12/06/detectan-primer-caso-de-colera-en-la-altagracia-y-reportan-muerte-por-dengue/",
-   "https://listindiario.com/la-republica/20261206/salud-publica-confirma-primera-muerte-dengue-primera-persona-positiva-colera_932762.html",
-   "https://almomento.net/salud-publica-reporta-primer-caso-de-colera-de-2026/",
-   "https://panorama.com.do/salud-publica-confirma-primera-muerte-por-dengue-y-un-caso-de-colera-de-este-ano/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "dominicano",
-  "carril": "dominicano",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-06T19:35:36+00:00",
-  "tema": "Max Verstappen gana el Gran Premio de Abu Dabi y cierra la temporada de F1",
-  "titulo": "El piloto neerlandés Max Verstappen gana el Gran Premio de Abu Dabi en la F1",
-  "urls": [
-   "https://noticiassin.com/deportes/automovilismo/2026/12/06/verstappen-gana-en-abu-dabi-el-ultimo-gran-premio-de-f1-2183576/"
-  ],
-  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/XAH109-UAE-FORMULA-ONE.webp",
-  "huella": "c5842c35ece46131",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 7
- },
- {
   "reel": false,
   "tiktok": true,
   "fecha": "2026-12-06T20:29:23+00:00",
@@ -2720,6 +2684,65 @@
   ],
   "figuras": [],
   "video": "https://www.youtube.com/watch?v=I7kca_MQRDA",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-13T19:56:07+00:00",
+  "tema": "Hombre armado irrumpe en fiesta navideña de empresa en La Vega y encañona a propietaria",
+  "titulo": "Hombre armado irrumpe en fiesta navideña y encañona a una doctora en La Vega",
+  "urls": [
+   "https://elnuevodiario.com.do/hombre-armado-irrumpe-en-fiesta-navidena-de-empresa-en-la-vega-y-amenaza-a-una-mujer/",
+   "https://deultimominuto.com/nacionales/persona-armada-nutribel-la-vega/",
+   "https://remolacha.net/2026/12/doctora-5/"
+  ],
+  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/131fb43d-5753-404e-a8d9-2a44e5ea0812.jpg",
+  "huella": "3d05c5e6ee7ce5d6",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-13T19:56:59+00:00",
+  "tema": "Dominicano que convulsionó durante arresto de ICE relata momentos de pánico",
+  "titulo": "Dominicano que convulsionó durante arresto del ICE en Puerto Rico denuncia maltrato tras ser liberado",
+  "urls": [
+   "https://hoy.com.do/el-mundo/dominicano-convulsiono-arresto-ice-relata-miedo-sintio-pense-me-iba-morir_1111745.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/13/6b1ed7ce60fcf.png",
+  "huella": "546e665a0a43cbc7",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-13T20:01:19+00:00",
+  "tema": "Apresan a mexicano por asalto millonario en tienda de Piantini y recuperan joyas",
+  "titulo": "Policía atrapa a mexicano por asalto a tienda de lujo en Piantini y busca tres prófugos",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/sucesos/2026/12/13/arrestan-a-mexicano-por-asalto-en-piantini-y-buscan-a-otros-tres/3748216",
+   "https://n.com.do/2026/12/13/arrestan-a-mexicano-por-asalto-a-tienda-en-piantini-y-recuperan-mercancia-valorada-miles-de-dolares/",
+   "https://elnuevodiario.com.do/policia-nacional-identifica-a-tres-profugos-y-detiene-a-mexicano-por-robo-en-plaza-de-piantini/",
+   "https://hoy.com.do/el-pais/asalto-tienda-piantini-arrestan-mexicano-recuperan-joyas-carteras-us-150-mil_1111742.html",
+   "https://elnacional.com.do/nacionales/policiales/policia-recupera-us-150-mil-mercancias-robadas-arresta-mexicano-santiago_588717.html",
+   "https://remolacha.net/2026/12/juan-manuel-lara-carmona/"
+  ],
+  "figuras": [],
+  "video": "https://elnuevodiario.com.do/policia-nacional-identifica-a-tres-profugos-y-detiene-a-mexicano-por-robo-en-plaza-de-piantini/",
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 8,
