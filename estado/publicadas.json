@@ -1,66 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-07T14:47:59+00:00",
-  "tema": "Piloto que lanzó volantes en La Habana desaparece tras accidente aéreo en Florida",
-  "titulo": "Piloto que lanzó volantes sobre La Habana desaparece tras estrellarse en Florida",
-  "urls": [
-   "https://hoy.com.do/el-mundo/piloto-lanzo-volantes-habana-desaparece-accidente-aereo_1111090.html",
-   "https://eldia.com.do/desaparece-tras-estrellarse-en-florida-el-piloto-que-lanzo-octavillas-sobre-la-habana/",
-   "https://cdn.com.do/internacionales/desaparece-en-los-everglades-el-piloto-que-sobrevolo-la-habana/",
-   "https://panorama.com.do/desaparece-tras-estrellarse-en-florida-el-piloto-que-lanzo-octavillas-sobre-la-habana/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/07/6b16a5859f70c.jpeg",
-  "huella": "637032b36f230041",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 10
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-07T14:48:46+00:00",
-  "tema": "Detienen a seis jóvenes por plan de secuestro contra Kylian Mbappé",
-  "titulo": "Detienen en Francia a seis jóvenes acusados de planear el secuestro de Kylian Mbappé",
-  "urls": [
-   "https://acento.com.do/rfi/planeaban-secuestrar-a-mbappe-la-policia-detiene-a-seis-jovenes-sospechosos-9803586.html",
-   "https://deultimominuto.com/deportes/futbol/detienen-a-seis-jovenes-por-supuesto-plan-de-secuestro-contra-kylian-mbappe/"
-  ],
-  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/MBAPPE-BANQUILLO.jpeg",
-  "huella": "164fcc6c4ece4665",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 9
- },
- {
-  "reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-07T15:00:18+00:00",
-  "tema": "Restablecimiento del servicio en el Teleférico de Los Alcarrizos tras mantenimiento",
-  "titulo": "Teleférico de Los Alcarrizos restablece operaciones tras concluir labores de mantenimiento este lunes",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/ciudad/2026/12/07/emt-restablece-servicio-de-la-linea-2-del-teleferico/3742231",
-   "https://n.com.do/2026/12/07/servicios-de-la-linea-2-del-teleferico-de-los-alcarrizos-ya-esta-habilitado-tras-mantenimiento/",
-   "https://eldia.com.do/restablecen-servicio-de-la-linea-2-del-teleferico-en-los-alcarrizos-tras-concluir-mantenimiento-del-fin-de-semana/",
-   "https://listindiario.com/la-republica/20261207/pausa-teleferico-alcarrizos-crea-caos-servicio-restablecido_932907.html",
-   "https://acento.com.do/actualidad/opret-restablece-servicio-del-teleferico-de-los-alcarrizos-tras-pausa-preventiva-9803564.html",
-   "https://deultimominuto.com/nacionales/teleferico-de-los-alcarrizos/",
-   "https://panorama.com.do/mt-anuncia-restablecimiento-del-servicio-en-teleferico-de-los-alcarrizos/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "dominicano",
-  "carril": "dominicano",
-  "viral": 8
- },
- {
-  "reel": false,
   "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-07T20:11:05+00:00",
@@ -2624,6 +2564,43 @@
   "video": null,
   "carril": "dominicano",
   "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-14T15:38:54+00:00",
+  "tema": "Caída mundial de plataformas Meta como Instagram, WhatsApp y Facebook",
+  "titulo": "Falla mundial de Meta afecta a WhatsApp, Instagram y Facebook este lunes",
+  "urls": [
+   "https://eldia.com.do/meta-registra-caida-mundial-de-whatsapp-instagram-y-facebook/",
+   "https://remolacha.net/2026/12/maco-en-instagram-whatsapp-y-otras-plataformas-de-meta/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/10/meta-2-1200x675.webp",
+  "huella": "321c6e3319cf6312",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-14T15:40:59+00:00",
+  "tema": "Cobro de fundas plásticas en supermercados y comercios inicia este martes en RD",
+  "titulo": "A partir de mañana los comercios comenzarán a cobrar las fundas plásticas en todo el país",
+  "urls": [
+   "https://eldia.com.do/fundas-plasticas-dejaran-de-ser-gratuitas-manana-pero-aun-no-tienen-precio-definido/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/fundas-1200x675.webp",
+  "huella": "715113199b1b1b33",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
