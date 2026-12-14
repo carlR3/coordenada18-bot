@@ -2602,5 +2602,46 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-14T17:17:49+00:00",
+  "tema": "David Collado anuncia que la Ciudad Colonial está lista y será entregada la próxima semana",
+  "titulo": "Turismo concluye remozamiento de la Ciudad Colonial y el presidente Abinader la entregará la próxima semana",
+  "urls": [
+   "https://hoy.com.do/economia/david-collado-anuncia-ciudad-colonial-lista_1111836.html",
+   "https://panorama.com.do/collado-da-por-concluida-la-intervencion-de-las-calles-de-ciudad-colonial-y-anuncia-entrega-la-proxima-semana/",
+   "https://remolacha.net/2026/12/la-ciudad-colonial-esta-lista/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/04/24/69eb8863f2900.jpeg",
+  "huella": "c6cbdadad9d1d965",
+  "figuras": [
+   "c1"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-14T17:20:19+00:00",
+  "tema": "Terremoto de 5.8 grados deja decenas de muertos y heridos en el noroeste de China",
+  "titulo": "Un terremoto de magnitud 5,8 deja 62 muertos y 129 heridos en China",
+  "urls": [
+   "https://hoy.com.do/el-mundo/terremoto-china-deja-62-muertos-129-heridos_1111802.html",
+   "https://listindiario.com/las-mundiales/ee-uu/20261214/terremoto-deja-62-muertos-centenar-heridos-noroeste-china_933694.html",
+   "https://almomento.net/terremoto-en-noroeste-china-deja-39-muertos-y-88-heridos/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/14/6b1fe26447be0.jpeg",
+  "huella": "4746cbcbcaca595d",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
