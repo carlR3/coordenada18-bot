@@ -1,44 +1,6 @@
 [
  {
   "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-07T01:54:13+00:00",
-  "tema": "Chris Duarte es elegido MVP de la décima jornada en la ACB de España",
-  "titulo": "El dominicano Chris Duarte es elegido MVP de la décima jornada en la liga española",
-  "urls": [
-   "https://www.diariolibre.com/deportes/baloncesto/2026/12/06/chris-duarte-mejor-jugador-de-la-decima-jornada-en-la-acb/3741801",
-   "https://n.com.do/2026/12/06/chris-duarte-mvp-decima-jornada-liga-endesa/",
-   "https://cdn.com.do/internacionales/chris-duarte-mvp-de-la-decima-jornada-de-la-liga-endesa/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/image-2026-12-06T174455.307.webp",
-  "huella": "764b513133336353",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-07T01:59:28+00:00",
-  "tema": "EE.UU. derribó por error un caza F-16 propio cerca del estrecho de Ormuz",
-  "titulo": "Estados Unidos derribó por error uno de sus propios cazas F-16 en Oriente Medio",
-  "urls": [
-   "https://www.diariolibre.com/mundo/estados-unidos/2026/12/06/eeuu-derribo-por-error-uno-de-sus-propios-cazas-f-16/3741792",
-   "https://n.com.do/2026/12/06/eeuu-derriba-por-error-caza-f16-estrecho-ormuz/",
-   "https://eldia.com.do/estados-unidos-derribo-por-error-uno-de-sus-propios-cazas-f-16-cerca-del-estrecho-de-ormuz/",
-   "https://noticiassin.com/mundo/2026/12/06/ee-uu-derriba-por-error-un-f-16-propio-cerca-de-ormuz-2183663/",
-   "https://deultimominuto.com/internacionales/ee-uu-derriba-por-error-un-caza/",
-   "https://panorama.com.do/ee-uu-derribo-por-error-uno-de-sus-propios-cazas-f-16-cerca-del-estrecho-de-ormuz/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 9
- },
- {
-  "reel": false,
   "fb_img": true,
   "ig_historia": true,
   "fecha": "2026-12-07T14:47:59+00:00",
@@ -2623,5 +2585,26 @@
   "carril": "global",
   "viral": 7,
   "tipo": "politica"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-14T02:28:45+00:00",
+  "tema": "Hombre armado irrumpe en fiesta navideña de empresa en La Vega y amenaza a doctora",
+  "titulo": "Hombre armado irrumpe en fiesta navideña y amenaza de muerte a doctora en La Vega",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/sucesos/2026/12/13/nutribelhombre-armado-amenaza-a-doctora-y-la-persigue-durante-fiesta/3748433",
+   "https://hoy.com.do/el-pais/nutribel-rompe-silencio-hombre-armado-amenazo-muerte-medicos-fiesta-vega_1111782.html",
+   "https://hoy.com.do/el-pais/hombre-apunta-arma-propietaria-nutribel-vega-me-tirar-me-tiro_1111757.html",
+   "https://eldia.com.do/fiesta-navidena-de-nutribel-en-la-vega-termina-marcada-por-amenaza-contra-la-propietaria/",
+   "https://remolacha.net/2026/12/doctora-5/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 10,
+  "tipo": "otro"
  }
 ]
