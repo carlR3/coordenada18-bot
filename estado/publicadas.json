@@ -3,47 +3,6 @@
   "reel": false,
   "ig_img": true,
   "tiktok": true,
-  "fecha": "2026-12-07T20:11:05+00:00",
-  "tema": "Juicio y condena de Emmanuel Clase y Luis Ortiz en la MLB por apuestas",
-  "titulo": "Declaran culpables a los lanzadores dominicanos Emmanuel Clase y Luis Ortiz en juicio por apuestas en la MLB",
-  "urls": [
-   "https://www.diariolibre.com/deportes/beisbol/2026/12/07/mlb-clase-y-ortiz-son-declarados-culpables-en-el-juicio/3742485",
-   "https://hoy.com.do/deportes/emmanuel-clase-luis-ortiz-condenados-cargos-relacionados-apuestas-deportivas_1111143.html",
-   "https://eldia.com.do/fraude-sobornos-y-lavado-de-dinero-los-cargos-contra-emmanuel-clase/",
-   "https://eldia.com.do/emmanuel-clase-es-hallado-culpable-de-manipular-apuestas-en-grandes-ligas/",
-   "https://elnacional.com.do/deportes/declaran-culpable-dominicano-emmanuel-clase-amanar-lanzamientos-mlb_588194.html",
-   "https://listindiario.com/el-deporte/beisbol/20261207/emmanuel-clase-luis-ortiz-son-hallados-culpables-caso-apuestas-deportivas_932933.html",
-   "https://remolacha.net/2026/12/declaran-culpable-a-emmanuel-clase/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/30/6b0dcd55249ae.webp",
-  "huella": "b1b5b0b2316dcccc",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-07T20:13:24+00:00",
-  "tema": "Multa millonaria al ARS Colegio Médico Dominicano por incumplimiento",
-  "titulo": "Multan a ARS Colegio Médico con casi dos millones de pesos por incumplir normativas",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/salud/2026/12/07/multa-a-ars-colegio-medico-dominicano-por-incumplimiento/3742562",
-   "https://n.com.do/2026/12/07/dida-anuncia-que-sisaril-multo-por-1-9-millones-a-ars-colegio-medico-tras-incumplir-con-entrega-de-informacion/",
-   "https://remolacha.net/2026/12/imponen-multa-millonaria-a-ars-colegio-medico/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/07/multa-a-ars-colegio-medico-dominicano-por-incumplimiento-9e095c96-focus-0-0-1200-675.jpg",
-  "huella": "33b6c7242c8c9d6e",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "tiktok": true,
   "fecha": "2026-12-07T21:43:56+00:00",
   "tema": "El artista Luis Miguel anuncia concierto en Santo Domingo con su Tour 2027",
   "titulo": "El cantante Luis Miguel confirma su regreso a Santo Domingo para octubre de 2027",
@@ -2701,6 +2660,43 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-14T21:00:48+00:00",
+  "tema": "Falsa maternidad convirtió a dos gemelas panameñas en dominicanas para red de falsificación",
+  "titulo": "Piden juicio por falsa maternidad que registró en el país a gemelas panameñas",
+  "urls": [
+   "https://elnacional.com.do/nacionales/judicial/falsa-maternidad-convirtio-dos-gemelas-panamenas-dominicanas_588801.html",
+   "https://remolacha.net/2026/12/gemelas-panamenas/"
+  ],
+  "foto": "https://remolacha.net/wp-content/uploads/2026/12/gemelas-panamenas.jpeg",
+  "huella": "b5a92b4f0b232b3b",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-14T21:12:41+00:00",
+  "tema": "Caída masiva a nivel mundial de WhatsApp e Instagram genera pánico en redes",
+  "titulo": "WhatsApp e Instagram recuperan la normalidad tras una caída a nivel mundial",
+  "urls": [
+   "https://listindiario.com/la-vida/tecnologia/20261214/whatsapp-instagram-comienzan-recuperar-normalidad-incidencias-nivel-mundial_933709.html",
+   "https://deultimominuto.com/tecnologia/caida-de-meta-restablecimiento/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 9,
   "tipo": "otro"
  }
 ]
