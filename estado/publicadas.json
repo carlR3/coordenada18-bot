@@ -2606,5 +2606,24 @@
   "carril": "dominicano",
   "viral": 10,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "tiktok": true,
+  "fecha": "2026-12-14T04:14:57+00:00",
+  "tema": "Águilas derrotan al Licey y se adueñan de la tabla en Lidom",
+  "titulo": "Las Águilas Cibaeñas vencen 6-4 a los Tigres del Licey y se consolidan en el cuarto puesto",
+  "urls": [
+   "https://www.diariolibre.com/deportes/beisbol/2026/12/13/las-aguilas-vuelven-a-derrotar-al-licey-y-se-aduenan-del-ultimo-puesto/3748500",
+   "https://listindiario.com/el-deporte/beisbol/20261213/fuerte-remontada-aguilas-mete-dinero_933675.html",
+   "https://panorama.com.do/las-aguilas-se-quedan-solas-en-la-cuarta-posicion-faltando-seis-juegos/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/14/las-aguilas-vuelven-a-derrotar-al-licey-y-se-aduenan-del-ultimo-puesto-12bf56b3-focus-0.25-0.51-1200-675.jpg",
+  "huella": "1029e1252c6c4c4f",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
