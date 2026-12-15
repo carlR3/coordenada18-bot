@@ -2712,5 +2712,71 @@
   "carril": "global",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-15T17:07:29+00:00",
+  "tema": "República Dominicana recibe cifra récord de casi 30,000 cruceristas en un solo día",
+  "titulo": "República Dominicana recibe casi 30 mil cruceristas en un solo día con la llegada de nueve barcos",
+  "urls": [
+   "https://eldinero.com.do/391882/rd-recibe-casi-30-mil-cruceristas-en-un-solo-dia-y-espera-otros-80-cruceros-antes-de-finalizar-el-ano/",
+   "https://remolacha.net/2026/12/rd-recibe-casi-30-mil-cruceristas-en-un-solo-dia/"
+  ],
+  "foto": "https://media.eldinero.com.do/wp-content/uploads/2026/12/15111628/WhatsApp-Image-2026-12-15-at-10.56.34-AM-1.jpg",
+  "huella": "72eb89890f9fba9a",
+  "figuras": [
+   "c1"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "tiktok": true,
+  "fecha": "2026-12-15T17:09:55+00:00",
+  "tema": "Rescatan a anciana de 97 años maltratada por su hijo en Santiago",
+  "titulo": "Autoridades rescatan a una anciana de 97 años agredida por su familiar en Santiago",
+  "urls": [
+   "https://listindiario.com/la-republica/provincias/20261215/policia-apresa-hombre-acusado-agredir-madre-97-anos-santiago_933848.html",
+   "https://noticiassin.com/pais/nacional/2026/12/15/policia-rescata-a-mujer-de-97-anos-maltratada-por-familiar-en-santiago-2189141/",
+   "https://acento.com.do/actualidad/apresan-hombre-acusado-de-agredir-a-su-madre-de-97-anos-en-santiago-9808477.html",
+   "https://cdn.com.do/nacionales/rescatan-en-santiago-a-mujer-de-97-anos-y-apresan-a-familiar/",
+   "https://panorama.com.do/rescatan-senora-de-97-anos-victima-de-maltrato-por-un-familiar-en-santiago-apresan-agresor/",
+   "https://remolacha.net/2026/12/ciprian-de-jesus-polanco/",
+   "https://remolacha.net/2026/12/animalazo-tipo-golpea-a-su-madre-de-97-anos/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/12/15/6b2153e419e80.r_d.70-170-0.jpeg",
+  "huella": "4fb733b3d3d0d0d9",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-15T17:23:21+00:00",
+  "tema": "Rescatan a anciana de 97 años maltratada por su hijo en Santiago",
+  "titulo": "Apresan a un hombre acusado de agredir a una mujer de 97 años en Santiago",
+  "urls": [
+   "https://listindiario.com/la-republica/provincias/20261215/policia-apresa-hombre-acusado-agredir-madre-97-anos-santiago_933848.html",
+   "https://noticiassin.com/pais/nacional/2026/12/15/policia-rescata-a-mujer-de-97-anos-maltratada-por-familiar-en-santiago-2189141/",
+   "https://acento.com.do/actualidad/apresan-hombre-acusado-de-agredir-a-su-madre-de-97-anos-en-santiago-9808477.html",
+   "https://cdn.com.do/nacionales/rescatan-en-santiago-a-mujer-de-97-anos-y-apresan-a-familiar/",
+   "https://panorama.com.do/rescatan-senora-de-97-anos-victima-de-maltrato-por-un-familiar-en-santiago-apresan-agresor/",
+   "https://remolacha.net/2026/12/ciprian-de-jesus-polanco/",
+   "https://remolacha.net/2026/12/animalazo-tipo-golpea-a-su-madre-de-97-anos/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
