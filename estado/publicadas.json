@@ -1,62 +1,6 @@
 [
  {
   "reel": false,
-  "ig_historia": true,
-  "fecha": "2026-12-08T19:44:11+00:00",
-  "tema": "Ministerio de la Mujer gradúa a más de mil personas en programas de capacitación",
-  "titulo": "El Ministerio de la Mujer gradúa a más de mil personas en capacitaciones de igualdad",
-  "urls": [
-   "https://eldinero.com.do/391203/ministerio-de-la-mujer-gradua-mas-de-mil-participantes-de-sus-programas-de-formacion-en-igualdad-y-capacitaciones-especializadas/",
-   "https://presidencia.gob.do/noticias/ministerio-de-la-mujer-gradua-mas-de-mil-participantes-de-sus-programas-de-formacion-en"
-  ],
-  "foto": "https://media.eldinero.com.do/wp-content/uploads/2026/12/08135541/La-ministra-Gloria-Reyes-encabezo-la-Segunda-Graduacion-Ordinaria-de-2026-en-la-que-fueron-reconocidas-las-personas-que-completaron-satisfactoriamente-los-distint.jpg",
-  "huella": "1b13b33bb1818707",
-  "figuras": [
-   "c2"
-  ],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 5
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-08T19:47:28+00:00",
-  "tema": "La extrema derecha (AfD) llega por primera vez al poder en un estado de Alemania",
-  "titulo": "La extrema derecha dirigirá por primera vez una región de Alemania desde 1945",
-  "urls": [
-   "https://listindiario.com/las-mundiales/20261208/extrema-derecha-dirigira-gobierno-region-alemana-primera-vez-1945_933034.html",
-   "https://acento.com.do/france24/la-afd-encabezara-el-primer-gobierno-regional-de-ultraderecha-en-alemania-desde-1945-que-implica-9804471.html"
-  ],
-  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/12/08/6b18061c77654.r_d.70-274-0.jpeg",
-  "huella": "156c49afaf88cbca",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 9
- },
- {
-  "reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-08T19:53:09+00:00",
-  "tema": "Alerta en República Dominicana por propagación del serotipo 2 del dengue",
-  "titulo": "Salud Pública refuerza vigilancia ante circulación del serotipo 2 del dengue en el país",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/salud/2026/12/08/alerta-por-serotipo-2-dengue-en-republica-dominicana/3743387",
-   "https://n.com.do/2026/12/08/salud-publica-mantiene-vigilancia-ante-nueva-variante-del-covid-19-y-anuncia-jornadas-contra-el-dengue-en-todo-el-pais/",
-   "https://hoy.com.do/el-pais/dengue-rd-infectologa-explica-tipo-2-complicar-salud-pacientes_1111235.html",
-   "https://eldia.com.do/infectologo-advierte-dengue-aun-no-llega-a-su-pico/"
-  ],
-  "figuras": [],
-  "video": "https://n.com.do/2026/12/08/salud-publica-mantiene-vigilancia-ante-nueva-variante-del-covid-19-y-anuncia-jornadas-contra-el-dengue-en-todo-el-pais/",
-  "carril_reel": "dominicano",
-  "carril": "dominicano",
-  "viral": 8
- },
- {
-  "reel": false,
   "ig_img": true,
   "fecha": "2026-12-08T21:28:48+00:00",
   "tema": "Investigación revela que 23 mujeres son víctimas de Eliezer Salvador y Yeni Berenice da detalles",
@@ -2780,6 +2724,49 @@
   "carril_reel": "global",
   "carril": "ambos",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-15T20:54:26+00:00",
+  "tema": "Sanz Lovatón destaca crecimiento económico de RD en 2026",
+  "titulo": "La economía dominicana registra un crecimiento acumulado de 4.7% durante el año 2026",
+  "urls": [
+   "https://acento.com.do/economia/sanz-lovaton-destaca-crecimiento-de-4-7-de-la-economia-dominicana-en-2026-9808523.html",
+   "https://cdn.com.do/nacionales/economia-dominicana-crecio-4-7-hasta-octubre-de-2026/",
+   "https://deultimominuto.com/economia/sanz-lovaton-destaca-economia/",
+   "https://eldinero.com.do/391917/sanz-lovaton-destaca-desempeno-de-la-economia-dominicana-en-2026-pese-a-choques-externos/"
+  ],
+  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/Sanz-Lovaton-destaca-crecimiento-de-la-economia-dominicana-en-2026-1280x720.webp",
+  "huella": "d85b573339999916",
+  "figuras": [
+   "c3"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 5,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-15T20:58:03+00:00",
+  "tema": "ONU confirma 297 muertos en operativo contra bandas en Haití",
+  "titulo": "Operativo contra bandas en Haití deja 297 muertos y miles de desplazados",
+  "urls": [
+   "https://n.com.do/2026/12/15/ofensiva-contra-bandas-en-haiti-deja-297-muertos-y-mas-de-16000-desplazados-segun-la-onu/",
+   "https://eldia.com.do/la-onu-confirma-al-menos-297-muertos-en-una-operacion-policial-contra-las-bandas-en-haiti/",
+   "https://almomento.net/onu-denuncia-300-muertos-en-operativo-antipandillas-en-haiti/",
+   "https://panorama.com.do/la-onu-confirma-al-menos-297-muertos-en-una-operacion-policial-contra-las-bandas-en-haiti/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/AME3025-HAITI-CRISIS-1200x675.webp",
+  "huella": "4b4b4bd6d9d05c24",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 10,
   "tipo": "otro"
  }
 ]
