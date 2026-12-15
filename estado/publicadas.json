@@ -1,71 +1,6 @@
 [
  {
   "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-08T18:30:02+00:00",
-  "tema": "Falla técnica en el Metro de Santo Domingo",
-  "titulo": "Metro de Santo Domingo restablece servicio tras falla en el sistema de cambiavías",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/ciudad/2026/12/08/suspension-del-servicio-del-metro-santo-domingo-por-averia-tecnica/3743446",
-   "https://n.com.do/2026/12/08/estacion-pena-batlle-y-juan-bosch-de-la-linea-1-del-metro-estan-fuera-de-servicio-ante-incidencia-tecnica/",
-   "https://hoy.com.do/el-pais/puedes-abordar-metro-restablece-servicio-dos-estaciones-linea-1_1111240.html",
-   "https://hoy.com.do/el-pais/hay-carros-hay-motores-odisea-pasajeros-falla-metro_1111234.html",
-   "https://acento.com.do/actualidad/restablecen-circulacion-de-trenes-en-la-linea-1-del-metro-de-santo-domingo-9804434.html",
-   "https://remolacha.net/2026/12/resuelven-maco-en-el-metro-de-santo-domingo/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/Pena-Battle.webp",
-  "huella": "32638564d2d1c514",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-08T18:32:21+00:00",
-  "tema": "Operativo Navidad Segura 2026 con 23 mil agentes",
-  "titulo": "Gobierno despliega más de 23,000 agentes en operativo preventivo para las festividades navideñas",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/sucesos/2026/12/08/despliegue-policial-para-navidad-segura-2026/3743426",
-   "https://n.com.do/2026/12/08/defensa-civil-santiago-operativo-navidad-2026/",
-   "https://n.com.do/2026/12/08/mas-de-19000-agentes-policiales-formaran-parte-del-operativo-preventivo-navidad-segura-cercana-a-la-gente-2026/",
-   "https://eldia.com.do/gobierno-pone-en-marcha-operativo-navidad-segura-2026-con-mas-de-23-mil-agentes-en-las-calles/",
-   "https://acento.com.do/actualidad/gobierno-despliega-mas-de-23-mil-policias-y-militares-por-navidad-9804396.html",
-   "https://almomento.net/autoridades-ponen-en-marcha-operativo-navidad-segura-2026/",
-   "https://remolacha.net/2026/12/policias-navidad-segura-2026/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/08/despliegue-policial-para-navidad-segura-2026-b4f6ed30-focus-0-0-1200-675.jpg",
-  "huella": "92b31387a9e82d29",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 7
- },
- {
-  "reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-08T18:40:03+00:00",
-  "tema": "Operativo Navidad Segura 2026 con 23 mil agentes",
-  "titulo": "Gobierno lanza operativo navideño con más de 23 mil policías y militares en las calles",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/sucesos/2026/12/08/despliegue-policial-para-navidad-segura-2026/3743426",
-   "https://n.com.do/2026/12/08/defensa-civil-santiago-operativo-navidad-2026/",
-   "https://n.com.do/2026/12/08/mas-de-19000-agentes-policiales-formaran-parte-del-operativo-preventivo-navidad-segura-cercana-a-la-gente-2026/",
-   "https://eldia.com.do/gobierno-pone-en-marcha-operativo-navidad-segura-2026-con-mas-de-23-mil-agentes-en-las-calles/",
-   "https://acento.com.do/actualidad/gobierno-despliega-mas-de-23-mil-policias-y-militares-por-navidad-9804396.html",
-   "https://almomento.net/autoridades-ponen-en-marcha-operativo-navidad-segura-2026/",
-   "https://remolacha.net/2026/12/policias-navidad-segura-2026/"
-  ],
-  "figuras": [],
-  "video": "https://n.com.do/2026/12/08/defensa-civil-santiago-operativo-navidad-2026/",
-  "carril_reel": "dominicano",
-  "carril": "dominicano",
-  "viral": 7
- },
- {
-  "reel": false,
   "ig_historia": true,
   "fecha": "2026-12-08T19:44:11+00:00",
   "tema": "Ministerio de la Mujer gradúa a más de mil personas en programas de capacitación",
@@ -2777,6 +2712,74 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-15T18:51:13+00:00",
+  "tema": "Intrant da plazo de 10 días a Uber, DiDi e inDrive para entregar padrón de conductores",
+  "titulo": "Intrant otorga 10 días a plataformas de taxi para entregar datos y exigirá carnet obligatorio",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/15/intrant-dispone-medidas-para-regular-conductores-de-plataforma/3750025",
+   "https://elnacional.com.do/nacionales/intrant-interpelara-didi-asesinato-joven-manos-chofer-condena-violacion_588863.html",
+   "https://listindiario.com/la-republica/20261215/intrant-exigira-prueba-antidoping-antecedente-penal-conductores-didi-uber-e-indrive_933844.html",
+   "https://listindiario.com/la-republica/20261215/intrant-plazo-10-dias-didi-uber-indrive-depuren-conductores_933831.html",
+   "https://acento.com.do/actualidad/didi-uber-e-indrive-deberan-entregar-un-padron-de-conductores-en-10-dias-9808367.html",
+   "https://remolacha.net/2026/12/uber-didi-e-indrive/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/10/20/6ad77e3fa659f.jpeg",
+  "huella": "2949c9d342d53612",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-15T18:52:37+00:00",
+  "tema": "Película dominicana 'Bajo el mismo sol' y 'La bola negra' arrasan con nominaciones en los Goya",
+  "titulo": "Película dominicana Bajo el mismo sol compite por el Goya a mejor película iberoamericana",
+  "urls": [
+   "https://n.com.do/2026/12/15/pelicula-dominicana-bajo-el-mismo-sol-aspira-al-goya-iberoamericano/",
+   "https://hoy.com.do/vivir/alegria/bola-negra-arrasa-goya-2027-empata-record-20-nominaciones_1111923.html",
+   "https://hoy.com.do/vivir/alegria/bola-negra-historia-siete-nominaciones-globos-oro_1111113.html",
+   "https://eldia.com.do/la-bola-negra-arrasa-con-20-nominaciones-a-los-premios-goya/",
+   "https://www.diariolibre.com/revista/cine/2026/12/15/premios-goya-2027-la-bola-negra-arrasa-con-20-nominaciones/3749951",
+   "https://www.diariolibre.com/revista/cine/2026/12/15/premios-goya-2027-listado-completo-de-nominaciones/3749915"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Sol.webp",
+  "huella": "07030f272663631a",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-15T19:05:25+00:00",
+  "tema": "Película dominicana 'Bajo el mismo sol' y 'La bola negra' arrasan con nominaciones en los Goya",
+  "titulo": "Película dominicana Bajo el mismo sol es nominada a los Premios Goya 2027",
+  "urls": [
+   "https://n.com.do/2026/12/15/pelicula-dominicana-bajo-el-mismo-sol-aspira-al-goya-iberoamericano/",
+   "https://hoy.com.do/vivir/alegria/bola-negra-arrasa-goya-2027-empata-record-20-nominaciones_1111923.html",
+   "https://hoy.com.do/vivir/alegria/bola-negra-historia-siete-nominaciones-globos-oro_1111113.html",
+   "https://eldia.com.do/la-bola-negra-arrasa-con-20-nominaciones-a-los-premios-goya/",
+   "https://www.diariolibre.com/revista/cine/2026/12/15/premios-goya-2027-la-bola-negra-arrasa-con-20-nominaciones/3749951",
+   "https://www.diariolibre.com/revista/cine/2026/12/15/premios-goya-2027-listado-completo-de-nominaciones/3749915"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "ambos",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
