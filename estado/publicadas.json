@@ -2859,5 +2859,49 @@
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-16T20:11:59+00:00",
+  "tema": "Prisión preventiva a dos hombres por alterar imagen de Abinader con IA",
+  "titulo": "Imponen <a href='prisión preventiva'> a dos hombres por alterar foto de Abinader con  inteligencia artificial",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/16/prision-preventiva-por-manipular-foto-de-abinader-y-carolina-mejia/3751477",
+   "https://n.com.do/2026/12/16/imponen-prision-preventiva-a-dos-hombres-por-alterar-imagen-de-abinader-y-vincularlo-con-eliezel-salvador/",
+   "https://hoy.com.do/el-pais/dictan-tres-meses-prision-preventiva-dos-hombres-alterar-ia-imagen-abinader_1112074.html",
+   "https://elnacional.com.do/nacionales/judicial/envian-a-prision-a-dos-hombres-por-difundir-foto-falsa-del-presidente-abinader-junto-a-el-chey_588998.html",
+   "https://deultimominuto.com/nacionales/imagenes-falsas-abinader/",
+   "https://panorama.com.do/prision-preventiva-para-dos-hombres-por-generar-y-publicar-imagen-alterada-de-abinader/",
+   "https://remolacha.net/2026/12/prision-preventiva-a-dos-tipos-por-alterar-con-ia-foto-de-abinader/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/05/690c17b2a500f.jpeg",
+  "huella": "2625256549494846",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-16T20:12:25+00:00",
+  "tema": "Cameron Díaz prueba la comida dominicana junto a Rhenzy Feliz",
+  "titulo": "La reconocida actriz Cameron D­íaz prueba el tradicional mangú con tres golpes",
+  "urls": [
+   "https://cdn.com.do/entretenimiento/cameron-diaz-prueba-los-tres-golpes-dominicanos-con-rhenzy-feliz/",
+   "https://remolacha.net/2026/12/cameron-diaz-comida-dominicana/",
+   "https://www.diariolibre.com/revista/farandula/2026/12/16/cameron-diaz-prueba-un-clasico-de-la-cocina-dominicana/3751267"
+  ],
+  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/La-actriz-estadounidense-Cameron-Diaz-1280x720.webp",
+  "huella": "2e0e0f0f0746474d",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
