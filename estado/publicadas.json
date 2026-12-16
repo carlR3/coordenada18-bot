@@ -2786,5 +2786,42 @@
   "carril": "ambos",
   "viral": 10,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-16T15:25:37+00:00",
+  "tema": "Avengers: Doomsday impone récord de preventa de taquillas en cines de RD",
+  "titulo": "La película Avengers: Doomsday estrena en cines dominicanos marcando récord con 84 mil taquillas vendidas en preventa",
+  "urls": [
+   "https://listindiario.com/entretenimiento/cine/20261215/avengers-doomsday-vende-84-000-taquillas-preventa-establece-record-rd_933945.html",
+   "https://cdn.com.do/entretenimiento/avengers-doomsday-debuta-hoy-en-rd-con-record-de-preventa/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/04/17/69e2dce87874b.r_d.1452-462-0.jpeg",
+  "huella": "15363732070f731b",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-16T15:27:46+00:00",
+  "tema": "Bolívar Valera revela que Boletrí se encuentra grave y corre riesgo de muerte súbita",
+  "titulo": "El comentarista Víctor Vargas, conocido como Boletri, será intervenido quirúrgicamente este miércoles en Santiago",
+  "urls": [
+   "https://listindiario.com/entretenimiento/farandula/20261216/bolivar-valera-sobre-salud-boletri-candidato-muerte-subita_933994.html",
+   "https://remolacha.net/2026/12/boli-sobre-salud-de-boletri/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2025/06/30/6862b2dee9315.r_d.65-424-0.jpeg",
+  "huella": "44744446c6c8c8ac",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
