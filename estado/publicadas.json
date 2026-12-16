@@ -2734,5 +2734,73 @@
   "carril": "global",
   "viral": 8,
   "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-16T01:43:20+00:00",
+  "tema": "Tres soldados salvadoreños mueren tras enfrentamiento con pandillas en Haití",
+  "titulo": "Tres soldados salvadoreños muertos y dos heridos tras enfrentamiento con pandillas en Haití",
+  "urls": [
+   "https://www.diariolibre.com/mundo/haiti/2026/12/15/mueren-soldados-salvadorenos-en-haiti-tras-enfrentamiento/3750591",
+   "https://n.com.do/2026/12/15/tres-soldados-salvadorenos-mueren-durante-enfrentamiento-con-pandillas-en-haiti/",
+   "https://elnuevodiario.com.do/gobierno-de-haiti-expresa-profunda-consternacion-por-muerte-de-soldados-salvadorenos/",
+   "https://hoy.com.do/el-mundo/tres-militares-salvadorenos-muertos-dos-heridos-enfrentarse-pandilleros-haiti_1112005.html",
+   "https://eldia.com.do/tres-militares-salvadorenos-muertos-y-dos-heridos-tras-enfrentarse-a-pandilleros-en-haiti/",
+   "https://listindiario.com/las-mundiales/haiti/20261215/tres-militares-salvadorenos-muertos-dos-heridos-enfrentarse-pandilleros-haiti_933943.html",
+   "https://noticiassin.com/mundo/2026/12/16/haiti-expresa-consternacion-por-muerte-de-tres-soldados-salvadorenos-2189579/",
+   "https://acento.com.do/internacional/mueren-tres-militares-salvadorenos-tras-enfrentamiento-con-pandilleros-en-haiti-9808745.html",
+   "https://almomento.net/haiti-mueren-tres-soldados-salvadorenos-enfrentados-con-pandillas/",
+   "https://panorama.com.do/gobierno-de-haiti-expresa-profunda-consternacion-por-muerte-de-soldados-salvadorenos/",
+   "https://panorama.com.do/tres-militares-salvadorenos-muertos-y-dos-heridos-tras-enfrentarse-a-pandilleros-en-haiti/",
+   "https://remolacha.net/2026/12/mueren-tres-militares-salvadorenos-en-choque-con-pandilleros-en-haiti/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/tres-militares-salvadorenos-muertos-dosheridos-tras-entrentamientos.pandillas-haiti.webp",
+  "huella": "6061e6e1e3754f6d",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-16T01:44:08+00:00",
+  "tema": "Robert Downey Jr. recibe su estrella en el Paseo de la Fama de Hollywood",
+  "titulo": "El actor estadounidense Robert Downey Jr. fue honrado con una estrella en Hollywood",
+  "urls": [
+   "https://cdn.com.do/entretenimiento/robert-downey-jr-recibe-estrella-en-hollywood-con-avengers/",
+   "https://panorama.com.do/robert-downey-jr-recibe-estrella-en-el-paseo-de-la-fama-de-hollywood-rodeado-de-avengers/",
+   "https://www.diariolibre.com/revista/cine/2026/12/15/paseo-de-la-fama-honra-a-robert-downey-jr-con-estrella/3750524"
+  ],
+  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/Robert-Downey-Jr.-recibe-una-estrella-.webp",
+  "huella": "f9b1b392b2f1cbf7",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-16T01:53:09+00:00",
+  "tema": "Hallan cadáver de joven apuñalado en una finca de Jacagua en Santiago",
+  "titulo": "Hallan sin vida a un joven de 22 años con heridas de bala en una finca de Santiago",
+  "urls": [
+   "https://listindiario.com/la-republica/20261215/policia-nacional-ministerio-publico-investigan-muerte-hombre-jacagua-santiago_933859.html",
+   "https://acento.com.do/actualidad/policia-investiga-muerte-de-joven-de-22-anos-en-san-francisco-de-jacagua-9808729.html",
+   "https://remolacha.net/2026/12/esberdryd-manuel-aquino-lima/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=VE70tjdv_Zs",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
