@@ -1,64 +1,6 @@
 [
  {
   "reel": false,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-09T03:57:27+00:00",
-  "tema": "Yeni Berenice cuestiona sentencia de desindexación",
-  "titulo": "Yeni Berenice rechaza sentencia que ordena a medios desindexar informaciones",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/justicia/2026/12/08/berenice-cuestiona-sentencia-que-ordena-a-medios-desindexar-noticias/3743822",
-   "https://www.diariolibre.com/actualidad/nacional/2026/12/08/diario-libre-recurre-ante-el-tc-por-sentencia-de-noticias/3743745",
-   "https://n.com.do/2026/12/08/yeni-berenice-rechaza-sentencia-que-ordena-a-medios-retirar-publicaciones-sobre-caso-penal/",
-   "https://elnuevodiario.com.do/yeni-berenice-la-prensa-no-tiene-que-borrar-una-noticia-que-ha-sido-producida-con-veracidad/",
-   "https://hoy.com.do/el-pais/ministerio-publico-recurrira-fallo-obliga-medios-desindexar-informaciones-buscadores_1111294.html"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/07/COLLAGE-5-1.png",
-  "huella": "491414d8d0f4e4b5",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-09T03:57:57+00:00",
-  "tema": "Alerta por riesgos cardíacos en Navidad",
-  "titulo": "Advierten que exceso de alcohol y fiestas pueden causar el síndrome del corazón festivo",
-  "urls": [
-   "https://n.com.do/2026/12/08/advierten-sobre-riesgos-cardiacos-por-consumo-excesivo-de-alcohol-durante-las-fiestas/",
-   "https://hoy.com.do/vivir/salud/alcohol-comidas-abundantes-poco-sueno-habitos-fiestas-navidenas-afectar-corazon_1111269.html",
-   "https://almomento.net/alertan-sobre-riesgos-cardiacos-por-exceso-de-alcohol-en-fiestas/",
-   "https://remolacha.net/2026/12/romo-navidad/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2019/12/Infarto.jpg",
-  "huella": "1f02001896432140",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 7
- },
- {
-  "reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-09T04:00:31+00:00",
-  "tema": "Aumentan a 23 las víctimas de Eliezer Salvador",
-  "titulo": "Ministerio Público identifica a 23 posibles víctimas de Eliezer Salvador por anulación química",
-  "urls": [
-   "https://elnuevodiario.com.do/yeni-berenice-revela-que-aumentan-a-23-las-posibles-victimas-de-eliezer-salvador/",
-   "https://listindiario.com/la-republica/justicia/20261208/yeni-berenice-ministerio-publico-identificado-23-posibles-victimas-eliezer-salvador_933057.html",
-   "https://almomento.net/otras-23-mujeres-habrian-sido-victimas-de-eliezer-salvador/"
-  ],
-  "figuras": [],
-  "video": "https://elnuevodiario.com.do/yeni-berenice-revela-que-aumentan-a-23-las-posibles-victimas-de-eliezer-salvador/",
-  "carril_reel": "dominicano",
-  "carril": "dominicano",
-  "viral": 10
- },
- {
-  "reel": false,
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
@@ -2781,6 +2723,68 @@
   "video": null,
   "carril": "ambos",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-16T14:31:41+00:00",
+  "tema": "Detención de 16 miembros de la banda Dominican Don't Play en España",
+  "titulo": "Policía española desarticula célula de la banda Dominican Don't Play con 16 detenciones",
+  "urls": [
+   "https://www.diariolibre.com/usa/actualidad/2026/12/16/detenciones-de-dominican-dont-play-en-soria-y-otras-ciudades/3751056",
+   "https://elnacional.com.do/nacionales/caen-16-miembros-banda-juvenil-dominican-don-t-play-espana_588958.html",
+   "https://cdn.com.do/internacionales/espana-detiene-a-16-presuntos-miembros-de-dominican-dont-play/",
+   "https://remolacha.net/2026/12/detenidos-16-miembros-de-los-dominican-dont-play-en-espana/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2025/02/13/detienen-en-madrid-cabecilla-de-grupo-de-la-banda-los-trinitarios-focus-min0.18-0.15-1200-675.jpg",
+  "huella": "d6f65a2ce2faeea6",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-16T14:35:09+00:00",
+  "tema": "Incautación de 50 paquetes de marihuana en Haina procedentes de NY",
+  "titulo": "DNCD y Ministerio Público incautan 50 paquetes de presunta marihuana procedentes de Nueva York",
+  "urls": [
+   "https://n.com.do/2026/12/16/dncd-ocupa-50-paquetes-de-presunta-marihuana-ocultos-entre-ropa-y-alimentos-en-haina/",
+   "https://elnacional.com.do/nacionales/policiales/dncd-incauta-50-paquetes-marihuana-puerto-haina-oriental-procedentes-nueva-york_588970.html",
+   "https://panorama.com.do/encuentran-50-paquetes-de-marihuana-en-contenedor-del-puerto-de-haina-oriental/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-9.56.32-AM.jpeg",
+  "huella": "1451d2c0989096b2",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-16T14:38:37+00:00",
+  "tema": "Detención de 16 miembros de la banda Dominican Don't Play en España",
+  "titulo": "Policía española desarticula célula de la banda Dominican Don't Play con 16 arrestos",
+  "urls": [
+   "https://www.diariolibre.com/usa/actualidad/2026/12/16/detenciones-de-dominican-dont-play-en-soria-y-otras-ciudades/3751056",
+   "https://elnacional.com.do/nacionales/caen-16-miembros-banda-juvenil-dominican-don-t-play-espana_588958.html",
+   "https://cdn.com.do/internacionales/espana-detiene-a-16-presuntos-miembros-de-dominican-dont-play/",
+   "https://remolacha.net/2026/12/detenidos-16-miembros-de-los-dominican-dont-play-en-espana/"
+  ],
+  "figuras": [],
+  "video": "https://x.com/interiorgob/status/2133122449017372978",
+  "carril_reel": "global",
+  "carril": "ambos",
+  "viral": 10,
   "tipo": "otro"
  }
 ]
