@@ -1,62 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-09T22:45:21+00:00",
-  "tema": "Marco Rubio tilda de 'ingrato' a Zelenski por cuestionar el apoyo de Estados Unidos",
-  "titulo": "Marco Rubio tilda de ingrato a Zelenski tras cuestionar el apoyo de Estados Unidos",
-  "urls": [
-   "https://n.com.do/2026/12/09/marco-rubio-tilda-de-ingrato-a-zelenski-por-cuestionar-apoyo-de-estados-unidos/",
-   "https://almomento.net/rubio-califica-de-ingrata-critica-zelenski-a-trump-por-la-guerra/",
-   "https://almomento.net/eeuu-rubio-acusa-a-zelenski-de-comportarse-como-un-ingrato/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/dims.apnews-11.webp",
-  "huella": "cfd79f9b9fcbd3db",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "politica"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-09T22:47:26+00:00",
-  "tema": "Voraz incendio consume almacén de cosméticos en Villa Consuelo",
-  "titulo": "Al menos 16 unidades de bomberos combaten incendio en Villa Consuelo",
-  "urls": [
-   "https://listindiario.com/la-republica/20261209/reportan-incendio-almacen-villa-consuelo_933185.html",
-   "https://acento.com.do/actualidad/incendio-afecta-almacen-de-productos-cosmeticos-en-villa-consuelo-9805204.html"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/09/6b199ce021f38.jpeg",
-  "huella": "3430313323a77533",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-09T22:52:44+00:00",
-  "tema": "Atentado a tiros presuntamente dirigido al abogado Abelardo De La Espriella deja una víctima fatal en Colombia",
-  "titulo": "Abelardo de la Espriella denuncia atentado con dron en Pasto que deja un muerto",
-  "urls": [
-   "https://almomento.net/colombia-de-la-espriella-denuncia-atentado-en-su-contra/",
-   "https://panorama.com.do/muere-una-mujer-en-un-ataque-que-presuntamente-tenia-como-objetivo-a-abelardo-de-la-espriella/"
-  ],
-  "figuras": [],
-  "video": "https://www.tiktok.com/@revistasemana/video/7717404939689004309",
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-10T00:44:44+00:00",
@@ -2888,6 +2832,63 @@
   "figuras": [],
   "video": null,
   "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-16T23:08:36+00:00",
+  "tema": "Alex Rodríguez confiesa que come sancocho de su madre casi todos los días",
+  "titulo": "Alex Rodríguez presume el sancocho de su madre y asegura que lo come diario",
+  "urls": [
+   "https://listindiario.com/entretenimiento/farandula/20261216/alex-rodriguez-comparte-debilidad-sancocho-madre_934029.html",
+   "https://remolacha.net/2026/12/arod-confiesa-que-come-sancocho-de-su-mama-casi-a-diario-video/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/12/16/6b22f7f5db173.r_d.792-708-0.jpeg",
+  "huella": "8f4f4d0797960f17",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-16T23:09:57+00:00",
+  "tema": "Fallece estudiante de Odontología de la UASD tras ser atropellada por un motorista",
+  "titulo": "Muere estudiante de Odontología de la UASD tras ser atropellada por un motorista en San Isidro",
+  "urls": [
+   "https://hoy.com.do/el-pais/keren-cruz-estudiante-odontologia-murio-imprudencia-motorista_1112061.html",
+   "https://cdn.com.do/nacionales/estudiante-de-odontologia-de-la-uasd-muere-atropellada/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/16/6b22a68aaec63.r_d.494-284-13392.jpeg",
+  "huella": "cace6664b4b494dc",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-16T23:17:38+00:00",
+  "tema": "Alex Rodríguez confiesa que come sancocho de su madre casi todos los días",
+  "titulo": "Alex Rodríguez presume su amor por el sancocho dominicano preparado por su madre",
+  "urls": [
+   "https://listindiario.com/entretenimiento/farandula/20261216/alex-rodriguez-comparte-debilidad-sancocho-madre_934029.html",
+   "https://remolacha.net/2026/12/arod-confiesa-que-come-sancocho-de-su-mama-casi-a-diario-video/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "ambos",
   "viral": 8,
   "tipo": "otro"
  }
