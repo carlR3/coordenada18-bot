@@ -1,45 +1,6 @@
 [
  {
   "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-09T17:12:56+00:00",
-  "tema": "MICM y CECCOM destruyen mercancías ilegales valoradas en cientos de millones de pesos",
-  "titulo": "Autoridades destruyen 52.7 millones de productos ilícitos valorados en cientos de millones de pesos",
-  "urls": [
-   "https://elnuevodiario.com.do/micm-y-ceccom-destruyen-mercancias-ilegales-valoradas-en-mas-de-rd656-6-millones/",
-   "https://noticiassin.com/pais/nacional/2026/12/09/micm-y-ceccom-destruyen-52-7-millones-de-productos-ilicitos-2185441/"
-  ],
-  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Autoridades-presentes-durante-la-destruccion-de-la-mercancia.jpeg?resize=1200%2C854&quality=100&ssl=1",
-  "huella": "8db24d5bdd9d654f",
-  "figuras": [
-   "c3"
-  ],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 7
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-09T17:14:45+00:00",
-  "tema": "Multitud se aglomera en Palacio de Justicia exigiendo libertad del urbano Lil Naay en Operación Criptox",
-  "titulo": "Aumentan la seguridad en el Palacio de Justicia por protestas de seguidores del urbano Lil Naay",
-  "urls": [
-   "https://hoy.com.do/el-pais/free-lil-naay-multitud-pide-liberacion-artista-imputado-caso-criptox_1111365.html",
-   "https://hoy.com.do/el-pais/aplazaron-coercion-lil-naay-otros-implicados-criptox_1110982.html",
-   "https://listindiario.com/la-republica/20261209/aumentan-seguridad-palacio-justicia-aglomeracion-fans-apoyo-lil-naa-huan62_933160.html",
-   "https://acento.com.do/actualidad/bajo-fuerte-custodia-trasladan-a-imputados-de-la-operacion-criptox-para-conocer-medida-de-coercion-9804996.html",
-   "https://acento.com.do/actualidad/manifestantes-exigen-libertad-para-imputados-en-operacion-criptox-frente-al-palacio-de-justicia-9804952.html"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/09/6b19736221986.jpeg",
-  "huella": "329b1b928765efcc",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9
- },
- {
-  "reel": false,
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
@@ -2823,6 +2784,62 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-16T17:19:23+00:00",
+  "tema": "Arlene MC rompe en llanto tras críticas por show en Festival Presidente",
+  "titulo": "Entre lágrimas, Arlene MC responde a críticas sobre su participación en el Festival Presidente",
+  "urls": [
+   "https://listindiario.com/entretenimiento/farandula/20261216/lagrimas-arlene-mc-responde-quienes-critican-participacion-festival-presidente_933996.html",
+   "https://remolacha.net/2026/12/arlene-mc/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2025/11/09/6910cb359c18a.jpeg",
+  "huella": "9cdc92d676625bda",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-16T17:20:05+00:00",
+  "tema": "Fiscal Rosalba Ramos cuestiona controles de seguridad de DiDi tras tragedia de Francheska",
+  "titulo": "Rosalba Ramos exige a la plataforma DiDi aclarar sus controles de antecedentes tras crimen de Francheska Peralta",
+  "urls": [
+   "https://n.com.do/2026/12/16/rosalba-ramos-exige-aclarar-controles-de-didi-tras-caso-de-francheska-peralta/",
+   "https://cdn.com.do/nacionales/rosalba-ramos-pide-aclarar-los-controles-de-seguridad-de-didi/",
+   "https://deultimominuto.com/nacionales/rosalba-ramos-cuestiona-controles/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/07/Rosalba.jpg",
+  "huella": "13333b3369696cf4",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-16T17:27:11+00:00",
+  "tema": "Aplazan audiencia contra médico que irrumpíó armado en fiesta de La Vega",
+  "titulo": "Aplazan coerción contra médico acusado de amenazar a colegas en La Vega",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/16/aplazan-audiencia-contra-medico-armado-en-fiesta-en-la-vega/3751266",
+   "https://cdn.com.do/nacionales/aplazan-audiencia-contra-medico-acusado-de-amenazas-en-la-vega/",
+   "https://deultimominuto.com/nacionales/justicia/aplazan-para-el-viernes-medida/"
+  ],
+  "figuras": [],
+  "video": "https://cdn.com.do/nacionales/aplazan-audiencia-contra-medico-acusado-de-amenazas-en-la-vega/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
