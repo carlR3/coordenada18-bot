@@ -2864,5 +2864,31 @@
   "carril": "ambos",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-16T22:14:47+00:00",
+  "tema": "Fallece el economista y dirigente político Haivanjoe NG Cortiñas",
+  "titulo": "Fallece el economista y dirigente político Haivanjoe NG Cortiñas tras varios días internado en Santo Domingo",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/16/muere-el-economista-haivanjoe-ng-cortinas/3751596",
+   "https://elnuevodiario.com.do/fallece-el-economista-haivanjoe-ng-cortinas-tras-permanecer-hospitalizado-por-neumonia/",
+   "https://eldia.com.do/fallece-el-economista-haivanjoe-ng-cortinas/",
+   "https://elnacional.com.do/politica/muere-economista-dirigente-politico-haivanjoe-ng-cortinas_589008.html",
+   "https://noticiassin.com/pais/nacional/2026/12/16/muere-haivanjoe-ng-cortinas-economista-y-dirigente-de-la-fp-2190166/",
+   "https://acento.com.do/actualidad/murio-el-economista-y-dirigente-politico-haivanjoe-ng-cortinas-estuvo-hospitalizado-por-neumonia-9809279.html",
+   "https://cdn.com.do/nacionales/fallece-el-economista-haivanjoe-ng-cortinas-a-los-67-anos/",
+   "https://deultimominuto.com/nacionales/cortinas-fallece-haivanjoe-ng/",
+   "https://almomento.net/fallece-el-dirigente-de-la-fp-y-economista-ng-cortinas/",
+   "https://eldinero.com.do/392102/fallece-el-economista-y-dirigente-politico-haivajoe-ng-cortinas/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/08/13/fuerza-del-pueblo-critica-el-aumento-de-la-deuda-publica-a6037193-focus-min0.33-0.17-1200-675.jpg",
+  "huella": "9787878f07130945",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
