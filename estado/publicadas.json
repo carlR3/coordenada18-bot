@@ -2841,5 +2841,23 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-16T18:19:00+00:00",
+  "tema": "Joven gana RD$40 millones en Loto online",
+  "titulo": "Joven de 23 años gana 40 millones de pesos en el Loto jugando por internet",
+  "urls": [
+   "https://elnacional.com.do/nacionales/joven-gano-rd-40-millones-quiere-abrirse-camino-cosmetologia_588993.html",
+   "https://noticiassin.com/pais/nacional/2026/12/16/joven-gana-rd40-millones-y-hace-historia-con-loto-de-leidsa-en-linea-2189867/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/16/6b22c8e98e094.png",
+  "huella": "d0d2b290b030b0f1",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
