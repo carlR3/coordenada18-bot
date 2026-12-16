@@ -1,63 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-09T15:26:25+00:00",
-  "tema": "RD supera los 11 millones de visitantes en 2026",
-  "titulo": "República Dominicana supera los 11 millones de visitantes entre enero y noviembre de 2026",
-  "urls": [
-   "https://elnuevodiario.com.do/rd-supera-los-11-millones-de-visitantes-y-se-acerca-a-la-meta-de-125-millones-en-2026/",
-   "https://remolacha.net/2026/12/turismo-enero-noviembre-2026/"
-  ],
-  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Ministro-de-Turismo-David-Collado-nuevo-record-en-la-llegada-de-turistas-Foto-Fuente-Externa.jpeg?resize=1200%2C854&quality=100&ssl=1",
-  "huella": "a68f5b35a466c48c",
-  "figuras": [
-   "c1"
-  ],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-09T15:28:59+00:00",
-  "tema": "Declaraciones de Karen Yapoort sobre su fe y superación",
-  "titulo": "La comunicadora Karen Yapoort reflexiona sobre sus obstáculos del año y atribuye sus logros a su fe",
-  "urls": [
-   "https://eldia.com.do/karen-yaport-asegura-que-su-fe-le-permitio-superar-los-obstaculos-que-enfrento-este-ano/",
-   "https://elnacional.com.do/fama-y-vida/farandula/karen-yapoort-diablo-poco-confundido_588336.html",
-   "https://remolacha.net/2026/12/karen-yapoort-diablo/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/09/karen-yapoort-1200x675.webp",
-  "huella": "2d6d6d6c6c4c3c7c",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-09T15:39:38+00:00",
-  "tema": "Crece la violencia y crisis por pandillas en Haití",
-  "titulo": "Tensión en Haití: tropas de El Salvador y la Policía enfrentan a pandillas en Carrefour",
-  "urls": [
-   "https://n.com.do/2026/12/09/haiti-civiles-se-arman-para-frenar-el-avance-de-las-pandillas-en-sus-comunidades/",
-   "https://hoy.com.do/el-mundo/haiti/bandas-armadas-resisten-salir-carrefour-haiti_1111336.html",
-   "https://listindiario.com/las-mundiales/20261209/pandilleros-carrefour-crean-nueva-crisis_933131.html",
-   "https://almomento.net/fuerzas-haitianas-ultiman-54-pandilleros-en-puerto-principe/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 9
- },
- {
-  "reel": false,
   "ig_img": true,
   "fecha": "2026-12-09T17:12:56+00:00",
   "tema": "MICM y CECCOM destruyen mercancías ilegales valoradas en cientos de millones de pesos",
@@ -2822,6 +2765,64 @@
   "video": null,
   "carril": "dominicano",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-16T16:17:09+00:00",
+  "tema": "Aplazan coerción a médico acusado de irrumpió armado en fiesta de La Vega",
+  "titulo": "Aplazan para el viernes la coerción contra médico acusado de amenazar en La Vega",
+  "urls": [
+   "https://hoy.com.do/el-pais/caso-nutribel-hombre-irrumpio-armado-fiesta-podria-enfrentar-cinco-anos-prision_1111974.html",
+   "https://hoy.com.do/el-pais/letal-arma-incidente-nutribel-esto-dice-abogado-medico_1111845.html",
+   "https://noticiassin.com/pais/provincias/2026/12/16/aplazan-para-el-viernes-coercion-contra-medico-acusado-en-la-vega-2189828/",
+   "https://deultimominuto.com/nacionales/justicia/aplazan-para-el-viernes-medida/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/la-vega-1200x675.webp",
+  "huella": "6b494d4d4d5d692b",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-16T16:18:48+00:00",
+  "tema": "Adriano Espaillat se despide de su oficina en el Capitolio de EE. UU.",
+  "titulo": "Adriano Espaillat retira la bandera dominicana del Capitolio tras concluir diez años de gestión congresual",
+  "urls": [
+   "https://www.diariolibre.com/usa/actualidad/2026/12/16/adriano-espaillat-se-despide-de-su-oficina-en-washington/3751068",
+   "https://elnacional.com.do/nacionales/bandera-dominicana-sale-capitolio-despedida-adriano-espaillat_588977.html",
+   "https://remolacha.net/2026/12/bandera-de-adriano-espaillat/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/11/27/adriano-espaillat-dedica-orden-de-duarte-a-su-abuela-y-los-dominicano-e8000caa-focus-0.15-0.38-1200-675.jpg",
+  "huella": "3616161634242c26",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-16T16:25:13+00:00",
+  "tema": "Adriano Espaillat se despide de su oficina en el Capitolio de EE. UU.",
+  "titulo": "Adriano Espaillat retira bandera dominicana del Capitolio tras concluir su gestión congresual",
+  "urls": [
+   "https://www.diariolibre.com/usa/actualidad/2026/12/16/adriano-espaillat-se-despide-de-su-oficina-en-washington/3751068",
+   "https://elnacional.com.do/nacionales/bandera-dominicana-sale-capitolio-despedida-adriano-espaillat_588977.html",
+   "https://remolacha.net/2026/12/bandera-de-adriano-espaillat/"
+  ],
+  "figuras": [],
+  "video": "https://x.com/RepEspaillat/status/2132936646844915998",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7,
   "tipo": "otro"
  }
 ]
