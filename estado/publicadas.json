@@ -1,31 +1,6 @@
 [
  {
   "reel": false,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-10T19:02:50+00:00",
-  "tema": "Policías caídos en cumplimiento del deber en SDE",
-  "titulo": "Tres agentes de la Policía Nacional murieron durante operativos violentos en Santo Domingo Este",
-  "urls": [
-   "https://hoy.com.do/el-pais/dieron-vida-proteger-personas-sanas-trabajo-son-tres-policias-caidos-sde_1111487.html",
-   "https://eldia.com.do/caidos-en-el-cumplimiento-del-deber/",
-   "https://eldia.com.do/nueve-hijos-en-la-orfandad-y-mas-de-55-anos-de-servicio-el-rostro-humano-detras-de-los-tres-policias-caidos-en-santo-domingo-este/",
-   "https://listindiario.com/la-republica/20261210/12-horas-murieron-tres-policias-balaceras_933279.html",
-   "https://noticiassin.com/pais/nacional/2026/12/10/director-general-de-la-policia-lamenta-muerte-de-tres-agentes-2186415/",
-   "https://panorama.com.do/director-de-la-pn-lamenta-muerte-de-tres-agentes-y-asegura-que-continuaran-los-operativos/",
-   "https://panorama.com.do/al-menos-20-policias-han-perdido-la-vida-en-2026-ocho-en-cumplimiento-de-sus-funciones/",
-   "https://remolacha.net/2026/12/nueve-hijos-quedan-huerfanos-tras-muerte-de-policias/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/10/6b1ad81fe4c75.jpeg",
-  "huella": "15994bcb9ba2a6e6",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "tiktok": true,
   "fecha": "2026-12-10T20:56:27+00:00",
   "tema": "Reportan presunto asalto y despliegue del DICRIM en plaza comercial de Piantini",
@@ -3046,5 +3021,58 @@
   "carril": "ambos",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-17T19:25:09+00:00",
+  "tema": "Crucero más grande del mundo llega a Cabo Rojo con 7,000 pasajeros",
+  "titulo": "El crucero Legend of the Seas arribó a Cabo Rojo con casi siete mil turistas a bordo",
+  "urls": [
+   "https://n.com.do/2026/12/17/puerto-cabo-rojo-recibe-uno-de-los-cruceros-mas-grandes-del-mundo-con-casi-7000-pasajeros/",
+   "https://acento.com.do/turismo/legend-of-the-seas-llega-a-cabo-rojo-con-casi-7000-pasajeros-a-bordo-9809844.html",
+   "https://deultimominuto.com/economia/crucero-mas-grande-del-mundo/",
+   "https://eldinero.com.do/392249/autoridad-portuaria-anuncia-que-el-crucero-mas-grande-del-mundo-llego-a-cabo-rojo-con-casi-7000-pasajeros/",
+   "https://panorama.com.do/crucero-mas-grandes-del-mundo-llego-a-cabo-rojo-con-mas-de-6000-pasajeros-segun-apordom/",
+   "https://remolacha.net/2026/12/legend-of-the-seas-en-cabo-rojo/",
+   "https://presidencia.gob.do/noticias/autoridad-portuaria-anuncia-que-el-crucero-mas-grande-del-mundo-llego-cabo-rojo-con-casi"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/CRUCERO-2.webp",
+  "huella": "03059b17160d3738",
+  "figuras": [
+   "c1"
+  ],
+  "video": null,
+  "carril": "global",
+  "viral": 9,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-17T19:27:22+00:00",
+  "tema": "RD dedicará participación en Fitur 2027 a Oscar de la Renta",
+  "titulo": "República Dominicana dedicará su participación en la feria Fitur 2027 a Oscar de la Renta",
+  "urls": [
+   "https://www.diariolibre.com/economia/turismo/2026/12/17/rd-dedicara-participacion-en-fitur-2027-a-oscar-de-la-renta/3752537",
+   "https://n.com.do/2026/12/17/rd-dedicara-su-participacion-en-el-fitur-2027-al-legado-de-oscar-de-la-renta/",
+   "https://noticiassin.com/pais/turismo/2026/12/17/rd-dedicara-fitur-2027-al-legado-de-oscar-de-la-renta-2190848/",
+   "https://acento.com.do/turismo/republica-dominicana-dedicara-su-participacion-en-fitur-2027-a-oscar-de-la-renta-9809814.html",
+   "https://deultimominuto.com/estilo/turismo/rd-homenaje-oscar-renta-fitur/",
+   "https://eldinero.com.do/392245/republica-dominicana-dedicara-participacion-en-fitur-2027-al-legado-de-oscar-de-la-renta/",
+   "https://remolacha.net/2026/12/fitur-2027-dedicado-a-oscar-de-la-renta/",
+   "https://www.diariolibre.com/revista/moda/2026/12/17/por-que-republica-dominicana-dedicara-fitur-2027-a-oscar-de-la-renta/3752557"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2023/12/13/entrega-del-premio-al-emigrante-dominicano--oscar-de-la-renta-focus-min0.07-0.24-1200-675.jpg",
+  "huella": "0f0f0f0f3b2d4e4e",
+  "figuras": [
+   "c1"
+  ],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "institucional"
  }
 ]
