@@ -2891,5 +2891,45 @@
   "carril": "ambos",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-17T00:06:07+00:00",
+  "tema": "Inauguración de extensión del ITLA en Barahona",
+  "titulo": "Presidente Abinader inaugura nueva extensión del ITLA en Barahona con 6 mil becas tecnológicas",
+  "urls": [
+   "https://almomento.net/barahona-abinader-inaugura-itla-para-1350-estudiantes/",
+   "https://remolacha.net/2026/12/itla-barahona/",
+   "https://presidencia.gob.do/noticias/presidente-luis-abinader-inaugura-extension-del-itla-en-barahona-para-1350-estudiantes-y"
+  ],
+  "foto": "https://remolacha.net/wp-content/uploads/2026/12/itla-barahona.jpeg",
+  "huella": "93135342c2a6a213",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 5,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-17T00:06:39+00:00",
+  "tema": "Donación millonaria de MacKenzie Scott contra el hambre",
+  "titulo": "La filántropa MacKenzie Scott dona 1,075 millones de dólares para combatir el hambre",
+  "urls": [
+   "https://www.diariolibre.com/mundo/estados-unidos/2026/12/16/exesposa-del-fundador-de-amazon-dona-mas-de-mil-millones-de-dolares/3751607",
+   "https://n.com.do/2026/12/16/mackenzie-scott-dona-1075-millones-de-dolares-contra-el-hambre-en-estados-unidos/",
+   "https://deultimominuto.com/internacionales/scott-dona-1-75-millones-hambre/",
+   "https://panorama.com.do/mackenzie-scott-dona-1-075-millones-de-dolares-para-combatir-el-hambre-en-estados-unidos/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/MacKenzie-Scott.webp",
+  "huella": "900c2c2c2537656d",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 5,
+  "tipo": "otro"
  }
 ]
