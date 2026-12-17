@@ -1,24 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-10T17:27:24+00:00",
-  "tema": "Nayib Bukele advierte que las bandas armadas en Haití utilizan a civiles como escudos humanos y anuncia nuevas tácticas militares",
-  "titulo": "Nayib Bukele anuncia nuevas tácticas militares en Haití denunciando que las bandas usan civiles como escudos",
-  "urls": [
-   "https://www.diariolibre.com/mundo/haiti/2026/12/10/bukele-dice-que-las-bandas-en-haiti-usan-a-civiles-como-escudos/3745486",
-   "https://hoy.com.do/el-mundo/bukele-anuncia-nuevas-tecnicas-militares-haiti-civiles-escudos-bandas_1111480.html",
-   "https://eldia.com.do/el-presidente-bukele-dice-que-las-bandas-en-haiti-usan-a-civiles-como-escudos/",
-   "https://listindiario.com/las-mundiales/haiti/20261210/presidente-bukele-dice-bandas-haiti-civiles-escudos_933290.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 10,
-  "tipo": "otro"
- },
- {
   "reel": false,
   "ig_img": true,
   "tiktok": true,
@@ -3022,6 +3003,48 @@
   "carril_reel": "global",
   "carril": "ambos",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-17T18:13:48+00:00",
+  "tema": "Debate por condena sin cuerpo y beneficios previos del taxista en caso Francheska",
+  "titulo": "Revelan que juez que liberó a acusado de Francheska otorgó beneficios a 13 condenados por violencia",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/17/caso-francheska-juez-concedio-beneficios-en-13-casos-de-violencia/3752332",
+   "https://n.com.do/2026/12/17/se-puede-condenar-por-homicidio-sin-el-cuerpo-esto-explica-un-experto-en-derecho-penal/",
+   "https://hoy.com.do/el-pais/desaparicion-cuerpo-desaparece-delito-afirmo-abogado-sobre-francheska-peralta_1112105.html",
+   "https://elnacional.com.do/nacionales/judicial/cuerpo-hay-delito-tactica-parece-apostar-taxista-decir-lanzo-cadaver-francheska_589060.html",
+   "https://listindiario.com/la-republica/20261216/cocinar-coronel-show-reclusas-pedir-perdon_934021.html",
+   "https://panorama.com.do/buena-conducta-labores-en-la-cocina-y-arrepentimiento-las-razones-del-juez-para-liberar-al-imputado-en-el-caso-francheska/",
+   "https://remolacha.net/2026/12/caso-francheska/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/16/6b232e5b68e57.r_d.559-358-14527.png",
+  "huella": "cacacaca9a9a6aca",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-17T18:15:09+00:00",
+  "tema": "Elvis Crespo admite excesos y revela que embarazó a su secretaria",
+  "titulo": "Elvis Crespo confiesa etapa de excesos tras el impacto mundial de Suavemente",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/farandula/elvis-crespo-revela-excesos-personales-marcaron-etapa-vida-embarace-mi-secretaria_589052.html",
+   "https://remolacha.net/2026/12/elvis-crespo-embarace-a-mi-secretaria/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/17/6b23dac220d91.r_d.1120-611-0.jpeg",
+  "huella": "4f496d2d2c274d0c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
