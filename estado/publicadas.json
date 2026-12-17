@@ -3161,5 +3161,43 @@
   "carril": "global",
   "viral": 10,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-17T22:13:37+00:00",
+  "tema": "Asesinan a tiros a joven voleibolista durante presunto asalto en Haina",
+  "titulo": "Exigen justicia tras la muerte de una adolescente de 15 años en presunto asalto en Haina",
+  "urls": [
+   "https://noticiassin.com/pais/nacional/2026/12/17/familiares-de-brinnye-montero-reclaman-justicia-tras-asalto-en-haina-2191015/",
+   "https://remolacha.net/2026/12/brisnny-montero/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/Karina-youtube-4-7-1200x675.webp",
+  "huella": "696c26cca9ab338a",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-17T22:17:18+00:00",
+  "tema": "Tres dominicanos mueren en trágico accidente de tránsito en Jamaica",
+  "titulo": "Tres dominicanos mueren en trágico accidente vial ocurrido en Jamaica",
+  "urls": [
+   "https://hoy.com.do/el-mundo/el-caribe/tres-dominicanos-mueren-tragico-accidente-transito-jamaica_1112178.html",
+   "https://listindiario.com/la-republica/20261217/tres-dominicanos-fallecidos-accidente-transito-jamaica_934133.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/17/6b24405f5ef68.r_d.870-961-9302.jpeg",
+  "huella": "ad4a16840d1c64c3",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
