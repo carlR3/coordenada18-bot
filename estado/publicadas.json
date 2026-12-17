@@ -2855,5 +2855,43 @@
   "carril": "global",
   "viral": 5,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-17T02:16:56+00:00",
+  "tema": "Incendio de un vehículo paraliza el tránsito en la avenida 27 de Febrero",
+  "titulo": "Vehículo incendiado paraliza el tránsito en la avenida 27 de Febrero",
+  "urls": [
+   "https://elnuevodiario.com.do/vehiculo-incendiado-paraliza-transito-en-avenida-27-de-febrero-digessett-exhorta-conducir-con-precaucion/",
+   "https://noticiassin.com/pais/nacional/2026/12/17/incendio-de-un-vehiculo-paraliza-el-transito-en-la-27-de-febrero-2190413/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/Karina-youtube-9-6-1200x675.webp",
+  "huella": "0ccc9b1616d24b0f",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-17T02:17:23+00:00",
+  "tema": "Cristiano Ronaldo marca doblete con Al Nassr y se acerca a los mil goles",
+  "titulo": "Cristiano Ronaldo anota un doblete y se sitúa a nueve goles de los mil en su carrera",
+  "urls": [
+   "https://elnuevodiario.com.do/cristiano-ronaldo-a-nueve-goles-del-millar/",
+   "https://eldia.com.do/cristiano-ronaldo-marco-un-doblete-con-al-nassr-y-esta-muy-cerca-de-los-1000-goles/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/rss-efef0ebdaa436ccccca582f2cde63662be4101dfdd6w.jpg?resize=1200%2C1135&quality=100&ssl=1",
+  "huella": "a4a86c0cce8e8fcf",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
