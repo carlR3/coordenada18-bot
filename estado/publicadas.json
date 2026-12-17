@@ -1,45 +1,6 @@
 [
  {
   "reel": false,
-  "tiktok": true,
-  "fecha": "2026-12-10T20:56:27+00:00",
-  "tema": "Reportan presunto asalto y despliegue del DICRIM en plaza comercial de Piantini",
-  "titulo": "Agentes policiales rodean plaza comercial en Piantini ante alerta de presunto asalto",
-  "urls": [
-   "https://n.com.do/2026/12/10/reportan-presunto-asalto-en-plaza-comercial-en-piantini-agentes-del-dicrim-rodearon-el-lugar/",
-   "https://deultimominuto.com/nacionales/asalto-plaza-piantini/"
-  ],
-  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/Escena-urbana-con-tiendas-y-vehiculos.png",
-  "huella": "6e2252580b1c1f7d",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-10T20:57:40+00:00",
-  "tema": "Gadi Eisenkot desplaza a Netanyahu y asume como primer ministro de Israel",
-  "titulo": "Gadi Eisenkot asume como primer ministro de Israel tras derrotar a Benjamin Netanyahu en el Parlamento",
-  "urls": [
-   "https://n.com.do/2026/12/10/eisenkot-derrota-a-netanyahu-en-una-votacion-historica-en-israel/",
-   "https://elnacional.com.do/mundo/gadi-eisenkot-primer-ministro-israel-derrotar-netanyahu-urnas-parlamento_588493.html",
-   "https://acento.com.do/bbc-news-mundo/gadi-eisenkot-reemplaza-a-netanyahu-como-primer-ministro-de-israel-tras-ganar-la-votacion-en-el-parlamento-9806008.html",
-   "https://remolacha.net/2026/12/eisenkot/"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/10/6b1b0c6158b69.jpeg",
-  "huella": "1919396969cd3d7c",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "politica"
- },
- {
-  "reel": false,
   "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-10T22:56:26+00:00",
@@ -3138,6 +3099,67 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-17T21:16:18+00:00",
+  "tema": "Ministerio de la Mujer y Ley Mirabal",
+  "titulo": "Sectores sindicales y el Defensor del Pueblo piden al Congreso aprobar la Ley Mirabal",
+  "urls": [
+   "https://hoy.com.do/el-pais/reclaman-congreso-apruebe-proyecto-ley-mirabal_1112117.html",
+   "https://hoy.com.do/el-pais/almuerzo-corripio/manifiestan-apoyo-propuesta-ley-mirabal_1111450.html",
+   "https://elnacional.com.do/nacionales/evangelicos-cuestionan-proyecto-ley-mirabal-piden-revisarlo-congreso-nacional_589077.html",
+   "https://acento.com.do/actualidad/defensor-del-pueblo-pide-aprobar-ley-mirabal-y-evaluar-respuesta-estatal-ante-feminicidios-9809856.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2340569ce2e.r_d.408-293-14705.jpeg",
+  "huella": "06cc4c2d28536a0b",
+  "figuras": [
+   "c2"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 5,
+  "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-17T21:16:57+00:00",
+  "tema": "Mark Zuckerberg comparte imágenes de su nuevo hijo",
+  "titulo": "Mark Zuckerberg da la bienvenida a su cuarto hijo y primer varón junto a su esposa Priscilla Chan",
+  "urls": [
+   "https://n.com.do/2026/12/17/mark-zuckerberg-comparte-las-primeras-imagenes-de-su-bebe-y-le-da-la-bienvenida/",
+   "https://deultimominuto.com/internacionales/mark-zuckerberg-hijo/",
+   "https://remolacha.net/2026/12/leo-zuckerberg/"
+  ],
+  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/208a5b21-19ed-475e-ae3d-9015775bf34b.jpg",
+  "huella": "1a1737626e52339e",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-17T21:24:19+00:00",
+  "tema": "Bukele destina un millón de dólares a familias de soldados caídos en Haití",
+  "titulo": "Gobierno de Nayib Bukele crea fondo de un millón de dólares para familias de soldados caídos en Haití",
+  "urls": [
+   "https://www.diariolibre.com/mundo/haiti/2026/12/17/fondo-para-familias-de-soldados-salvadorenos-caidos-en-haiti/3752416",
+   "https://hoy.com.do/el-mundo/bukele-destina-millon-dolares-familias-3-soldados-muertos-haiti-distribuira_1112158.html",
+   "https://listindiario.com/las-mundiales/haiti/20261217/bukele-anuncia-millon-dolares-familias-tres-militares-muertos-haiti_934116.html",
+   "https://deultimominuto.com/internacionales/bukele-anuncia-un-millon/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 10,
   "tipo": "otro"
  }
 ]
