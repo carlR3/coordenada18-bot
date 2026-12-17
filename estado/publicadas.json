@@ -2937,5 +2937,64 @@
   "carril": "ambos",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-17T14:28:58+00:00",
+  "tema": "Daddy Yankee conmueve al bailar con su madre en video musical",
+  "titulo": "Daddy Yankee protagoniza emotivo momento al bailar junto a su madre en nuevo video",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/farandula/daddy-yankee-conmueve-video-musical-comparte-baile-madre_589056.html"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/17/6b23e69011907.jpeg",
+  "huella": "3eddb2b43531b5bd",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-17T14:34:04+00:00",
+  "tema": "Licey, Gigantes y Estrellas triunfan en la jornada de LIDOM",
+  "titulo": "Licey elimina a los Toros mientras Estrellas y Gigantes logran triunfos clave en la LIDOM",
+  "urls": [
+   "https://listindiario.com/el-deporte/beisbol/20261216/licey-elimina-toros-sube-segundo-lugar-tabla-posiciones_934092.html",
+   "https://listindiario.com/el-deporte/beisbol/20261216/marcell-ozuna-pega-dos-jonrones-gigantes-aplastan-15-6-escogido-empatar-cuarto-lugar_934093.html",
+   "https://listindiario.com/el-deporte/beisbol/20261216/robinson-cano-condujo-estrellas-sobre-aguilas-aseguran-primer-lugar_934094.html",
+   "https://almomento.net/licey-gigantes-y-estrellas-triunfan-en-beisbol-dominicano/",
+   "https://panorama.com.do/lidom-resultados-estrellas-licey-gigantes-16-diciembre-2026/",
+   "https://remolacha.net/2026/12/pelota-invernal-resultados-de-ayer-tabla-de-posiciones-jornada-del-dia-5/",
+   "https://remolacha.net/2026/12/pelota-invernal-resultados-de-ayer-219/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
+  "huella": "2b17874545056537",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-17T14:44:17+00:00",
+  "tema": "Dominicano muere en accidente de tránsito tras regresar de vacaciones",
+  "titulo": "Dominicano que residía en Estados Unidos muere en accidente de tránsito en la Autovía del Este",
+  "urls": [
+   "https://elnuevodiario.com.do/dominicano-residente-en-ee-uu-muere-en-accidente-de-transito-en-guayacanes-tras-regresar-al-pais-de-vacaciones/"
+  ],
+  "figuras": [],
+  "video": "https://elnuevodiario.com.do/dominicano-residente-en-ee-uu-muere-en-accidente-de-transito-en-guayacanes-tras-regresar-al-pais-de-vacaciones/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
