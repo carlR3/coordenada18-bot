@@ -1,52 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-11T15:16:29+00:00",
-  "tema": "Muere Punch, el mono viral que abrazaba su peluche",
-  "titulo": "Muere en Japón el macaco Punch, el famoso animal que conmovió al mundo con su peluche",
-  "urls": [
-   "https://www.diariolibre.com/mundo/asia/2026/12/11/muere-punch-el-macaco-japones-que-se-viralizo-por-su-peluche-/3746619",
-   "https://hoy.com.do/el-mundo/muere-punch-mono-hizo-viral-inseparable-peluche_1111591.html",
-   "https://elnacional.com.do/fama-y-vida/mundo-llora-punch-muere-monito-encontro-consuelo-peluche_588544.html",
-   "https://listindiario.com/las-mundiales/20261211/muere-punch-mono-japones-hizo-viral-abrazar-peluche_933424.html",
-   "https://acento.com.do/actualidad/muere-punch-mono-cuyo-abandono-conmovio-a-las-redes-y-encontro-consuelo-en-un-peluche-9806402.html",
-   "https://acento.com.do/bbc-news-mundo/muere-punch-el-mono-que-se-hizo-viral-por-las-tiernas-imagenes-en-las-que-aparecia-abrazando-un-peluche-tras-ser-abandonado-por-su-madre-9806377.html",
-   "https://remolacha.net/2026/12/muere-punch/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/11/muere-punch-el-macaco-japones-que-se-viralizo-por-su-peluche-a3480167-focus-0-0-1200-675.jpg",
-  "huella": "da98c4d99cfcf49c",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-11T15:17:40+00:00",
-  "tema": "Trump cancela reunificación familiar para siete países",
-  "titulo": "Gobierno de Estados Unidos cancela programa de reunificación familiar para Haití y otros seis países",
-  "urls": [
-   "https://hoy.com.do/el-mundo/estados-unidos/trump-cancela-nuevamente-programa-reunificacion-familiar-siete-paises_1111584.html",
-   "https://elnacional.com.do/mundo/trump-vuelve-cancelar-programa-reunificacion-familiar-ciudadanos-7-paises_588537.html",
-   "https://listindiario.com/las-mundiales/20261211/reunificacion-familiar-siete-paises_933389.html",
-   "https://almomento.net/trump-cancela-reunificacion-familiar-para-haiti-y-otros-6-al/",
-   "https://panorama.com.do/trump-ordena-cancelar-permisos-migratorios-a-haitianos-y-ciudadanos-de-otros-seis-paises/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/09/6b1a1eae707c9.jpeg",
-  "huella": "b2b1b1e9e9e56ce4",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-11T17:15:41+00:00",
@@ -3138,6 +3092,49 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 10,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-18T15:26:44+00:00",
+  "tema": "Potente terremoto de magnitud 7.2 sacude el norte de Japón",
+  "titulo": "Un potente terremoto de magnitud 7,2 sacude el norte de Japón y genera alarma en Asia",
+  "urls": [
+   "https://n.com.do/2026/12/18/dos-terremotos-sacuden-japon-y-las-islas-kuriles-en-rusia/",
+   "https://eldia.com.do/un-terremoto-de-magnitud-72-sacude-el-norte-de-japon/",
+   "https://listindiario.com/las-mundiales/20261218/terremoto-magnitud-7-2-sacude-norte-japon_934233.html",
+   "https://acento.com.do/internacional/terremoto-de-magnitud-72-sacude-el-norte-de-japon-9810298.html",
+   "https://deultimominuto.com/internacionales/terremoto-de-magnitud-72-sacude/",
+   "https://panorama.com.do/un-terremoto-de-magnitud-72-sacude-el-norte-de-japon/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/image-2026-12-18T104141.560.webp",
+  "huella": "bf7f6f2f3f6f1f3f",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-18T15:29:38+00:00",
+  "tema": "Condenan a 30 años de prisión a hombre que intentó matar a su expareja a batazos",
+  "titulo": "Tribunal de Santiago impone 30 años de prisión a hombre que intentó matar a su expareja",
+  "urls": [
+   "https://eldia.com.do/dictan-30-anos-de-prision-para-hombre-que-intento-matar-a-su-expareja-con-bate-en-santiago/",
+   "https://cdn.com.do/nacionales/condenan-a-30-anos-a-hombre-por-atacar-a-su-expareja-en-santiago/",
+   "https://deultimominuto.com/nacionales/justicia/condenan-a-30-anos-de-prision-5/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/30-anos-de-presion-1-1200x675.webp",
+  "huella": "cb99d99db4385b79",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
