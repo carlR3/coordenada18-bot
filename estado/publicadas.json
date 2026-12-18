@@ -3136,5 +3136,52 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-18T17:18:34+00:00",
+  "tema": "Encuentran sano y salvo al niño Heiden en Montecristi",
+  "titulo": "Encuentran con vida a niño de tres años reportado como desaparecido en Montecristi",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/18/nino-desaparecido-en-buen-hombre-fue-encontrado-con-rasgunos/3753457",
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/18/nino-desaparecido-en-buen-hombre-es-encontrado-sano-y-salvo/3753347",
+   "https://n.com.do/2026/12/18/quiero-agua-asi-fue-el-reencuentro-de-heiden-con-su-madre-tras-desaparecer-en-montecristi/",
+   "https://hoy.com.do/el-pais/aparecio-heiden-localizan-sano-salvo-nino-tres-anos-desaparecido-montecristi_1112279.html",
+   "https://elnacional.com.do/nacionales/policia-localizo-nino-desaparecido-buen-hombre-montecristi_589165.html",
+   "https://listindiario.com/la-republica/20261218/localizan-nino-eyden-gomez-tres-anos-reportado-desaparecido-villa-vasquez_934237.html",
+   "https://acento.com.do/actualidad/policia-nacional-localiza-sano-y-salvo-a-nino-de-tres-anos-reportado-como-desaparecido-en-villa-vasquez-9810296.html",
+   "https://panorama.com.do/encuentran-sano-y-salvo-a-nino-de-tres-anos-desaparecido-en-monte-cristi/",
+   "https://remolacha.net/2026/12/policia-localiza-sano-y-salvo-a-nino-desaparecido/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/18/nino-desaparecido-en-buen-hombre-encontrado-con-rasgunos-en-el-cuerpo-c9aabb62-focus-0-0-1200-675.jpg",
+  "huella": "2011294b5bd7cb6f",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-18T17:21:10+00:00",
+  "tema": "EE. UU. planifica posible operación militar en Cuba",
+  "titulo": "Cuba advierte que responderá con todas sus fuerzas ante posible intervención militar de Estados Unidos",
+  "urls": [
+   "https://elnuevodiario.com.do/pct-y-frente-amplio-condenan-amenazas-de-intervencion-militar-de-ee-uu-contra-cuba/",
+   "https://hoy.com.do/el-mundo/el-caribe/cuba-rechazas-amenazas-ee-uu_1112251.html",
+   "https://elnacional.com.do/politica/partidos-izquierda-condenan-amenazas-intervencion-militar-ee-uu-cuba_589168.html",
+   "https://acento.com.do/actualidad/cuba-afirma-que-responderia-con-todas-sus-fuerzas-ante-una-operacion-militar-de-ee-uu-9810262.html",
+   "https://almomento.net/estados-unidos-entrena-tropas-para-posible-mision-en-cuba/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/17/6b249c2583d16.jpeg",
+  "huella": "145070707070f0f4",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
