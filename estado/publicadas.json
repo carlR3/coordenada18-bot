@@ -1,65 +1,6 @@
 [
  {
   "reel": false,
-  "ig_historia": true,
-  "fecha": "2026-12-11T20:51:03+00:00",
-  "tema": "Gobierno mantiene subsidio y congela precios de los combustibles esta semana",
-  "titulo": "Gobierno mantendrá congelados los combustibles principales con subsidio de 366.2 millones de pesos",
-  "urls": [
-   "https://acento.com.do/actualidad/precios-de-los-combustibles-se-mantendran-sin-variacion-2-9806749.html",
-   "https://deultimominuto.com/economia/gobierno-congela-combustibles-10/",
-   "https://eldinero.com.do/391648/gobierno-destina-rd366-2-millones-para-mantener-congelados-precios-de-los-combustibles/"
-  ],
-  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/05/Combustibles-PORT-CDN-1068x600-1.jpg",
-  "huella": "b4b4b4b4acb48ced",
-  "figuras": [
-   "c3"
-  ],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 6,
-  "tipo": "institucional"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-11T20:51:41+00:00",
-  "tema": "Trump anuncia tregua navideña entre Rusia y Ucrania con canje masivo de prisioneros",
-  "titulo": "Putin acepta tregua navideña y canje de prisioneros con Ucrania, según Trump",
-  "urls": [
-   "https://n.com.do/2026/12/11/trump-alto-fuego-rusia-ucrania-navidad-2026/",
-   "https://cdn.com.do/internacionales/trump-dice-que-putin-acepta-treguas-y-canje-de-3-404-prisioneros/",
-   "https://almomento.net/putin-y-trump-acuerdan-alto-el-fuego-ucrania-por-festividades/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/Donald_Trump.webp",
-  "huella": "524e4e6d6c6cda9c",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-11T20:58:41+00:00",
-  "tema": "Trump anuncia tregua navideña entre Rusia y Ucrania con canje masivo de prisioneros",
-  "titulo": "Vladímir Putin y Donald Trump acuerdan treguas navideñas y un canje de prisioneros",
-  "urls": [
-   "https://n.com.do/2026/12/11/trump-alto-fuego-rusia-ucrania-navidad-2026/",
-   "https://cdn.com.do/internacionales/trump-dice-que-putin-acepta-treguas-y-canje-de-3-404-prisioneros/",
-   "https://almomento.net/putin-y-trump-acuerdan-alto-el-fuego-ucrania-por-festividades/"
-  ],
-  "figuras": [],
-  "video": "https://www.facebook.com/watch/?v=1472953751627886",
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-11T22:45:15+00:00",
