@@ -3130,5 +3130,63 @@
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-18T02:18:10+00:00",
+  "tema": "El Salvador propone cooperación militar a Haití",
+  "titulo": "Gobierno de El Salvador propone entrenar anualmente a 600 militares haitianos",
+  "urls": [
+   "https://www.diariolibre.com/mundo/haiti/2026/12/17/el-salvador-propone-cooperacion-militar-a-haiti/3752828",
+   "https://eldia.com.do/el-salvador-ayudara-a-formar-anualmente-a-600-militares-haitianos-para-seguridad-nacional/",
+   "https://listindiario.com/las-mundiales/20261217/bukele-dice-militares-salvadorenos-haiti-volver-casa-quieren_934138.html"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Haiti-1-1200x675.webp",
+  "huella": "5c5ab23909280949",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-18T02:21:23+00:00",
+  "tema": "Millizen Uribe destaca en premios y retos profesionales",
+  "titulo": "La periodista Millizen Uribe cierra el año con Premio Soberano y retos profesionales",
+  "urls": [
+   "https://elnuevodiario.com.do/millizen-uribe-cierra-un-ano-de-conquistas-premio-soberano-los-30-protagonistas-del-2026-y-retos-profesionales/",
+   "https://deultimominuto.com/estilo/millizen-uribe-cierra-el-ano-2026/",
+   "https://panorama.com.do/millizen-uribe-cierra-2026-con-premios-y-nuevos-retos-profesionales/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Millizen-Uribe-cierra-un-ano-de-conquistas-Premio-Soberano-Los-30-Protagonistas-del-2026-y-retos-profesionales-5.jpeg?resize=1041%2C799&quality=100&ssl=1",
+  "huella": "3f3f3f2f2b290b27",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-18T02:30:34+00:00",
+  "tema": "Congreso de EE. UU. anula veto de Trump a ley sobre archivos de Epstein",
+  "titulo": "El Congreso de Estados Unidos anula el veto de Donald Trump a la ley de archivos de Epstein",
+  "urls": [
+   "https://n.com.do/2026/12/17/trump-no-tengo-nada-que-esconder-tras-congreso-anular-veto-sobre-los-archivos-epstein/",
+   "https://cdn.com.do/internacionales/estados-unidos/congreso-de-ee-uu-anula-veto-de-trump-a-ley-de-archivos-epstein/",
+   "https://almomento.net/camara-representantes-anula-veto-de-trump-archivos-epstein/"
+  ],
+  "figuras": [],
+  "video": "https://www.tiktok.com/@lisaremillard/video/7720314975843110157",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
