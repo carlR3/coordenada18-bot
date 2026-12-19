@@ -3134,5 +3134,48 @@
   "carril": "global",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-19T21:03:54+00:00",
+  "tema": "Juez federal de EE. UU. reconoce inmunidad judicial a Delcy Rodríguez",
+  "titulo": "Tribunal de Miami desestima demanda por torturas contra Delcy Rodríguez tras reconocer su inmunidad",
+  "urls": [
+   "https://eldia.com.do/ee-uu-reconoce-inmunidad-judicial-a-delcy-rodriguez-mientras-permanezca-en-el-cargo/",
+   "https://listindiario.com/las-mundiales/20261219/presidente-donald-trump-reconocio-inmunidad-presidenta-venezuela-delcy-rodriguez_934355.html",
+   "https://panorama.com.do/ee-uu-reconoce-inmunidad-judicial-a-delcy-rodriguez-mientras-permanezca-en-el-cargo/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/08/DELCY-BARBADOS-1200x675.webp",
+  "huella": "4b494949c9092f2e",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-19T21:09:55+00:00",
+  "tema": "Pruebas finales al vehículo blindado dominicano Furia BVD-2",
+  "titulo": "Ministerio de Defensa realiza pruebas finales a la nueva versión del vehículo blindado Furia BVD-2 en el país",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/19/prueban-la-nueva-version-de-su-vehiculo-blindado-furia-bvd-2-/3754244",
+   "https://eldia.com.do/realizan-pruebas-finales-al-furia-bvd-2-el-vehiculo-blindado-ensamblado-en-rd/",
+   "https://elnacional.com.do/nacionales/blindaje-suspension-reforzada-asi-vehiculo-producido-industria-militar-dominicana_589247.html",
+   "https://listindiario.com/la-republica/20261219/ministerio-defensa-realiza-pruebas-finales-nueva-version-vehiculo-blindado-furia-bvd-2_934347.html",
+   "https://acento.com.do/actualidad/ministerio-de-defensa-prueba-nueva-version-del-blindado-furia-bvd-2-antes-de-incorporarlo-al-servicio-militar-9811009.html",
+   "https://remolacha.net/2026/12/furia-bvd-2/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
