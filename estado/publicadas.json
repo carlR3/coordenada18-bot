@@ -3063,5 +3063,24 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-19T16:18:31+00:00",
+  "tema": "La condena a Luigi Mangione a más de 35 años de prisión por el asesinato del CEO de UnitedHealthcare",
+  "titulo": "Condenan a Luigi Mangione a 35 años de prisión por asesinato de ejecutivo de salud",
+  "urls": [
+   "https://hoy.com.do/el-mundo/condenan-luigi-mangione-35-anos-prision-asesinato-brian-thompson_1112390.html",
+   "https://hoy.com.do/el-mundo/el-juicio-de-luigi-mangione-por-asesinato-de-brian-thompson-se-complica-antes-de-empezar_1036983.html",
+   "https://eldia.com.do/condenan-a-luigi-mangione-a-mas-de-35-anos-de-prision-por-asesinato-del-director-de-unitedhealthcare/",
+   "https://remolacha.net/2026/12/luigi-mangione-10/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
