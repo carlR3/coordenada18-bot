@@ -3,44 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_historia": true,
-  "fecha": "2026-12-12T04:01:26+00:00",
-  "tema": "EE. UU. presiona a dirigentes de Cuba con exilio u operación militar",
-  "titulo": "EE. UU. evalúa una operación militar en Cuba y presiona la salida de sus líderes",
-  "urls": [
-   "https://elnuevodiario.com.do/ee-uu-analiza-plan-para-operacion-militar-que-cambie-el-poder-en-cuba-dice-the-atlantic/",
-   "https://hoy.com.do/el-mundo/estados-unidos/ee-uu-presiona-lideres-cubanos-exilio-turquia-amenaza-militar-nyt_1111617.html",
-   "https://acento.com.do/internacional/trump-presiona-a-dirigentes-de-cuba-para-que-se-exilien-en-turquia-o-afronten-ataque-militar-9806928.html"
-  ],
-  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/11/trump_atentado.webp?resize=900%2C600&quality=80&ssl=1",
-  "huella": "8891939c0c5c5c58",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-12T04:01:54+00:00",
-  "tema": "Grand slam de Franchy Cordero sella paliza del Escogido sobre los Toros",
-  "titulo": "Los Leones del Escogido aplastan a los Toros del Este con ofensiva de doce carreras",
-  "urls": [
-   "https://eldia.com.do/leones-derrotana-los-toros-con-bateo-largo-metraje/",
-   "https://deultimominuto.com/deportes/beisbol/escogido-aplasta-a-los-toros-con-grand-slam-de-franchy-cordero/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Leones-Marco-Hernandez-1200x675.webp",
-  "huella": "2f5ec6323a0e2696",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
   "fecha": "2026-12-12T14:51:35+00:00",
   "tema": "Devastadora explosión en fábrica de Serbia deja al menos 11 muertos y más de 1,600 heridos",
   "titulo": "Explosiones en una fábrica de explosivos en Serbia dejan al menos 11 muertos y más de 1,600 heridos",
@@ -3073,6 +3035,66 @@
   "video": null,
   "carril_reel": "global",
   "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-19T14:09:16+00:00",
+  "tema": "Condenan a Luigi Mangione a más de 35 años de prisión por asesinar al CEO de UnitedHealthcare",
+  "titulo": "Condenan a Luigi Mangione a 35 años de prisión por asesinar a ejecutivo",
+  "urls": [
+   "https://hoy.com.do/el-mundo/condenan-luigi-mangione-35-anos-prision-asesinato-brian-thompson_1112390.html",
+   "https://eldia.com.do/condenan-a-luigi-mangione-a-mas-de-35-anos-de-prision-por-asesinato-del-director-de-unitedhealthcare/",
+   "https://remolacha.net/2026/12/luigi-mangione-10/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/05/690c1095e0a5d.png",
+  "huella": "5b4ece8fcdcece5e",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 10,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-19T14:11:14+00:00",
+  "tema": "ONU y Médicos Sin Fronteras alertan por miles de personas atrapadas por pandillas en Haití",
+  "titulo": "ONU y Médicos Sin Fronteras reclaman paso humanitario en Haití ante cientos de víctimas",
+  "urls": [
+   "https://n.com.do/2026/12/19/onu-pide-acceso-humanitario-en-haiti-ante-el-repunte-de-la-violencia/",
+   "https://hoy.com.do/el-mundo/haiti/violencia-cerca-miles-haitianos-carrefour_1112376.html",
+   "https://acento.com.do/salud/miles-de-personas-estan-atrapadas-por-la-violencia-en-haiti-alerta-medicos-sin-fronteras-9810664.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/18/6b25f0f6c36ae.jpeg",
+  "huella": "2f672f9b40646d4c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-19T14:24:14+00:00",
+  "tema": "ONU y Médicos Sin Fronteras alertan por miles de personas atrapadas por pandillas en Haití",
+  "titulo": "Al menos 300 personas han muerto en Carrefour por ofensiva contra bandas en Haití",
+  "urls": [
+   "https://n.com.do/2026/12/19/onu-pide-acceso-humanitario-en-haiti-ante-el-repunte-de-la-violencia/",
+   "https://hoy.com.do/el-mundo/haiti/violencia-cerca-miles-haitianos-carrefour_1112376.html",
+   "https://acento.com.do/salud/miles-de-personas-estan-atrapadas-por-la-violencia-en-haiti-alerta-medicos-sin-fronteras-9810664.html"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=1698018855281437",
+  "carril_reel": "dominicano",
+  "carril": "ambos",
   "viral": 9,
   "tipo": "otro"
  }
