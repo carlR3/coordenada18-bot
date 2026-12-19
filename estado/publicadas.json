@@ -3017,5 +3017,65 @@
   "carril": "global",
   "viral": 8,
   "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-19T02:15:12+00:00",
+  "tema": "Madre de Brianna Genao reacciona con dolor ante el hallazgo de otro menor",
+  "titulo": "Madre de Brianna Genao pide cuidar a los niños a casi un año de su desaparición",
+  "urls": [
+   "https://hoy.com.do/el-pais/madre-brianna-clama-regreso-hija-reunirse-eyden-madre_1112324.html",
+   "https://eldia.com.do/que-tambien-llegue-nuestro-dia-el-clamor-de-la-madre-de-brianna-tras-hallazgo-de-heiden/",
+   "https://elnacional.com.do/nacionales/madre-brianna-genao-aferra-esperanza-aparicion-nino-desaparecido-monte-cristi_589195.html",
+   "https://listindiario.com/la-republica/20261218/madre-brianna-genao-reacciona-aparicion-eyden-sigo-esperando-ese-abrazo-mi-brianna_934266.html"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Diego-Pesqueira.webp",
+  "huella": "67676371f1e9d898",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-19T02:16:02+00:00",
+  "tema": "Cobrarán peaje en ambos sentidos en la autopista 6 de Noviembre",
+  "titulo": "RD Vial cobrará peaje de ida y vuelta en la autopista 6 de Noviembre",
+  "urls": [
+   "https://eldia.com.do/transportistas-advierten-que-nuevo-peaje-en-la-6-de-noviembre-podria-encarecer-pasajes-y-piden-dialogo/",
+   "https://elnacional.com.do/nacionales/cobros-gobierno-aplica-peaje-sentidos-autopista-6-noviembre_589187.html",
+   "https://listindiario.com/la-republica/20261218/peaje-autopista-6-noviembre-cobrara-ida-vuelta_934253.html",
+   "https://almomento.net/cobraran-ida-y-vuelta-en-peaje-de-la-autopista-6-de-noviembre/",
+   "https://almomento.net/rd-vial-dejara-gratis-los-peajes-del-pais-el-24-y-31-de-diciembre/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2023/03/13_Nacionales_16_3p01-1200x675.webp",
+  "huella": "44c4e4cdcd96968a",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-19T02:21:19+00:00",
+  "tema": "Encuentran sano y salvo al niño Eyden Gómez tras días desaparecido en Montecristi",
+  "titulo": "Encuentran sano y salvo en Monte Cristi al niño de tres años reportado desaparecido",
+  "urls": [
+   "https://n.com.do/2026/12/18/autoridades-mantienen-la-busqueda-de-francheska-peralta/",
+   "https://elnacional.com.do/opinion/eyden-gomez-nino-tres-anos-desaparecido-villa-vazquez_589191.html",
+   "https://listindiario.com/la-republica/20261218/localizan-nino-eyden-gomez-tres-anos-reportado-desaparecido-villa-vasquez_934237.html"
+  ],
+  "figuras": [],
+  "video": "https://n.com.do/2026/12/18/autoridades-mantienen-la-busqueda-de-francheska-peralta/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
