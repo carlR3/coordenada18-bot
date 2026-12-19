@@ -1,72 +1,6 @@
 [
  {
   "reel": false,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-12T02:19:07+00:00",
-  "tema": "Falla eléctrica interrumpe el clásico Águilas vs. Licey en el Quisqueya",
-  "titulo": "Una avería eléctrica interna en el Estadio Quisqueya retrasó 35 minutos el choque entre Águilas y Licey",
-  "urls": [
-   "https://www.diariolibre.com/deportes/beisbol/2026/12/11/estadio-quisqueya-falla-electrica-retrasa-juego-aguilas-vs-licey/3747243",
-   "https://elnuevodiario.com.do/averia-interrumpe-el-servicio-electrico-en-el-estadio-quisqueya-edesur-lo-atribuye-a-una-falla-interna/",
-   "https://noticiassin.com/pais/nacional/2026/12/12/edesur-asiste-al-estadio-quisqueya-tras-falla-electrica-interna-2187631/"
-  ],
-  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/Abigail-youtube-2026-12-11T211439.339-1200x675.webp",
-  "huella": "06068f0b1b6ba705",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-12T02:19:57+00:00",
-  "tema": "Reportan en estado grave de salud al presidente nicaragüense Daniel Ortega",
-  "titulo": "Reportan en estado grave de salud al presidente de Nicaragua, Daniel Ortega",
-  "urls": [
-   "https://n.com.do/2026/12/11/daniel-ortega-estaria-hospitalizado-en-estado-grave-segun-medios-nicaraguenses/",
-   "https://elnuevodiario.com.do/el-presidente-de-nicaragua-esta-grave-de-salud-segun-prensa-nicaraguense/",
-   "https://eldia.com.do/el-presidente-de-nicaragua-daniel-ortega-esta-grave-de-salud-segun-la-prensa-de-nicaragua/",
-   "https://listindiario.com/las-mundiales/america/20261211/presidente-nicaragua-daniel-ortega-esta-grave-salud-reportes_933501.html",
-   "https://noticiassin.com/mundo/2026/12/12/daniel-ortega-esta-grave-y-hospitalizado-segun-prensa-nicaraguense-2187630/",
-   "https://acento.com.do/internacional/daniel-ortega-el-dictador-nicaraguense-esta-grave-de-salud-9806881.html",
-   "https://deultimominuto.com/internacionales/el-presidente-de-nicaragua/"
-  ],
-  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2024/12/29203054/17038759818742-scaled.jpg?resize=1200%2C1200&quality=100&ssl=1",
-  "huella": "8fcdc5266ccc0b8b",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-12T02:29:26+00:00",
-  "tema": "Reportan en estado grave de salud al presidente nicaragüense Daniel Ortega",
-  "titulo": "Reportan en estado grave de salud al mandatario de Nicaragua Daniel Ortega",
-  "urls": [
-   "https://n.com.do/2026/12/11/daniel-ortega-estaria-hospitalizado-en-estado-grave-segun-medios-nicaraguenses/",
-   "https://elnuevodiario.com.do/el-presidente-de-nicaragua-esta-grave-de-salud-segun-prensa-nicaraguense/",
-   "https://eldia.com.do/el-presidente-de-nicaragua-daniel-ortega-esta-grave-de-salud-segun-la-prensa-de-nicaragua/",
-   "https://listindiario.com/las-mundiales/america/20261211/presidente-nicaragua-daniel-ortega-esta-grave-salud-reportes_933501.html",
-   "https://noticiassin.com/mundo/2026/12/12/daniel-ortega-esta-grave-y-hospitalizado-segun-prensa-nicaraguense-2187630/",
-   "https://acento.com.do/internacional/daniel-ortega-el-dictador-nicaraguense-esta-grave-de-salud-9806881.html",
-   "https://deultimominuto.com/internacionales/el-presidente-de-nicaragua/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "fb_img": true,
   "ig_historia": true,
   "fecha": "2026-12-12T04:01:26+00:00",
@@ -3075,6 +3009,70 @@
   "video": "https://n.com.do/2026/12/18/autoridades-mantienen-la-busqueda-de-francheska-peralta/",
   "carril_reel": "dominicano",
   "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-19T03:12:09+00:00",
+  "tema": "Gobierno mantiene precios de combustibles esenciales con subsidio",
+  "titulo": "Gobierno congela los precios de los combustibles principales para la semana de Navidad",
+  "urls": [
+   "https://hoy.com.do/economia/combustibles-mayor-consumo-mantienen-precios-navidad_1112320.html",
+   "https://eldia.com.do/gobierno-mantiene-congelados-los-principales-combustibles-del-19-al-25-de-diciembre/",
+   "https://elnacional.com.do/economia/gobierno-congela-algunos-combustibles-baja-otros-hasta-rd17-para-la-semana-de-nochebuena_589189.html",
+   "https://almomento.net/precios-gasolinas-diesel-y-glp-seguiran-igual-proxima-semana/",
+   "https://presidencia.gob.do/noticias/gobierno-baja-el-glp-y-los-combustibles-regulares",
+   "https://presidencia.gob.do/noticias/gobierno-mantiene-precios-de-combustibles-esenciales-con-subsidio-de-rd-1822-millones"
+  ],
+  "foto": "https://imagenes.hoy.com.do/uploads/2026/11/06/6aee4219b92e2.gif",
+  "huella": "149484ccbaa68c9c",
+  "figuras": [
+   "c3"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-19T03:12:42+00:00",
+  "tema": "Juez federal declara ilegal el plan de Trump para detener migrantes en Guantánamo",
+  "titulo": "Una jueza federal declara ilegal el plan de Donald Trump en Guantánamo",
+  "urls": [
+   "https://elnuevodiario.com.do/un-juez-declara-ilegal-el-plan-de-trump-para-retener-migrantes-en-guantanamo/",
+   "https://hoy.com.do/el-mundo/estados-unidos/jueza-invalida-plan-donald-trump-detener-migrantes-guantanamo_1112371.html",
+   "https://deultimominuto.com/internacionales/guantanamo-jueza-declara-ilegal/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2025/02/12221949/Guantanamo.webp?resize=900%2C630&quality=80&ssl=1",
+  "huella": "2c270b4849494949",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-19T03:17:45+00:00",
+  "tema": "Trump afirma que algo muy dramático ocurrirá en Cuba antes de dos años",
+  "titulo": "Trump asegura que algo muy dramático ocurrirá en Cuba en dos años o antes",
+  "urls": [
+   "https://www.diariolibre.com/mundo/estados-unidos/2026/12/18/trump-asegura-que-habra-cambios-en-cuba-bajo-presion/3753791",
+   "https://eldia.com.do/trump-augura-cambios-dramaticos-en-cuba-en-medio-de-la-presion-de-washington/",
+   "https://listindiario.com/las-mundiales/20261218/trump-asegura-dramatico-ocurrira-cuba-dos-anos_934277.html",
+   "https://acento.com.do/internacional/trump-asegura-que-algo-muy-dramatico-ocurrira-en-cuba-antes-de-dos-anos-9810651.html",
+   "https://panorama.com.do/trump-asegura-que-algo-muy-dramatico-ocurrira-en-cuba-antes-de-dos-anos-2/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
   "viral": 9,
   "tipo": "otro"
  }
