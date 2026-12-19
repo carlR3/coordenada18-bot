@@ -2,60 +2,6 @@
  {
   "reel": false,
   "ig_img": true,
-  "fecha": "2026-12-12T21:45:52+00:00",
-  "tema": "Don Omar y Katy Perry lideran segunda noche del Festival Presidente",
-  "titulo": "Don Omar y Katy Perry encabezan este sábado la segunda jornada del Festival Presidente",
-  "urls": [
-   "https://eldia.com.do/don-omar-y-katy-perry-en-cabezan-cartelera-del-fsstival-presidente-para-este-sabado/",
-   "https://cdn.com.do/entretenimiento/festival-presidente-2026-cartelera-y-horarios-del-sabado/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Katy-Perry-1-1200x675.webp",
-  "huella": "1b8a8a4e4d891c3d",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-12T21:46:29+00:00",
-  "tema": "Matan a tiros a comerciante en San Pedro de Macorís",
-  "titulo": "La Policía identifica al presunto matador del comerciante Franklin Herrera en San Pedro de Macorís",
-  "urls": [
-   "https://elnuevodiario.com.do/identifican-a-presunto-autor-de-muerte-de-comerciante-en-san-pedro-de-macoris/",
-   "https://deultimominuto.com/nacionales/comerciante-muerto-san-pedro/",
-   "https://remolacha.net/2026/12/franklin-herrera/"
-  ],
-  "foto": "https://remolacha.net/wp-content/uploads/2026/12/franklin-herrera.jpg",
-  "huella": "9312c2d292b30f4d",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-12T21:48:03+00:00",
-  "tema": "Recrean la casa de 'Up' y vuela con cientos de globos",
-  "titulo": "Recrean la casa de la película Up y la hacen volar con 609 globos en California",
-  "urls": [
-   "https://n.com.do/2026/12/12/casa-voladora-up-globos-helio-record-mundial/",
-   "https://remolacha.net/2026/12/replica-de-la-casa-de-up-despega-con-609-globos-video/"
-  ],
-  "figuras": [],
-  "video": "https://n.com.do/2026/12/12/casa-voladora-up-globos-helio-record-mundial/",
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-12T23:35:02+00:00",
   "tema": "Evacúan la plaza Coral Mall por conato de incendio en Santo Domingo Este",
@@ -3176,6 +3122,46 @@
   "carril_reel": "global",
   "carril": "ambos",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-19T22:02:22+00:00",
+  "tema": "Shakira cancela su esperado concierto de Año Nuevo en Brasil",
+  "titulo": "Cancelan el concierto de Año Nuevo de Shakira en una playa de Brasil",
+  "urls": [
+   "https://noticiassin.com/vida-y-estilo/conciertos/2026/12/19/cancelan-el-concierto-de-ano-nuevo-de-shakira-en-brasil-2192494/",
+   "https://panorama.com.do/cancelan-fiesta-de-ano-nuevo-de-shakira-en-brasil/",
+   "https://www.diariolibre.com/revista/musica/2026/12/19/shakira-cancela-concierto-de-ano-nuevo-en-brasil/3754254"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/MARLENY-PLANTILLA-12-7-1200x675.webp",
+  "huella": "67e3cbc3cb4f474b",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-19T22:11:06+00:00",
+  "tema": "Tiroteo en fiesta en Baní deja un muerto y dos heridos",
+  "titulo": "Un muerto y dos heridos deja un tiroteo en fiesta patronal de Baní",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/sucesos/2026/12/19/matan-a-un-hombre-y-hieren-a-dos-en-fiesta-de-el-chaval-en-bani/3754210",
+   "https://elnacional.com.do/nacionales/policiales/tiroteo-fiesta-amenizada-chaval-bachata-deja-muerto-dos-heridos-bani_589250.html",
+   "https://listindiario.com/la-republica/20261219/muerto-dos-heridos-tiroteo-celebracion-fiestas-patronales-calderas-bani_934342.html",
+   "https://remolacha.net/2026/12/tiroteo-las-calderas/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
   "tipo": "otro"
  }
 ]
