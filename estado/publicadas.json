@@ -3163,5 +3163,43 @@
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-19T23:02:03+00:00",
+  "tema": "Will Smith se sincera sobre las dificultades en su matrimonio con Jada Pinkett",
+  "titulo": "El actor Will Smith admite las dificultades de su matrimonio con Jada Pinkett",
+  "urls": [
+   "https://n.com.do/2026/12/19/no-ha-sido-facil-will-smith-habla-sobre-su-matrimonio-con-jada-pinkett/",
+   "https://cdn.com.do/en-desarrollo/will-smith-reconoce-los-retos-de-su-matrimonio-con-jada-pinkett/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Will.webp",
+  "huella": "212121254526464f",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-19T23:02:36+00:00",
+  "tema": "Película 'Avengers: Doomsday' rompe récord con 180 millones en taquilla",
+  "titulo": "Avengers: Doomsday rompe récord histórico con 180 millones de dólares en taquilla norteamericana",
+  "urls": [
+   "https://listindiario.com/entretenimiento/cine/20261219/avengers-doomsday-rompe-record-taquilla-us-180-millones-recaudados_934357.html",
+   "https://panorama.com.do/avengers-doomsday-rompe-record-de-taquilla-con-us180-millones-recaudados/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/17/6b244867ec767.jpeg",
+  "huella": "52da19393909091d",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
