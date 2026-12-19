@@ -2,66 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-12T18:32:18+00:00",
-  "tema": "Bukele advierte a pandillas en Haití que no podrán esconderse",
-  "titulo": "Nayib Bukele advierte a las pandillas en Haití tras difundir ataques aéreos de tropas salvadoreñas",
-  "urls": [
-   "https://hoy.com.do/el-mundo/bukele-advierte-pandillas-haiti-huir-esconderse_1111706.html",
-   "https://listindiario.com/las-mundiales/haiti/20261211/bukele-insiste-pandillas-haiti-huir-esconderse_933493.html",
-   "https://almomento.net/bukele-a-pandillas-haitianas-pueden-huir-pero-no-esconderte/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/12/6b1d8bd4b480f.webp",
-  "huella": "476b676f67c7d393",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-12T18:34:34+00:00",
-  "tema": "Anthony Joshua vence a Tyson Fury y se corona tres veces campeón pesado",
-  "titulo": "Anthony Joshua venció a Tyson Fury por decisión y logró su tercer campeonato de peso pesado",
-  "urls": [
-   "https://eldia.com.do/anthony-joshua-vence-a-su-rival-tyson-fury-y-se-convierte-en-tres-veces-campeon-de-peso-pesado/",
-   "https://listindiario.com/el-deporte/boxeo/20261211/anthony-joshua-vence-tyson-fury-decision-corona-tercera-vez-campeon-peso-completo_933510.html"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/descarga-6-1200x675.webp",
-  "huella": "5392969d362e680a",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-12T18:45:08+00:00",
-  "tema": "Bukele advierte a pandillas en Haití que no podrán esconderse",
-  "titulo": "Nayib Bukele lanza ataques aéreos contra pandillas en Haití y advierte que no podrán esconderse",
-  "urls": [
-   "https://hoy.com.do/el-mundo/bukele-advierte-pandillas-haiti-huir-esconderse_1111706.html",
-   "https://listindiario.com/las-mundiales/haiti/20261211/bukele-insiste-pandillas-haiti-huir-esconderse_933493.html",
-   "https://almomento.net/bukele-a-pandillas-haitianas-pueden-huir-pero-no-esconderte/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "global",
-  "carril": "ambos",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
   "fecha": "2026-12-12T19:55:15+00:00",
   "tema": "Recrean la casa de la película 'Up' con cientos de globos para romper récord mundial de vuelo",
   "titulo": "Vuelan una réplica de la casa de Up con 609 globos de helio en California",
@@ -3192,6 +3132,25 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-19T19:16:41+00:00",
+  "tema": "Asesinato de joven en el parque Libertad de Ocoa",
+  "titulo": "Un joven muere baleado durante un tiroteo registrado en el parque Libertad de San José de Ocoa",
+  "urls": [
+   "https://hoy.com.do/el-pais/muere-joven-baleado-tiroteo-parque-libertad-san-jose-ocoa_1112397.html",
+   "https://listindiario.com/la-republica/provincias/20261219/matan-tiros-joven-raymond-peguero-parque-libertad-ocoa_934334.html",
+   "https://noticiassin.com/pais/provincias/2026/12/19/muere-joven-tras-tiroteo-en-parque-libertad-de-ocoa-2192356/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/19/6b26d508f1c80.webp",
+  "huella": "f0f8f8f0e8e2e6f6",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
