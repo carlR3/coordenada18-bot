@@ -3082,5 +3082,59 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-19T17:11:39+00:00",
+  "tema": "Tiroteo en plenas fiestas patronales de Las Calderas deja un muerto y dos heridos",
+  "titulo": "Un <a id=\"muerto y dos heridos\"> deja tiroteo en fiestas patronales de Las Calderas, Baní",
+  "urls": [
+   "https://listindiario.com/la-republica/20261219/muerto-dos-heridos-tiroteo-celebracion-fiestas-patronales-calderas-bani_934342.html",
+   "https://listindiario.com/la-republica/20261218/pescadores-buen-hombre-continuan-desaparecidos-cinco-meses-salida-mar_934267.html",
+   "https://panorama.com.do/tiroteo-enluta-fiestas-patronales-de-las-calderas-bani-deja-un-muerto-y-dos-heridos/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/19/6b26acedab586.jpeg",
+  "huella": "fcd1f3e3632d6fc7",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-19T17:13:15+00:00",
+  "tema": "La Ross María anuncia decisiones judiciales a su favor en procesos civil y penal",
+  "titulo": "Tribunales emiten fallos a favor de La Ross María en procesos civil y penal",
+  "urls": [
+   "https://hoy.com.do/vivir/ross-maria-anuncia-decisiones-judiciales-favor-procesos-civil-penal_1112391.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/06/05/6a238393ede65.r_d.549-271-0.jpeg",
+  "huella": "61616d6de565cfca",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-19T17:16:50+00:00",
+  "tema": "El papa León XIV recibe en audiencia privada al rey emérito Juan Carlos I",
+  "titulo": "El papa León XIV recibe en audiencia privada al rey emérito Juan Carlos I en el Vaticano",
+  "urls": [
+   "https://n.com.do/2026/12/19/el-papa-leon-xiv-recibio-en-audiencia-privada-a-juan-carlos-i/",
+   "https://eldia.com.do/el-papa-leon-xiv-recibio-en-audiencia-privada-a-juan-carlos-i/",
+   "https://cdn.com.do/internacionales/leon-xiv-recibe-a-juan-carlos-i-en-una-audiencia-privada/"
+  ],
+  "figuras": [],
+  "video": "https://cdn.com.do/internacionales/leon-xiv-recibe-a-juan-carlos-i-en-una-audiencia-privada/",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
