@@ -3136,5 +3136,62 @@
   "carril": "global",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-19T18:03:07+00:00",
+  "tema": "Pruebas finales al vehículo blindado dominicano FURIA BVD-2",
+  "titulo": "El Ministerio de Defensa realiza pruebas finales al vehículo blindado FURIA BVD-2",
+  "urls": [
+   "https://eldia.com.do/realizan-pruebas-finales-al-furia-bvd-2-el-vehiculo-blindado-ensamblado-en-rd/",
+   "https://listindiario.com/la-republica/20261219/ministerio-defensa-realiza-pruebas-finales-nueva-version-vehiculo-blindado-furia-bvd-2_934347.html",
+   "https://noticiassin.com/pais/nacional/2026/12/19/defensa-prueba-el-blindado-furia-bvd-2-antes-de-su-servicio-2192354/",
+   "https://cdn.com.do/nacionales/ministerio-de-defensa-prueba-la-nueva-version-del-furia-bvd-2/",
+   "https://remolacha.net/2026/12/furia-bvd-2/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-12.41.54-PM-1200x675.webp",
+  "huella": "8ed1502cace6f490",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-19T18:03:43+00:00",
+  "tema": "Trevor Bauer niega sustancias en su guante tras expulsión",
+  "titulo": "Trevor Bauer niega uso de sustancias y cuestiona su expulsión en la Lidom",
+  "urls": [
+   "https://eldia.com.do/trevor-bauer-niega-sustancias-en-su-guante-y-cuestiona-expulsion-en-lidom/",
+   "https://remolacha.net/2026/12/trevor-bauer-8/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/IMG_20261208_224237-1200x675.webp",
+  "huella": "acad2c6a62b2b615",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-19T18:06:54+00:00",
+  "tema": "Acusado de agredir a su tía de 97 años enfrenta 10 años de cárcel",
+  "titulo": "Sobrino acusado de agredir a su tía de 97 años en Santiago podría enfrentar 10 años de cárcel",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/sucesos/2026/12/19/acusado-de-agredir-a-anciana-podria-enfrentar-hasta-10-anos-de-carcel/3754170",
+   "https://noticiassin.com/pais/provincias/2026/12/19/acusan-a-hombre-de-agredir-a-su-tia-de-97-anos-en-santiago-2192364/"
+  ],
+  "figuras": [],
+  "video": "https://noticiassin.com/pais/provincias/2026/12/19/acusan-a-hombre-de-agredir-a-su-tia-de-97-anos-en-santiago-2192364/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
