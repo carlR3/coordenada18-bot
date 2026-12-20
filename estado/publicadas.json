@@ -1,46 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-13T00:47:44+00:00",
-  "tema": "Ecuador captura al padre de alias Fito en Quito",
-  "titulo": "Autoridades de Ecuador capturan en Quito al padre de alias Fito, acusado de presunto lavado",
-  "urls": [
-   "https://eldia.com.do/ecuador-captura-al-padre-del-narcotraficante-fito-lider-criminal-ecuatoriano-encarcelado-en-ee-uu/",
-   "https://cdn.com.do/internacionales/ecuador-captura-en-quito-al-padre-de-alias-fito/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/policia_ecuador-1200x675.webp",
-  "huella": "64e6e4e4cce6e4c4",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-13T00:48:40+00:00",
-  "tema": "Trump exige leyes juveniles severas tras asesinato de chef en NY",
-  "titulo": "Miles protestan en Estados Unidos para exigir justicia por la muerte de un chef agredido en Nueva York",
-  "urls": [
-   "https://n.com.do/2026/12/12/protestas-eeuu-justicia-muerte-jacky-liang/",
-   "https://listindiario.com/las-mundiales/ee-uu/20261212/trump-pide-cambiar-rapido-leyes-juveniles-asesinato-metro-nueva-york_933571.html",
-   "https://listindiario.com/la-republica/20261212/republica-dominicana-plantea-oea-combatir-crimen-organizado-atacando-financiacion_933545.html",
-   "https://cdn.com.do/internacionales/trump-pide-endurecer-las-leyes-juveniles-tras-muerte-en-el-metro-de-ny/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/image-2026-12-12T190145.358.webp",
-  "huella": "919505170d0d1376",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-13T02:19:29+00:00",
@@ -3135,6 +3095,66 @@
   "video": null,
   "carril": "global",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-20T01:27:37+00:00",
+  "tema": "Pitbull encabezará el Carnaval de Barranquilla 2027",
+  "titulo": "El cantante Pitbull encabezará el SuperMetro Concierto del Carnaval de Barranquilla en 2027",
+  "urls": [
+   "https://eldia.com.do/pitbull-encabezara-el-gran-concierto-del-carnaval-de-barranquilla-el-6-de-febrero-de-2027/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2020/01/pitbull-maestro-de-premios-lo-nuestro-801312-e1578963908675-1200x675.webp",
+  "huella": "56262b4b4b4b6b4b",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 6,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-20T01:28:13+00:00",
+  "tema": "Dominicanos conquistan seis medallas en Mundial de Robótica",
+  "titulo": "Delegación dominicana conquista seis medallas en el Mundial de Robótica celebrado en Puerto Rico",
+  "urls": [
+   "https://hoy.com.do/vivir/equipo-dominicano-kinesis-conquista-premio-especial-mundial-robotic_1112400.html",
+   "https://listindiario.com/la-republica/20261219/seis-medallas-republica-dominicana-mundial-robotica_934344.html"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/19/6b26b24bec9cf.jpeg",
+  "huella": "0141a9e1a0acc898",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-20T01:34:22+00:00",
+  "tema": "Trevor Bauer expulsado y multado por LIDOM tras polémica por sustancia pegajosa",
+  "titulo": "Lidom suspende por un partido y multa con 20 mil pesos al lanzador Trevor Bauer",
+  "urls": [
+   "https://www.diariolibre.com/deportes/beisbol/2026/12/19/lidom-suspende-a-trevor-bauer-por-un-partido-y-lo-multa-con-rd20000/3754322",
+   "https://hoy.com.do/deportes/beisbol/trevor-bauer-sancionado-lidom-ocurrio-partido_1112398.html",
+   "https://eldia.com.do/trevor-bauer-niega-sustancias-en-su-guante-y-cuestiona-expulsion-en-lidom/",
+   "https://eldia.com.do/lidom-suspende-al-lanzador-de-las-estrellas-trevor-bauer/",
+   "https://elnacional.com.do/deportes/lidom-multa-trevor-bauer-20-mil-pesos-suspension-partido-sustancia-pegajosa_589264.html",
+   "https://acento.com.do/deportes/lidom-suspende-a-trevor-bauer-por-uso-de-sustancia-pegajosa-en-el-guante-9811165.html",
+   "https://remolacha.net/2026/12/trevor-bauer-8/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "ambos",
+  "viral": 10,
   "tipo": "otro"
  }
 ]
