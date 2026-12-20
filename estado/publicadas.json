@@ -3195,5 +3195,42 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-20T16:25:54+00:00",
+  "tema": "Avería general en el servicio de internet de Altice genera ola de quejas",
+  "titulo": "Fallas en el internet de Altice se deben a una avería en un cable submarino internacional",
+  "urls": [
+   "https://elnacional.com.do/nacionales/pasa-internet-altice-empresa-explica-situacion_589303.html",
+   "https://remolacha.net/2026/12/maco-en-altice-3/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/20/6b27fe1825851.jpeg",
+  "huella": "382cb631b5398ba1",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-20T16:26:43+00:00",
+  "tema": "Emotivo reencuentro navideño entre Julio Iglesias e Hipólito Mejía en Punta Cana",
+  "titulo": "El expresidente Hipólito Mejía y Julio Iglesias se reencuentran en Punta Cana y comparten mangos dominicanos",
+  "urls": [
+   "https://eldia.com.do/julio-iglesias-e-hipolito-mejia-protagonizan-un-emotivo-reencuentro-en-punta-cana/",
+   "https://remolacha.net/2026/12/hipolito-y-julio-iglesias-se-juntan-en-punta-cana-video/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Julio-Iglesias-e-Hipolito-Mejpia-en-Punta-Cana.webp",
+  "huella": "5260385e4d5e680f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
