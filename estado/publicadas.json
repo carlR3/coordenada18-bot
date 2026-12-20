@@ -3,66 +3,6 @@
   "reel": false,
   "ig_img": true,
   "tiktok": true,
-  "fecha": "2026-12-13T02:19:29+00:00",
-  "tema": "Dalvin La Melodía se roba el show en el Festival Presidente dedicándole concierto a su esposa",
-  "titulo": "Dalvin La Melodía sube a su esposa a la tarima del Festival Presidente ante miles de fanáticos",
-  "urls": [
-   "https://elnuevodiario.com.do/asi-vistio-la-esposa-de-dalvin-la-melodia-para-el-festival-presidente/",
-   "https://hoy.com.do/vivir/alegria/musica/festival-presidente-dalvin-melodia-roba-show-esposa-escenario_1111715.html",
-   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/dalvin-melodia-convierte-festival-presidente-declaracion-amor-esposa_588678.html",
-   "https://noticiassin.com/vida-y-estilo/musica/2026/12/13/dalvin-la-melodia-reune-miles-pese-a-la-lluvia-en-el-festival-presidente-2188015/",
-   "https://deultimominuto.com/entretenimiento/dalvin-festival-presidente-joe/",
-   "https://www.diariolibre.com/revista/musica/2026/12/12/dalvin-la-melodia-dedica-mi-reina-a-su-esposa-en-el-festival/3747877"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/12/6b1de12f89db6.jpeg",
-  "huella": "2f2f2f2d3bb3afad",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-13T02:20:43+00:00",
-  "tema": "Jesús Báez deja en el terreno al Licey con hit de oro y el Escogido asume segundo lugar",
-  "titulo": "Los Leones del Escogido vencieron al Licey y aseguraron en solitario el segundo lugar",
-  "urls": [
-   "https://elnuevodiario.com.do/leones-dejan-en-el-terreno-al-licey-con-hit-decisivo-de-jesus-baez/",
-   "https://eldia.com.do/jesus-baez-dio-hit-decisivo-en-victoria-leones/"
-  ],
-  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Leones-dejan-en-el-terreno-al-Licey-con-hit-decisivo-de-Jesus-Baez-4.jpeg?resize=1200%2C854&quality=100&ssl=1",
-  "huella": "370e4c585a63d3d6",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-13T02:28:50+00:00",
-  "tema": "Trump exige endurecer leyes juveniles tras indignante asesinato de chef en metro de NY",
-  "titulo": "Decenas de ciudades en Estados Unidos protestan por el asesinato de un chef en Nueva York",
-  "urls": [
-   "https://n.com.do/2026/12/12/protestas-eeuu-justicia-muerte-jacky-liang/",
-   "https://listindiario.com/las-mundiales/ee-uu/20261212/trump-pide-cambiar-rapido-leyes-juveniles-asesinato-metro-nueva-york_933571.html",
-   "https://listindiario.com/la-republica/20261212/republica-dominicana-plantea-oea-combatir-crimen-organizado-atacando-financiacion_933545.html",
-   "https://cdn.com.do/internacionales/trump-pide-endurecer-las-leyes-juveniles-tras-muerte-en-el-metro-de-ny/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "tiktok": true,
   "fecha": "2026-12-13T14:53:46+00:00",
   "tema": "Estudiante lleva pistola y presunta lista de víctimas a colegio en San Cristóbal",
   "titulo": "Policía halla un arma de fuego llevada por un alumno a un colegio de San Cristóbal",
@@ -3155,6 +3095,27 @@
   "carril_reel": "global",
   "carril": "ambos",
   "viral": 10,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-20T03:09:15+00:00",
+  "tema": "Melania Trump niega categóricamente vínculos con los archivos de Jeffrey Epstein",
+  "titulo": "niega tener vínculos con archivos de",
+  "urls": [
+   "https://www.diariolibre.com/usa/actualidad/2026/12/19/melania-trump-niega-vinculos-en-archivos-jeffrey-epstein/3754333",
+   "https://n.com.do/2026/12/19/melania-trump-rechaza-acusaciones-archivos-epstein/",
+   "https://elnacional.com.do/mundo/melania-trump-niega-vinculos-comprometedores-archivos-epstein_589260.html",
+   "https://almomento.net/melania-trump-rechaza-una-supuesta-vinculacion-a-epstein/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/image-2026-12-19T215859.459.webp",
+  "huella": "333332696968d9d9",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
