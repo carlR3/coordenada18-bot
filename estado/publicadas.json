@@ -3322,5 +3322,41 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-20T23:17:49+00:00",
+  "tema": "Vladimir Guerrero Jr. debuta este lunes con los Tigres del Licey",
+  "titulo": "Vladimir Guerrero Jr. debutará este lunes con los Tigres del Licey frente a las Estrellas",
+  "urls": [
+   "https://www.diariolibre.com/deportes/beisbol/2026/12/20/lidom-vladimir-guerrero-jr-debutara-este-lunes-con-los-tigres/3754857",
+   "https://eldia.com.do/licey-anuncia-para-este-lunes-el-debut-de-vladimir-guerrero-jr-frente-a-las-estrellas/",
+   "https://deultimominuto.com/deportes/beisbol/tigres-del-licey-anuncian-debut-de-vladimir-guerrero-jr-este-lunes-ante-las-estrellas/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Vlad2005-1200x675.webp",
+  "huella": "829393939b83b1f9",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 10,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-20T23:20:22+00:00",
+  "tema": "Falsas ofertas de empleo llevan a asiáticos al ejército ruso",
+  "titulo": "Falsas ofertas de empleo engañan a cientos de asiáticos para unirse al Ejército ruso en Ucrania",
+  "urls": [
+   "https://n.com.do/2026/12/20/falsas-ofertas-de-empleo-llevan-a-cientos-de-asiaticos-al-ejercito-ruso/",
+   "https://remolacha.net/2026/12/falsos-empleos-llevan-a-cientos-de-asiaticos-al-ejercito-ruso/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=Jfk8I_RfPy0",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
