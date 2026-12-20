@@ -3232,5 +3232,66 @@
   "carril": "ambos",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-20T17:32:07+00:00",
+  "tema": "Apresan a cuatro personas por muerte de adolescente en Haina",
+  "titulo": "Cuatro detenidos por muerte de adolescente y heridas a otra en Haina",
+  "urls": [
+   "https://n.com.do/2026/12/20/apresan-a-cuatro-personas-por-muerte-de-adolescente-y-heridas-a-otra-en-incidente-ocurrido-en-bajos-de-haina/",
+   "https://acento.com.do/actualidad/arrestan-a-cuatro-personas-por-muerte-de-adolescente-de-15-anos-en-bajos-de-haina-9811302.html",
+   "https://deultimominuto.com/nacionales/apresan-a-4-personas-adolescente/",
+   "https://panorama.com.do/apresan-a-cuatro-personas-por-muerte-de-adolescente-en-haina/",
+   "https://remolacha.net/2026/12/blinni-milagros-mota-montero/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2025/12/apresan.webp",
+  "huella": "e6e4e46465652525",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-20T17:34:12+00:00",
+  "tema": "Piden cadena de oración por la salud del salsero Raulín Rosendo",
+  "titulo": "Solicitan oraciones por la delicada salud del salsero dominicano Raulín Rosendo",
+  "urls": [
+   "https://eldia.com.do/salsero-rulin-rosendo-atraviesa-estado-de-salud-delicado-y-piden-oraciones-por-su-recuperacion/",
+   "https://elnacional.com.do/fama-y-vida/farandula/piden-cadena-oracion-salud-raulin-rosendo_589306.html",
+   "https://listindiario.com/entretenimiento/farandula/20261220/piden-cadena-oracion-salud-salsero-raulin-rosendo_934423.html"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Raulin-Rosendo-1200x675.webp",
+  "huella": "c7c5c3e9999894d4",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-20T17:43:14+00:00",
+  "tema": "Apresan a cuatro personas por muerte de adolescente en Haina",
+  "titulo": "Apresan a 4 personas por la muerte de una adolescente en Bajos de Haina",
+  "urls": [
+   "https://n.com.do/2026/12/20/apresan-a-cuatro-personas-por-muerte-de-adolescente-y-heridas-a-otra-en-incidente-ocurrido-en-bajos-de-haina/",
+   "https://acento.com.do/actualidad/arrestan-a-cuatro-personas-por-muerte-de-adolescente-de-15-anos-en-bajos-de-haina-9811302.html",
+   "https://deultimominuto.com/nacionales/apresan-a-4-personas-adolescente/",
+   "https://panorama.com.do/apresan-a-cuatro-personas-por-muerte-de-adolescente-en-haina/",
+   "https://remolacha.net/2026/12/blinni-milagros-mota-montero/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
