@@ -3,45 +3,6 @@
   "reel": false,
   "ig_img": true,
   "tiktok": true,
-  "fecha": "2026-12-13T14:53:46+00:00",
-  "tema": "Estudiante lleva pistola y presunta lista de víctimas a colegio en San Cristóbal",
-  "titulo": "Policía halla un arma de fuego llevada por un alumno a un colegio de San Cristóbal",
-  "urls": [
-   "https://cdn.com.do/nacionales/policia-reporta-arma-llevada-por-un-estudiante-al-colegio-loyola/",
-   "https://deultimominuto.com/nacionales/policia-confirma-hallazgo/"
-  ],
-  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/Arma-en-escuela.jpg-1280x720.webp",
-  "huella": "6c4cf478d4fc8c8c",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-13T14:55:31+00:00",
-  "tema": "Miles huyen de Carrefour en Haití por guerra contra pandillas",
-  "titulo": "Evacúan por mar a miles de residentes de Carrefour ante intensos combates contra pandillas en Haití",
-  "urls": [
-   "https://n.com.do/2026/12/13/evacuan-familias-de-carrefour-y-organizaciones-humanitarias-suspenden-operaciones-por-violencia-en-haiti/",
-   "https://hoy.com.do/el-mundo/haiti/haiti-evacua-miles-personas-carrefour-combates-fuerzas-seguridad-bandas_1111719.html",
-   "https://elnacional.com.do/mundo/iles-haitianos-huyen-carrefour-enfrentamientos-pandillas_588702.html"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/Evacuacion-Haiti.jpg",
-  "huella": "b86965d399640e0d",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "tiktok": true,
   "fecha": "2026-12-13T18:32:03+00:00",
   "tema": "Apresan a mexicano por asalto millonario en tienda de lujo en Piantini y recuperan mercancías",
   "titulo": "Arrestan en Santiago a un mexicano vinculado al asalto en tienda de lujo en Piantini",
@@ -3176,6 +3137,63 @@
   "carril_reel": "dominicano",
   "carril": "ambos",
   "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-20T15:18:34+00:00",
+  "tema": "Dominicano crea app de árboles navideños virtuales que se vuelve viral",
+  "titulo": "Programador dominicano crea Abeto App, la plataforma de árboles navideños virtuales que causa furor en redes",
+  "urls": [
+   "https://hoy.com.do/vivir/dominicano-francis-castillo-crea-abeto-app-arbolito-navideno-viraliza_1112393.html",
+   "https://eldia.com.do/mensajes-regalos-y-sorpresas-la-tendencia-de-los-arboles-virtuales-que-se-apodera-de-las-redes/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Decoracion-rustico-tradicional.webp",
+  "huella": "c5ddd1716be8e000",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-20T15:21:07+00:00",
+  "tema": "Muere apuñalado agresor de conductora de autobús en Nueva York",
+  "titulo": "Un hombre falleció apuñalado en Nueva York tras presuntamente agredir a una conductora de autobús en Queens",
+  "urls": [
+   "https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/muere-hombre-apunalado-conductora/",
+   "https://remolacha.net/2026/12/tieral-davis/"
+  ],
+  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/Foto-10.png",
+  "huella": "12caccb08898c083",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-20T15:33:43+00:00",
+  "tema": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+  "titulo": "Ucrania lanza ofensiva con más de 200 drones y misiles contra el puente de Crimea",
+  "urls": [
+   "https://n.com.do/2026/12/20/ucrania-vuelve-atacar-el-puente-de-crimea-con-mas-de-200-drones-y-misiles/",
+   "https://elnuevodiario.com.do/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles/",
+   "https://cdn.com.do/internacionales/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles/",
+   "https://deultimominuto.com/internacionales/ucrania-ataca-el-puente-de-crimea/",
+   "https://almomento.net/ucrania-vuelve-a-atacar-puente-de-crimea-con-drones-y-misiles/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
