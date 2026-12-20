@@ -3293,5 +3293,43 @@
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-20T18:21:46+00:00",
+  "tema": "Karina Larrauri cuestiona la seguridad de Uber, DiDi e InDrive",
+  "titulo": "Karina Larrauri cuestiona la seguridad en plataformas de transporte y llama a no exponerse",
+  "urls": [
+   "https://eldia.com.do/karina-larrauri-dice-nunca-mas-a-uber-didi-e-indrive-y-cuestiona-la-seguridad-de-estas-aplicaciones/",
+   "https://elnacional.com.do/fama-y-vida/farandula/karina-larrauri-cuestiona-seguridad-plataformas-taxis-sometan-hijos-mujeres-riesgo-implica_589284.html"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/20/6b27def08a81e.r_d.720-401-0.jpeg",
+  "huella": "e6e6e6e6e7a72561",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-20T18:23:43+00:00",
+  "tema": "Omar Courtz anuncia su gira 'Por si mañana no estoy' en República Dominicana",
+  "titulo": "El cantante urbano Omar Courtz traerá su gira a territorio dominicano en abril",
+  "urls": [
+   "https://eldia.com.do/omar-courtz-viene-en-abril-a-rd-con-su-gira-por-si-manana-no-estoy/",
+   "https://noticiassin.com/vida-y-estilo/conciertos/2026/12/20/omar-courtz-regresa-a-rd-con-su-gira-por-si-manana-no-estoy-2192732/",
+   "https://cdn.com.do/entretenimiento/omar-courtz-llevara-su-gira-por-si-manana-no-estoy-a-rd/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Omar-Courtz-incluye-a-RD-en-su-gira-1200x675.webp",
+  "huella": "835567c38b1d1b0b",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
