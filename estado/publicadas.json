@@ -3245,5 +3245,66 @@
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-20T21:26:17+00:00",
+  "tema": "Policía activa medidas tras video de hombre vestido con indumentaria de la DICRIM",
+  "titulo": "Policía dispone medidas preventivas luego de viralizarse un civil usando uniforme de la Dicrim",
+  "urls": [
+   "https://n.com.do/2026/12/20/policia-medidas-hombre-vestimenta-dicrim/",
+   "https://elnacional.com.do/nacionales/policiales/hombre-uniforme-dicrim-merodeaba-destacamentos-policia-activa-protocolos_589322.html",
+   "https://cdn.com.do/nacionales/policia-actua-tras-video-de-hombre-con-prendas-alusivas-a-dicrim/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/20/6b28456d993b2.jpeg",
+  "huella": "3727ae33296d5c78",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-20T21:26:45+00:00",
+  "tema": "Timothée Chalamet pide en televisión regular la IA para evitar riesgos a la humanidad",
+  "titulo": "El actor Timothée Chalamet exige mayor control en la inteligencia artificial",
+  "urls": [
+   "https://eldia.com.do/timothee-chalamet-pide-medidas-de-seguridad-ante-la-ia-no-queremos-morir-todos/",
+   "https://listindiario.com/entretenimiento/farandula/20261220/actor-timothee-chalamet-pide-medidas-seguridad-ia-queremos-morir-todos_934432.html"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Timothee-Chalamet-1-1200x675.webp",
+  "huella": "6761694d8d8d1616",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-20T21:35:05+00:00",
+  "tema": "Piden cadena de oración tras agravarse la salud del salsero Raulín Rosendo",
+  "titulo": "Piden una cadena de oración por el delicado estado de salud del salsero Raulín Rosendo",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/20/raulin-rosendo-en-estado-delicado-por-problemas-de-salud/3754732",
+   "https://elnacional.com.do/fama-y-vida/farandula/piden-cadena-oracion-salud-raulin-rosendo_589306.html",
+   "https://listindiario.com/entretenimiento/farandula/20261220/piden-cadena-oracion-salud-salsero-raulin-rosendo_934423.html",
+   "https://panorama.com.do/raulin-rosendo-el-sonero-del-pueblo-esta-delicado-de-salud-piden-cadena-de-oracion/",
+   "https://remolacha.net/2026/12/raulin-rosendo-15/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "ambos",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
