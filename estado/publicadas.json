@@ -3117,5 +3117,65 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-20T14:29:09+00:00",
+  "tema": "Ataque masivo con drones y misiles al puente de Crimea",
+  "titulo": "Ucrania lanza ofensiva masiva con más de 200 drones y misiles contra el puente de Crimea",
+  "urls": [
+   "https://n.com.do/2026/12/20/ucrania-vuelve-atacar-el-puente-de-crimea-con-mas-de-200-drones-y-misiles/",
+   "https://cdn.com.do/internacionales/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles/",
+   "https://deultimominuto.com/internacionales/ucrania-ataca-el-puente-de-crimea/",
+   "https://almomento.net/ucrania-vuelve-a-atacar-puente-de-crimea-con-drones-y-misiles/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Puente-de-Crimea.webp",
+  "huella": "0304233878e1ff0e",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 10,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-20T14:30:23+00:00",
+  "tema": "Denuncia de cobro excesivo en Plaza de la Salud tras muerte de bebé",
+  "titulo": "Mabel Henríquez denuncia cobro de más de 500 mil pesos a su chofer en la Plaza de la Salud",
+  "urls": [
+   "https://eldia.com.do/mabel-henriquez-denuncia-cobro-de-cerca-de-rd500000-a-su-chofer-en-la-plaza-de-la-salud-tras-muerte-de-su-bebe/",
+   "https://elnacional.com.do/nacionales/rd-600-mil-denuncia-mabel-henriquez-plaza-salud_589276.html"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Mabel-Henriquez1-1200x675.webp",
+  "huella": "0c0c8c0cc89d1736",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 10,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-20T14:34:45+00:00",
+  "tema": "Ataque de EE.UU. a narcolancha en el Caribe deja cuatro muertos",
+  "titulo": "Ataque militar de Estados Unidos deja cuatro muertos en una lancha en el Caribe",
+  "urls": [
+   "https://n.com.do/2026/12/20/al-menos-cuatro-muertos-tras-ataque-contra-una-narco-lancha-en-el-mar-caribe-por-el-comando-sur-de-ee-uu/",
+   "https://eldia.com.do/un-ataque-de-ee-uu-a-una-lancha-en-el-caribe-deja-cuatro-muertos/",
+   "https://deultimominuto.com/internacionales/un-ataque-lancha-caribe-muertos/",
+   "https://remolacha.net/2026/12/narcolancha-3/"
+  ],
+  "figuras": [],
+  "video": "https://n.com.do/2026/12/20/al-menos-cuatro-muertos-tras-ataque-contra-una-narco-lancha-en-el-mar-caribe-por-el-comando-sur-de-ee-uu/",
+  "carril_reel": "dominicano",
+  "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
