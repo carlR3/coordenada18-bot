@@ -1,49 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-13T21:41:12+00:00",
-  "tema": "Puerto Rico califica a RD como 'el almacén del Caribe' por tráfico de cocaína",
-  "titulo": "Jefe policial de Puerto Rico califica a República Dominicana como el almacén del Caribe por narcotráfico",
-  "urls": [
-   "https://www.diariolibre.com/usa/actualidad/2026/12/13/puerto-rico-llama-a-rd-el-almacen-del-caribe-por-trafico-de-cocaina/3748299",
-   "https://deultimominuto.com/internacionales/narcotrafico-jefe-policial/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/13/puerto-rico-llama-a-rd-el-almacen-del-caribe-por-trafico-de-cocaina-3c8eb863-focus-0.22-0.43-1200-675.png",
-  "huella": "ee6f46e6f6af2787",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-13T21:42:24+00:00",
-  "tema": "Trump recibe a Xi Jinping en Florida para cumbre del G20 en plena tregua comercial",
-  "titulo": "El mandatario chino Xi Jinping llega a Miami para la cumbre del G20 y reunirse con Trump",
-  "urls": [
-   "https://elnuevodiario.com.do/trump-califica-de-honor-la-llegada-de-xi-jinping-a-florida-para-la-cumbre-del-g20/",
-   "https://eldia.com.do/xi-jinping-llega-a-miami-para-el-g20-donde-se-reunira-con-trump-en-plena-tregua-comercial/",
-   "https://noticiassin.com/mundo/america/2026/12/13/xi-jinping-llega-a-miami-para-el-g20-y-vera-a-trump-2188189/",
-   "https://deultimominuto.com/internacionales/xi-jinping-llega-a-miami/",
-   "https://panorama.com.do/trump-califica-de-honor-la-llegada-de-xi-jinping-a-florida-para-la-cumbre-del-g20/",
-   "https://remolacha.net/2026/12/xi-jinping-5/"
-  ],
-  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/AFP__20261210__E24Q72P__v1__HighRes__776604130-scaled.jpg?resize=1200%2C1200&quality=100&ssl=1",
-  "huella": "1b180d0c4f672695",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "politica"
- },
- {
-  "reel": false,
   "ig_img": true,
   "fecha": "2026-12-13T23:33:06+00:00",
   "tema": "Conocerán medida de coerción a taxista por desaparición de Francheska Peralta tras llamado a vigilia",
@@ -3305,6 +3262,65 @@
   "carril_reel": "global",
   "carril": "ambos",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-20T22:22:27+00:00",
+  "tema": "Roberto Santana defiende al juez que liberó a acusado en caso Francheska",
+  "titulo": "Roberto Santana defiende al juez que liberó a imputado de un nuevo crimen",
+  "urls": [
+   "https://n.com.do/2026/12/20/roberto-santana-pide-no-responsabilizar-al-juez-por-libertad-de-imputado-en-caso-francheska/",
+   "https://listindiario.com/la-republica/justicia/20261220/roberto-santana-defiende-juez-ejecuto-libertad-acusado-ultimar-francheska_934387.html"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-29-at-2.32.09-PM-scaled.webp",
+  "huella": "4a4a2a181c358c8d",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-20T22:23:25+00:00",
+  "tema": "Falsas ofertas de trabajo llevan a cientos de asiáticos a la guerra en Ucrania",
+  "titulo": "Engañan a cientos de asiáticos con falsos empleos para enviarlos al Ejército ruso",
+  "urls": [
+   "https://n.com.do/2026/12/20/falsas-ofertas-de-empleo-llevan-a-cientos-de-asiaticos-al-ejercito-ruso/",
+   "https://remolacha.net/2026/12/falsos-empleos-llevan-a-cientos-de-asiaticos-al-ejercito-ruso/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/11/Rusia.webp",
+  "huella": "5e1c582ab4970124",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-20T22:31:40+00:00",
+  "tema": "Alarma por video de hombre con ropa de DICRIM en destacamentos",
+  "titulo": "Policía Nacional adopta medidas tras circular video de hombre con prendas de la Dicrim en Herrera",
+  "urls": [
+   "https://n.com.do/2026/12/20/policia-medidas-hombre-vestimenta-dicrim/",
+   "https://elnuevodiario.com.do/pn-adopta-medidas-tras-video-de-hombre-con-vestimenta-alusiva-a-la-dicrim/",
+   "https://eldia.com.do/policia-nacional-adopta-medidas-tras-video-de-hombre-con-vestimenta-alusiva-a-la-dicrim/",
+   "https://elnacional.com.do/nacionales/policiales/hombre-uniforme-dicrim-merodeaba-destacamentos-policia-activa-protocolos_589322.html",
+   "https://cdn.com.do/nacionales/policia-actua-tras-video-de-hombre-con-prendas-alusivas-a-dicrim/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
