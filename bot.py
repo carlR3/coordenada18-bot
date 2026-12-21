@@ -808,10 +808,9 @@ def revisar_foto(img, titular, protagonista=False):
         '"muestra_al_protagonista": true/false (¿sale la persona principal del titular, o el hecho principal? '
         'Responde false si solo salen público, fanáticos, asistentes o personas secundarias, o si no se '
         'puede saber quién es),\n'
-        '"foco_x": número de 0 a 1 (posición horizontal de la CARA del sujeto principal si es una persona; '
-        'si no, del sujeto),\n'
-        '"foco_y": número de 0 a 1 (posición vertical de la CARA del sujeto principal si es una persona; '
-        'si no, del sujeto)}'
+        '"cara": [ymin, xmin, ymax, xmax] (recuadro de la CARA de la persona principal del titular; si no '
+        'sale una persona, recuadro del sujeto principal. Enteros de 0 a 1000 sobre el tamaño de la foto: '
+        '0,0 es la esquina de arriba a la izquierda y 1000,1000 la de abajo a la derecha)}'
     )
     d = como_objeto(gemini(prompt, imagen_jpg=buf.getvalue(), temperatura=0.0, rapido=True))
     problemas = [k for k in ("logo_o_marca_de_agua", "texto_encima", "es_arte_o_montaje",
@@ -819,13 +818,37 @@ def revisar_foto(img, titular, protagonista=False):
     if not d.get("relacionada", True):
         problemas.append("no_relacionada")
     PROTAGONISTA[0] = bool(d.get("muestra_al_protagonista", True))
+    fx, fy = centro_de_cara(d)
+    return (not problemas, fx, fy, ",".join(problemas))
 
-    def num(v, defecto):
+
+def posicion(v, defecto):
+    """Pasa una posición de Gemini a la escala de 0 a 1. Gemini suele dar las posiciones de 0 a 1000
+    aunque se le pidan de 0 a 1; antes eso se cortaba en 1.0 y el recorte se iba pegado al borde
+    (la foto salía sin la cara de la persona)."""
+    try:
+        v = float(v)
+    except (TypeError, ValueError):
+        return defecto
+    if v > 1.0:
+        v /= 1000.0
+    return min(1.0, max(0.0, v))
+
+
+def centro_de_cara(d):
+    """Centro (x, y) de 0 a 1 del recuadro de la cara que dio Gemini; (0.5, 0.4) si no lo dio bien."""
+    caja = d.get("cara")
+    if isinstance(caja, (list, tuple)) and len(caja) == 4:
         try:
-            return min(1.0, max(0.0, float(v)))
+            vals = [float(v) for v in caja]
         except (TypeError, ValueError):
-            return defecto
-    return (not problemas, num(d.get("foco_x"), 0.5), num(d.get("foco_y"), 0.4), ",".join(problemas))
+            vals = None
+        if vals:
+            escala = 1.0 if max(vals) <= 1.0 else 1000.0
+            ymin, xmin, ymax, xmax = [min(1.0, max(0.0, v / escala)) for v in vals]
+            if xmax > xmin and ymax > ymin:
+                return (xmin + xmax) / 2, (ymin + ymax) / 2
+    return posicion(d.get("foco_x"), 0.5), posicion(d.get("foco_y"), 0.4)
 
 
 def recortar(img, fx, fy, aspecto=1.0):
@@ -880,6 +903,7 @@ def buscar_foto(candidatas, titular, destino, usadas=None):
         if not apta:
             log(f"    foto descartada ({medio}): {motivo}")
             continue
+        log(f"    encuadre: cara en x={fx:.2f}, y={fy:.2f} (foto de {img.width}x{img.height})")
         recortar(img, fx, fy).save(destino, "JPEG", quality=95)
         ULTIMA_FOTO.update(img=img, fx=fx, fy=fy, url=url, referer=referer)
         return destino, medio, url, h
@@ -975,6 +999,39 @@ Responde solo con JSON con esta forma:
 {"categoria": "...", "titulo": "...", "alerta": false, "urgente": false, "pie": "párrafo 1\\n\\npárrafo 2", "hashtags": ["#...", "#..."], "guion": "...", "gancho": "...", "cifra": {"valor": "...", "texto": "..."}, "claves": ["..."], "fuerza": 7, "tema": "...", "busqueda_video": "...", "grupos": "..."}"""
 
 
+def limpiar_marcas(t, titulo=True):
+    """Deja solo las marcas <a>…</a> (lo que sale en amarillo), bien abiertas y cerradas.
+    Gemini a veces escribe un enlace de verdad, como «Imponen <a href='prisión preventiva'> a dos hombres»
+    (con la frase dentro del enlace y sin cerrarlo); eso salía tal cual en la imagen y en el texto."""
+    t = html.unescape(str(t or ""))
+    # <a href="…">frase</a> → <a>frase</a>
+    t = re.sub(r"<\s*a\b[^>]*>((?:(?!<\s*a\b).)*?)<\s*/\s*a\s*>", r"<a>\1</a>", t, flags=re.I | re.S)
+    # <a href='frase'> sin cerrar → <a>frase</a>
+    t = re.sub(r"<\s*a\s[^>]*?=\s*[\"']([^\"']*)[\"'][^>]*>", r"<a>\1</a>", t, flags=re.I)
+    out, abierta = [], False
+    for p in re.split(r"(</?a>)", t, flags=re.I):
+        if p.lower() == "<a>":
+            if not abierta:
+                out.append("<a>")
+                abierta = True
+        elif p.lower() == "</a>":
+            if abierta:
+                out.append("</a>")
+                abierta = False
+        else:
+            p = re.sub(r"<[^>]*>", "", p)  # cualquier otra etiqueta
+            out.append(p.replace("<", "").replace(">", "") if titulo else p)
+    if abierta:
+        out.append("</a>")
+    t = re.sub(r"<a>(\s*)</a>", r"\1", "".join(out))
+    return " ".join(t.split()) if titulo else t
+
+
+def sin_marcas(t):
+    """Texto sin ninguna marca ni etiqueta (para el pie y lo que se copia)."""
+    return re.sub(r"</?a>", "", limpiar_marcas(t, titulo=False), flags=re.I)
+
+
 def redactar(noticia, articulos):
     fuentes = []
     for a in articulos:
@@ -990,7 +1047,7 @@ def redactar(noticia, articulos):
     categoria = str(d.get("categoria", noticia["categoria"])).upper()
     if categoria not in ("NACIONALES", "INTERNACIONALES"):
         categoria = "NACIONALES"
-    titulo = re.sub(r"</?(?!a\b)[a-zA-Z][^>]*>", "", str(d.get("titulo", ""))).strip()
+    titulo = limpiar_marcas(d.get("titulo", ""))
     if "<a>" not in titulo.lower():
         palabras = titulo.split()
         titulo = "<a>" + " ".join(palabras[:3]) + "</a> " + " ".join(palabras[3:])
@@ -1019,7 +1076,7 @@ def redactar(noticia, articulos):
         fuerza = 5
     tema = sin_tildes(str(d.get("tema") or "otro").strip().lower()).replace(" ", "_")
     busqueda_video = " ".join(re.sub(r"[^\w\s]", " ", str(d.get("busqueda_video") or "")).split()[:6])
-    pie_limpio = re.sub(r"</?a\b[^>]*>", "", pie, flags=re.I)
+    pie_limpio = sin_marcas(pie)
     grupos = texto_para_grupos(str(d.get("grupos") or ""), pie_limpio, re.sub(r"</?a>", "", titulo, flags=re.I))
     return {
         "grupos": grupos,
@@ -1036,7 +1093,7 @@ def redactar(noticia, articulos):
         "alerta": alerta,
         "urgente": alerta and bool(d.get("urgente")),
         # las marcas <a> son para resaltar el título en amarillo; si Gemini las pone en el texto, se quitan
-        "pie": ajustar_pie(re.sub(r"</?a\b[^>]*>", "", pie, flags=re.I),
+        "pie": ajustar_pie(pie_limpio,
                            " ".join(etiquetas[:5])),  # Instagram ya no deja más de 5 hashtags
     }
 

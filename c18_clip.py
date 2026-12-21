@@ -762,7 +762,8 @@ def reel_con_video(candidatos, historia, resumen, titulo, categoria, salida, car
     def armar(original, info, a, red, url):
         ini, largo, tipo = escoger_corte(a, min(info["dur"], MAX_ANALISIS) or TOPE_REEL)
         try:
-            fx = min(1.0, max(0.0, float(a.get("sujeto_x", 0.5))))
+            fx = float(a.get("sujeto_x", 0.5))
+            fx = min(1.0, max(0.0, fx / 1000 if fx > 1 else fx))  # Gemini a veces lo da de 0 a 1000
         except (TypeError, ValueError):
             fx = 0.5
         voz = None  # los videos con música se quedan con su música original (decisión de Carlos)
