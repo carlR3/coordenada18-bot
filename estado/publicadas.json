@@ -2,62 +2,6 @@
  {
   "reel": false,
   "ig_img": true,
-  "fecha": "2026-12-13T23:33:06+00:00",
-  "tema": "Conocerán medida de coerción a taxista por desaparición de Francheska Peralta tras llamado a vigilia",
-  "titulo": "Aplazan para este lunes la coerción al taxista investigado por la desaparición de Francheska Peralta",
-  "urls": [
-   "https://hoy.com.do/el-pais/todos-francheska-peralta-madre-joven-desaparecida-convoca-vigilia_1111749.html",
-   "https://cdn.com.do/nacionales/aplazan-al-lunes-coercion-a-taxista-por-caso-francheska/",
-   "https://deultimominuto.com/nacionales/medida-coercion-francheska/",
-   "https://remolacha.net/2026/12/franklyn-daniel-sanchez-ortega-2/",
-   "https://remolacha.net/2026/12/francheska-peralta-8/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/09/6b19f4b33c928.jpeg",
-  "huella": "72736a68e8b03c7e",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-13T23:33:51+00:00",
-  "tema": "Choferes de transporte público en varias provincias pedirán aporte voluntario de Navidad en el pasaje",
-  "titulo": "Choferes de transporte público solicitarán un aporte navideño voluntario a los usuarios en varias provincias",
-  "urls": [
-   "https://n.com.do/2026/12/13/choferes-aporte-voluntario-pasaje-navidad/",
-   "https://deultimominuto.com/nacionales/choferes-de-santiago-y-otras/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-6.34.51-PM.webp",
-  "huella": "3f0ced8ce4658797",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-13T23:34:44+00:00",
-  "tema": "Helicóptero que trasladaba a un hombre vestido de Santa Claus se estrella en Filipinas",
-  "titulo": "Cinco heridos tras estrellarse en Filipinas un helicóptero que transportaba a un hombre disfrazado de Santa Claus",
-  "urls": [
-   "https://n.com.do/2026/12/13/helicoptero-santa-claus-accidente-filipinas-cinco-heridos/",
-   "https://deultimominuto.com/internacionales/helicoptero-que-llevaba/"
-  ],
-  "figuras": [],
-  "video": "https://n.com.do/2026/12/13/helicoptero-santa-claus-accidente-filipinas-cinco-heridos/",
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-14T00:39:50+00:00",
   "tema": "Chris Duarte brilla con exhibición histórica de puntos en la liga española de baloncesto",
@@ -3358,5 +3302,26 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-21T00:15:42+00:00",
+  "tema": "Senado de EE. UU. aprueba nuevas restricciones a relaciones laborales y confirma embajadores clave",
+  "titulo": "El Senado de Estados Unidos ratificó a Austin Holmes como el nuevo embajador en Haití",
+  "urls": [
+   "https://www.diariolibre.com/mundo/estados-unidos/2026/12/20/senado-de-ee-uu-confirma-a-austin-holmes-como-embajador-en-haiti/3754881",
+   "https://elnacional.com.do/mundo/senado-eeuu-prohibe-sexo-empleados-periodo-marcado-escandalos_589327.html",
+   "https://noticiassin.com/mundo/haiti/2026/12/20/senado-de-ee-uu-confirma-a-austin-holmes-como-embajador-en-haiti-2192886/",
+   "https://deultimominuto.com/internacionales/austin-holmes-embajador-en-haiti/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/20/6b28654ac266c.jpeg",
+  "huella": "03353d336ece8e8a",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
+  "tipo": "institucional"
  }
 ]
