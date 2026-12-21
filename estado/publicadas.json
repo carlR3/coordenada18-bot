@@ -1,26 +1,5 @@
 [
  {
-  "reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-14T02:28:45+00:00",
-  "tema": "Hombre armado irrumpe en fiesta navideña de empresa en La Vega y amenaza a doctora",
-  "titulo": "Hombre armado irrumpe en fiesta navideña y amenaza de muerte a doctora en La Vega",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/sucesos/2026/12/13/nutribelhombre-armado-amenaza-a-doctora-y-la-persigue-durante-fiesta/3748433",
-   "https://hoy.com.do/el-pais/nutribel-rompe-silencio-hombre-armado-amenazo-muerte-medicos-fiesta-vega_1111782.html",
-   "https://hoy.com.do/el-pais/hombre-apunta-arma-propietaria-nutribel-vega-me-tirar-me-tiro_1111757.html",
-   "https://eldia.com.do/fiesta-navidena-de-nutribel-en-la-vega-termina-marcada-por-amenaza-contra-la-propietaria/",
-   "https://remolacha.net/2026/12/doctora-5/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "dominicano",
-  "carril": "dominicano",
-  "viral": 10,
-  "tipo": "otro"
- },
- {
   "reel": false,
   "tiktok": true,
   "fecha": "2026-12-14T04:14:57+00:00",
@@ -3301,5 +3280,51 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-21T03:19:35+00:00",
+  "tema": "Licey clasifica al Round Robin con grand slam de Triston Casas",
+  "titulo": "Con grand slam de Triston Casas, los Tigres del Licey aseguran boleto al Round Robin",
+  "urls": [
+   "https://www.diariolibre.com/deportes/beisbol/2026/12/20/lidom-licey-asegura-boleto-al-round-robin-estrellas-quedan-primero/3754950",
+   "https://elnuevodiario.com.do/casas-pega-grand-slam-y-licey-firma-su-pase-al-round-robin/",
+   "https://eldia.com.do/grand-slam-del-festejo-casas-clasifica-al-licey-y-las-estrellas-ganan-la-serie-regular/",
+   "https://listindiario.com/el-deporte/beisbol/20261220/triston-casas-da-grand-slam-licey-vence-estrellas-avanza-round-robin_934477.html",
+   "https://acento.com.do/deportes/resultados-lidom-hoy-licey-derrota-a-las-estrellas-con-grand-slam-de-triston-casas-9811481.html",
+   "https://deultimominuto.com/deportes/beisbol/licey-clasifica-al-round-robin-aguilas-quedan-a-un-triunfo-y-gigantes-mantienen-sus-esperanzas/",
+   "https://deultimominuto.com/deportes/beisbol/licey-desata-su-ofensiva-ante-las-estrellas-y-asegura-su-clasificacion-al-round-robin/",
+   "https://panorama.com.do/licey-aplasta-a-las-estrellas-y-clasifica-al-todos-contra-todos/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Triston-Casas-jonron-con-bases-llenas-ante-Licey2026-12-20-at-6.24.31-PM_Cedida-por-Tigres-del-Licey-728x486-1.webp?resize=728%2C486&quality=80&ssl=1",
+  "huella": "964fab360f4d171f",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-21T03:19:58+00:00",
+  "tema": "Inicia el cobro de peaje de ida y vuelta en la autopista 6 de Noviembre",
+  "titulo": "Choferes rechazan el doble cobro de peaje en la autopista 6 de Noviembre",
+  "urls": [
+   "https://hoy.com.do/el-pais/viajas-sur-son-cambios-tendra-peaje-6-noviembre_1112278.html",
+   "https://listindiario.com/la-republica/provincias/20261220/choferes-parada-pintura-expresan-inquietudes-aumento-peaje-6-noviembre_934428.html",
+   "https://listindiario.com/la-republica/20261220/comienzan-cobrar-peaje-entrada-salida-capital-representa-100-aumento_934412.html",
+   "https://almomento.net/transportistas-rechazan-cobro-de-peaje-en-la-6-de-noviembre/",
+   "https://almomento.net/cobraran-ida-y-vuelta-en-peaje-de-la-autopista-6-de-noviembre/",
+   "https://remolacha.net/2026/12/arranca-cobro-peaje-entrada-salida-6-de-noviembre/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/20/6b282b02618f0.jpeg",
+  "huella": "2b2b2f5c5d285919",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
