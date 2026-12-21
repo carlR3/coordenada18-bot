@@ -1,45 +1,5 @@
 [
  {
-  "reel": false,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-14T00:39:50+00:00",
-  "tema": "Chris Duarte brilla con exhibición histórica de puntos en la liga española de baloncesto",
-  "titulo": "Dominicano Chris Duarte hace historia en España con 39 puntos y 46 de valoración",
-  "urls": [
-   "https://www.diariolibre.com/deportes/baloncesto/2026/12/13/chris-duarte-jugador-de-la-jornada-12-de-la-liga-espanola-de-basket/3748327",
-   "https://eldia.com.do/chris-duarte-protagoniza-una-exhibicion-historica-en-el-baloncesto-espanol/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/07/chris-duarte-mejor-jugador-de-la-decima-jornada-en-la-acb-3a7d8ed3-focus-0.54-0.53-1200-675.jpg",
-  "huella": "bb9b315458389947",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-14T00:40:36+00:00",
-  "tema": "Donald Trump afirma que EE. UU. no contempla por ahora una acción militar contra Cuba",
-  "titulo": "El presidente estadounidense Donald Trump descarta por ahora una intervención militar contra Cuba",
-  "urls": [
-   "https://hoy.com.do/el-mundo/accion-militar-cuba-igual-venezuela-esto-dijo-donald-trump_1111744.html",
-   "https://deultimominuto.com/internacionales/trump-accion-militar-cuba/",
-   "https://almomento.net/trump-dice-todavia-no-piensa-en-accion-militar-contra-cuba/",
-   "https://remolacha.net/2026/12/trump-aun-no-preve-una-accion-militar-contra-cuba/"
-  ],
-  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/10/OBJ_20261025T162846S0008I_1_1_1_47_3_1-1.webp",
-  "huella": "7d353414654544c4",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 7,
-  "tipo": "politica"
- },
- {
   "reel": true,
   "ig_reel": true,
   "tiktok_reel": true,
@@ -3321,6 +3281,24 @@
   "figuras": [],
   "video": null,
   "carril": "global",
+  "viral": 7,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-21T01:57:14+00:00",
+  "tema": "Faride Raful revela que el 9-1-1 recibió más de 133 mil llamadas por ruido en 2026",
+  "titulo": "El Sistema 9-1-1 recibió más de 133 mil llamadas por ruido en el Gran Santo Domingo",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/20/faride-raful-9-1-1-recibio-mas-de-133-mil-llamadas-por-ruido-en-2026/3754896",
+   "https://cdn.com.do/nacionales/faride-raful-alerta-por-mas-de-133-mil-llamadas-al-9-1-1-por-ruido/"
+  ],
+  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/WhatsApp-Image-2025-09-15-at-2.55.24-PM-1280x720.webp",
+  "huella": "5b4bababeacada5e",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
   "viral": 7,
   "tipo": "institucional"
  }
