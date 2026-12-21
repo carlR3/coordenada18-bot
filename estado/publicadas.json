@@ -3370,5 +3370,47 @@
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-21T22:20:00+00:00",
+  "tema": "Policía desvincula a más de 500 agentes por corrupción",
+  "titulo": "Policía desvincula a 508 agentes en cuatro meses por faltas graves y corrupción",
+  "urls": [
+   "https://eldia.com.do/mas-de-500-agentes-de-la-policia-desvinculados-por-faltas-graves-y-corrupcion-2/",
+   "https://eldia.com.do/mas-de-500-agentes-de-la-policia-desvinculados-por-faltas-graves-y-corrupcion/",
+   "https://listindiario.com/la-republica/ciudad/20261221/director-policia-dice-508-miembros-han-sido-desvinculados-policia-nacional-2026_934551.html",
+   "https://cdn.com.do/nacionales/policia-desvincula-a-508-miembros-451-por-faltas-muy-graves/",
+   "https://deultimominuto.com/nacionales/policia-desvincula-508-agentes/",
+   "https://remolacha.net/2026/12/policia-desvincula-a-508-agentes-por-faltas-graves-y-corrupcion/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Policia-y-Abinader-1200x675.webp",
+  "huella": "b282a89392dbdbe7",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-21T22:22:16+00:00",
+  "tema": "Más de 300 efectivos de Bangladés llegan a Haití para reforzar seguridad",
+  "titulo": "Más de 300 militares y policías de Bangladesh llegaron a Haití para combatir las pandillas armadas",
+  "urls": [
+   "https://panorama.com.do/mas-de-300-efectivos-de-bangladesh-llegan-a-haiti-para-reforzar-la-fuerza-antipandillas/",
+   "https://remolacha.net/2026/12/efectivos-de-banglades/"
+  ],
+  "foto": "https://panorama.com.do/wp-content/uploads/2026/12/OBJ_20261221T202410S0012I_1_1_1_43_3_1.webp",
+  "huella": "b9961ad3d3336d3d",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
