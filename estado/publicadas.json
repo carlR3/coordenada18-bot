@@ -3364,5 +3364,25 @@
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-21T20:18:53+00:00",
+  "tema": "Edenorte suspende los apagones programados hasta el 5 de enero por Navidad",
+  "titulo": "Edenorte suspende los cortes eléctricos programados en su zona por las festividades navideñas",
+  "urls": [
+   "https://n.com.do/2026/12/21/edenorte-suspende-cortes-electricos-navidad-2026/",
+   "https://deultimominuto.com/nacionales/edenorte-apagones-navidad/",
+   "https://remolacha.net/2026/12/edenorte-no-se-ira-la-luz-hasta-el-5-de-enero/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/¡Navidad-sin-apagones-programados-Edenorte-suspende-los-cortes-electricos-hasta-el-5-de-enero.webp",
+  "huella": "6273921a5a4bd3ca",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
