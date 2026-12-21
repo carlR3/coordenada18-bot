@@ -1,43 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-14T15:38:54+00:00",
-  "tema": "Caída mundial de plataformas Meta como Instagram, WhatsApp y Facebook",
-  "titulo": "Falla mundial de Meta afecta a WhatsApp, Instagram y Facebook este lunes",
-  "urls": [
-   "https://eldia.com.do/meta-registra-caida-mundial-de-whatsapp-instagram-y-facebook/",
-   "https://remolacha.net/2026/12/maco-en-instagram-whatsapp-y-otras-plataformas-de-meta/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/10/meta-2-1200x675.webp",
-  "huella": "321c6e3319cf6312",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-14T15:40:59+00:00",
-  "tema": "Cobro de fundas plásticas en supermercados y comercios inicia este martes en RD",
-  "titulo": "A partir de mañana los comercios comenzarán a cobrar las fundas plásticas en todo el país",
-  "urls": [
-   "https://eldia.com.do/fundas-plasticas-dejaran-de-ser-gratuitas-manana-pero-aun-no-tienen-precio-definido/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/fundas-1200x675.webp",
-  "huella": "715113199b1b1b33",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_historia": true,
   "fecha": "2026-12-14T17:17:49+00:00",
   "tema": "David Collado anuncia que la Ciudad Colonial está lista y será entregada la próxima semana",
@@ -3346,6 +3309,65 @@
   "carril_reel": "dominicano",
   "carril": "ambos",
   "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-21T16:25:37+00:00",
+  "tema": "Dominicano Kevin Bryan Solano figura entre los 10 más buscados por la Policía en España",
+  "titulo": "Kevin Solano Cruz, entre los 10 fugitivos más buscados por la Policía en España",
+  "urls": [
+   "https://www.diariolibre.com/usa/actualidad/2026/12/21/kevin-bryan-solano-cruz-entre-los-fugitivos-mas-buscados-en-espana/3755304",
+   "https://n.com.do/2026/12/21/kevin-bryan-solano-el-dominicano-entre-los-10-mas-buscados-por-la-policia-en-espana/",
+   "https://listindiario.com/las-mundiales/espana/20261221/dominicano-mas-buscados-policia-espana_934508.html"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/21/6b2927c902fc2.jpeg",
+  "huella": "0092f06968ccccec",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "fecha": "2026-12-21T16:28:00+00:00",
+  "tema": "Muere Frankie Valli, legendario cantante de The Four Seasons, a los 92 años",
+  "titulo": "Fallece a los 92 años Frankie Valli, legendario cantante de The Four Seasons",
+  "urls": [
+   "https://n.com.do/2026/12/21/muere-frankie-valli-four-seasons-92-anos/",
+   "https://hoy.com.do/vivir/tecnologia/frankie-valli-voz-falsete-the-four-seasons-muere-92-anos_1112471.html",
+   "https://listindiario.com/entretenimiento/musica/20261221/muere-92-anos-legendario-cantante-estadounidense-frankie-valli_934506.html",
+   "https://www.diariolibre.com/revista/musica/2026/12/21/la-muerte-de-frankie-valli-icono-de-the-four-seasons/3755187"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Frankie-Valli.webp",
+  "huella": "cccdcccdcfd7b7b4",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-21T16:31:16+00:00",
+  "tema": "Muere Frankie Valli, legendario cantante de The Four Seasons, a los 92 años",
+  "titulo": "Fallece a los 92 años Frankie Valli, legendario cantante de The Four Seasons",
+  "urls": [
+   "https://n.com.do/2026/12/21/muere-frankie-valli-four-seasons-92-anos/",
+   "https://hoy.com.do/vivir/tecnologia/frankie-valli-voz-falsete-the-four-seasons-muere-92-anos_1112471.html",
+   "https://listindiario.com/entretenimiento/musica/20261221/muere-92-anos-legendario-cantante-estadounidense-frankie-valli_934506.html",
+   "https://www.diariolibre.com/revista/musica/2026/12/21/la-muerte-de-frankie-valli-icono-de-the-four-seasons/3755187"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=1OON99rW4Sg",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
