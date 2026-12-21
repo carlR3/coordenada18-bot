@@ -1,79 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-14T22:53:40+00:00",
-  "tema": "Venezuela alista vuelo para buscar a sus nacionales en RD y reactiva servicios consulares",
-  "titulo": "Consulado de Venezuela en el país entregará 725 pasaportes tras dos años de suspensión",
-  "urls": [
-   "https://listindiario.com/la-republica/20261214/consulado-venezolano-entregara-725-pasaportes-compatriotas-republica-dominicana_933726.html",
-   "https://cdn.com.do/internacionales/america-latina/venezuela-reactiva-servicios-consulares-en-rd-tras-dos-anos/",
-   "https://remolacha.net/2026/12/consulado-venezolano-entregara-725-pasaportes/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/14/6b2023f07e8f5.jpeg",
-  "huella": "7ef87050448d0d1d",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-14T22:54:30+00:00",
-  "tema": "Se agotan en horas boletas de hasta 50 mil pesos para concierto de Luis Miguel en Santo Domingo",
-  "titulo": "Boletas para ver a Luis Miguel en Santo Domingo oscilan entre 4 mil y 50 mil pesos",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/12/14/luis-miguel-abre-segunda-etapa-de-venta-de-boletas-en-rd/3749374",
-   "https://deultimominuto.com/entretenimiento/luis-miguel-boletas/",
-   "https://www.diariolibre.com/revista/musica/2026/12/14/concierto-luis-miguel-2027-precios-y-detalles-de-la-preventa/3749325"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/04/luis-miguel-en-santo-domingo-en-2027-esto-es-lo-que-se-sabe-ee598e93-focus-min0.02-0.67-1200-675.png",
-  "huella": "ddd5b07050f0686c",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-14T23:03:58+00:00",
-  "tema": "Detalles horripilantes y medida de coerción tras asesinato de la joven Francheska Peralta a manos de taxista",
-  "titulo": "Imponen tres meses de prisión preventiva al presunto asesino de la joven Francheska Peralta en Azua",
-  "urls": [
-   "https://hoy.com.do/el-pais/prision-preventiva-ccr-15-azua-imputado-muerte-francheska-peralta_1111820.html",
-   "https://eldia.com.do/que-hizo-el-taxista-despues-de-matar-a-francheska-peralta-y-lanzar-su-cuerpo-en-los-arrecifes/",
-   "https://eldia.com.do/francheska-se-defendio-del-imputado-hasta-el-ultimo-respiro-examen-del-inacif-revela-aranazos-y-golpes-al-taxista/",
-   "https://elnacional.com.do/nacionales/grietas-intrant-didi-condenado-violacion-opero-placa-seguro-vencido_588810.html",
-   "https://elnacional.com.do/nacionales/viaje-muerte-cronologia-satelital-atrapo-confeso-asesino-francheska_588804.html",
-   "https://listindiario.com/la-republica/justicia/20261214/juez-otorgo-libertad-condicional-franklyn-sanchez-buena-conducta-supuesto-arrepentimiento_933761.html",
-   "https://listindiario.com/la-republica/20261214/familia-francheska-esperaba-medida-coercion-mas-amplia-presunto-agresor_933725.html",
-   "https://listindiario.com/la-republica/justicia/20261214/taxista-confeso-escrito-haber-violado-estrangulado-francheska-peralta_933704.html",
-   "https://listindiario.com/la-republica/justicia/20261214/imponen-tres-meses-prision-preventiva-taxista-acusado-violar-matar-francheska-peralta_933715.html",
-   "https://cdn.com.do/nacionales/didi-colaborara-con-la-investigacion-por-la-muerte-de-francheska-peralta/",
-   "https://panorama.com.do/la-ruta-final-de-franchesca-un-viaje-que-termino-en-tragedia/",
-   "https://panorama.com.do/investigacion-contradice-relato-del-conductor-sobre-ultimo-trayecto-de-franchesca/",
-   "https://panorama.com.do/imputado-por-muerte-de-franchesca-peralta-salio-en-libertad-condicional-tras-condena-por-violacion/",
-   "https://panorama.com.do/didi-asegura-contacto-a-las-autoridades-desde-primera-alerta-por-desaparicion-de-francheska-peralta/",
-   "https://remolacha.net/2026/12/la-muerte-de-franchesca-pesa-sobre-el-juez-que-libero-a-su-asesino/",
-   "https://remolacha.net/2026/12/didi-sobre-francheska-peralta/",
-   "https://remolacha.net/2026/12/franklyn-daniel-sanchez-ortega-4/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "dominicano",
-  "carril": "dominicano",
-  "viral": 10,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-15T00:51:38+00:00",
@@ -3410,6 +3337,25 @@
   "figuras": [],
   "video": null,
   "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-21T23:16:09+00:00",
+  "tema": "Adolescentes muertas en Haina eran usadas como señuelo",
+  "titulo": "Policía aclara que adolescentes de Haina eran señuelos en asaltos y cuatro personas están detenidas",
+  "urls": [
+   "https://eldia.com.do/adolescentes-muerta-y-herida-en-haina-eran-utilizadas-como-senuelo-para-atraer-motoconchistas-y-asaltarlos-segun-la-policia/",
+   "https://listindiario.com/la-republica/20261221/giro-supuesto-asalto-dos-adolescentes-haina_934454.html"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Joven-muerta-en-Asalto-1200x675.webp",
+  "huella": "d0d2cdccc4e4e6e6",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
  }
