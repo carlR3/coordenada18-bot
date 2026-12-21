@@ -1,47 +1,6 @@
 [
  {
   "reel": false,
-  "ig_historia": true,
-  "fecha": "2026-12-14T17:17:49+00:00",
-  "tema": "David Collado anuncia que la Ciudad Colonial está lista y será entregada la próxima semana",
-  "titulo": "Turismo concluye remozamiento de la Ciudad Colonial y el presidente Abinader la entregará la próxima semana",
-  "urls": [
-   "https://hoy.com.do/economia/david-collado-anuncia-ciudad-colonial-lista_1111836.html",
-   "https://panorama.com.do/collado-da-por-concluida-la-intervencion-de-las-calles-de-ciudad-colonial-y-anuncia-entrega-la-proxima-semana/",
-   "https://remolacha.net/2026/12/la-ciudad-colonial-esta-lista/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/04/24/69eb8863f2900.jpeg",
-  "huella": "c6cbdadad9d1d965",
-  "figuras": [
-   "c1"
-  ],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "institucional"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-14T17:20:19+00:00",
-  "tema": "Terremoto de 5.8 grados deja decenas de muertos y heridos en el noroeste de China",
-  "titulo": "Un terremoto de magnitud 5,8 deja 62 muertos y 129 heridos en China",
-  "urls": [
-   "https://hoy.com.do/el-mundo/terremoto-china-deja-62-muertos-129-heridos_1111802.html",
-   "https://listindiario.com/las-mundiales/ee-uu/20261214/terremoto-deja-62-muertos-centenar-heridos-noroeste-china_933694.html",
-   "https://almomento.net/terremoto-en-noroeste-china-deja-39-muertos-y-88-heridos/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/14/6b1fe26447be0.jpeg",
-  "huella": "4746cbcbcaca595d",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "fb_img": true,
   "ig_historia": true,
   "fecha": "2026-12-14T19:00:41+00:00",
@@ -3422,6 +3381,45 @@
   "figuras": [],
   "video": null,
   "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-21T18:14:48+00:00",
+  "tema": "Raulín Rosendo despierta y evoluciona favorablemente en UCI tras coma inducido",
+  "titulo": "El salsero Raulín Rosendo despierta y muestra una evolución favorable en cuidados intensivos",
+  "urls": [
+   "https://n.com.do/2026/12/21/raulin-rosendo-esta-estable-y-permanece-en-uci-tras-coma-inducido/",
+   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/buenas-noticias-raulin-rosendo-evoluciona-favorablemente-cuidados-intensivos_589387.html",
+   "https://cdn.com.do/entretenimiento/raulin-rosendo-despierta-y-presenta-mejoria-en-cuidados-intensivos/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2022/08/Raulín-Rosendo.jpg",
+  "huella": "f3f3f3f3f1c9c9d8",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-21T18:15:52+00:00",
+  "tema": "Procuraduría confirma que DiDi falló en depuración de taxista en caso Francheska Peralta",
+  "titulo": "Procuraduría afirma que DiDi no depuró a conductor acusado del crimen contra Francheska Peralta",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/21/didi-y-antecedentes-penales-de-taxista-en-caso-francheska-peralta/3755457",
+   "https://n.com.do/2026/12/21/procuraduria-afirma-que-didi-no-depuro-al-conductor-senalado-en-caso-de-francheska-peralta/",
+   "https://elnuevodiario.com.do/yeni-berenice-revela-fallas-en-la-depuracion-de-conductores-de-didi-tras-caso-francheska-peralta/",
+   "https://hoy.com.do/el-pais/confirmado-didi-no-depuro-al-taxista-del-caso-francheska-dice-procuradora-yeni-berenice_1112490.html"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-3.51.16-PM.webp",
+  "huella": "3313131b36361489",
+  "figuras": [],
+  "video": null,
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
