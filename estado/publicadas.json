@@ -1,25 +1,6 @@
 [
  {
   "reel": false,
-  "tiktok": true,
-  "fecha": "2026-12-14T04:14:57+00:00",
-  "tema": "Águilas derrotan al Licey y se adueñan de la tabla en Lidom",
-  "titulo": "Las Águilas Cibaeñas vencen 6-4 a los Tigres del Licey y se consolidan en el cuarto puesto",
-  "urls": [
-   "https://www.diariolibre.com/deportes/beisbol/2026/12/13/las-aguilas-vuelven-a-derrotar-al-licey-y-se-aduenan-del-ultimo-puesto/3748500",
-   "https://listindiario.com/el-deporte/beisbol/20261213/fuerte-remontada-aguilas-mete-dinero_933675.html",
-   "https://panorama.com.do/las-aguilas-se-quedan-solas-en-la-cuarta-posicion-faltando-seis-juegos/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/14/las-aguilas-vuelven-a-derrotar-al-licey-y-se-aduenan-del-ultimo-puesto-12bf56b3-focus-0.25-0.51-1200-675.jpg",
-  "huella": "1029e1252c6c4c4f",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
@@ -3325,6 +3306,46 @@
   "video": null,
   "carril": "dominicano",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-21T14:26:51+00:00",
+  "tema": "Ocupan 199 botones funerarios rellenos de cocaína con destino a Francia",
+  "titulo": "La DNCD incauta 199 botones funerarios con presunta cocaína que tenían como destino final a Francia",
+  "urls": [
+   "https://n.com.do/2026/12/21/la-droga-se-viste-de-luto-ocupan-199-botones-funerarios-con-presunta-cocaina/",
+   "https://cdn.com.do/nacionales/dncd-incauta-199-laminas-de-presunta-cocaina-con-destino-a-francia/",
+   "https://panorama.com.do/dncd-incauta-199-botones-funerarios-llenos-de-cocaina-con-destino-a-francia/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Cocaina.jpg",
+  "huella": "2fcdccccf1b3bbb3",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-21T14:32:26+00:00",
+  "tema": "Ocupan 199 botones funerarios rellenos de cocaína con destino a Francia",
+  "titulo": "Confiscan 199 botones funerarios con presunta cocaína en una empresa de envíos hacia Francia",
+  "urls": [
+   "https://n.com.do/2026/12/21/la-droga-se-viste-de-luto-ocupan-199-botones-funerarios-con-presunta-cocaina/",
+   "https://cdn.com.do/nacionales/dncd-incauta-199-laminas-de-presunta-cocaina-con-destino-a-francia/",
+   "https://panorama.com.do/dncd-incauta-199-botones-funerarios-llenos-de-cocaina-con-destino-a-francia/"
+  ],
+  "figuras": [],
+  "video": "https://n.com.do/2026/12/21/la-droga-se-viste-de-luto-ocupan-199-botones-funerarios-con-presunta-cocaina/",
+  "carril_reel": "dominicano",
+  "carril": "ambos",
+  "viral": 9,
   "tipo": "otro"
  }
 ]
