@@ -3369,5 +3369,61 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fecha": "2026-12-21T17:18:55+00:00",
+  "tema": "Médico irrumpió armado en fiesta privada en La Vega y recibe prisión preventiva",
+  "titulo": "Dictan tres meses de prisión preventiva a médico por amenazar asistentes en una fiesta",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/21/prision-preventiva-para-medico-que-irrumpio-armado-en-fiesta/3755323",
+   "https://n.com.do/2026/12/21/tres-meses-de-prision-preventiva-para-medico-acusado-de-amenazar-con-arma-en-fiesta-en-la-vega/",
+   "https://acento.com.do/actualidad/imponen-tres-meses-de-prision-preventiva-a-medico-acusado-de-irrumpir-armado-en-fiesta-privada-en-la-vega-9811665.html",
+   "https://cdn.com.do/nacionales/prision-preventiva-para-medico-que-irrumpio-armado-en-fiesta/",
+   "https://panorama.com.do/prision-preventiva-para-medico-que-irrumpio-con-arma-de-fuego-a-fiesta-en-la-vega/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/21/prision-preventiva-para-medico-que-irrumpio-armado-en-fiesta-01c77402-focus-0-0-1200-675.jpg",
+  "huella": "139393909191c3c2",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-21T17:19:38+00:00",
+  "tema": "República Dominicana supera los 11 millones de visitantes y reduce la pobreza",
+  "titulo": "República Dominicana supera los 11 millones de visitantes y reduce la pobreza monetaria en 2026",
+  "urls": [
+   "https://eldinero.com.do/392443/republica-dominicana-supera-los-11-millones-de-visitantes-y-reduce-la-pobreza-monetaria/",
+   "https://presidencia.gob.do/noticias/la-republica-dominicana-supera-los-11-millones-de-visitantes-y-reduce-la-pobreza-monetaria"
+  ],
+  "foto": "https://media.eldinero.com.do/wp-content/uploads/2026/10/08015422/santo-domingo-ciudad-4.jpg",
+  "huella": "5472f327979c4a4b",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-21T17:27:36+00:00",
+  "tema": "Periodista Anny Toribio permanece en estado delicado tras sufrir un derrame cerebral",
+  "titulo": "Familiares de la periodista Anny Toribio solicitan donantes de sangre tras sufrir un ACV",
+  "urls": [
+   "https://www.diariolibre.com/revista/cultura/2026/12/21/la-periodista-anny-toribio-permanece-en-estado-delicado/3755344",
+   "https://listindiario.com/la-republica/20261220/periodista-anny-toribio-permanece-delicado-sufrir-acv_934421.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
