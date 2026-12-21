@@ -4,43 +4,6 @@
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
-  "fecha": "2026-12-14T21:00:48+00:00",
-  "tema": "Falsa maternidad convirtió a dos gemelas panameñas en dominicanas para red de falsificación",
-  "titulo": "Piden juicio por falsa maternidad que registró en el país a gemelas panameñas",
-  "urls": [
-   "https://elnacional.com.do/nacionales/judicial/falsa-maternidad-convirtio-dos-gemelas-panamenas-dominicanas_588801.html",
-   "https://remolacha.net/2026/12/gemelas-panamenas/"
-  ],
-  "foto": "https://remolacha.net/wp-content/uploads/2026/12/gemelas-panamenas.jpeg",
-  "huella": "b5a92b4f0b232b3b",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-14T21:12:41+00:00",
-  "tema": "Caída masiva a nivel mundial de WhatsApp e Instagram genera pánico en redes",
-  "titulo": "WhatsApp e Instagram recuperan la normalidad tras una caída a nivel mundial",
-  "urls": [
-   "https://listindiario.com/la-vida/tecnologia/20261214/whatsapp-instagram-comienzan-recuperar-normalidad-incidencias-nivel-mundial_933709.html",
-   "https://deultimominuto.com/tecnologia/caida-de-meta-restablecimiento/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
   "fecha": "2026-12-14T22:53:40+00:00",
   "tema": "Venezuela alista vuelo para buscar a sus nacionales en RD y reactiva servicios consulares",
   "titulo": "Consulado de Venezuela en el país entregará 725 pasaportes tras dos años de suspensión",
@@ -3383,6 +3346,29 @@
   "video": null,
   "carril": "dominicano",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-21T21:27:26+00:00",
+  "tema": "Yeni Berenice revela que DiDi no depuró a taxista en caso Francheska Peralta",
+  "titulo": "Yeni Berenice asegura que DiDi no depuró antecedentes de taxista acusado de muerte",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/21/didi-y-antecedentes-penales-de-taxista-en-caso-francheska-peralta/3755457",
+   "https://hoy.com.do/el-pais/confirmado-didi-no-depuro-al-taxista-del-caso-francheska-dice-procuradora-yeni-berenice_1112490.html",
+   "https://eldia.com.do/yeni-berenice-revela-que-didi-no-depuro-al-confeso-homicida-de-francheska-peralta-antes-de-contratarlo/",
+   "https://elnacional.com.do/nacionales/judicial/yeni-berenice-usuarios-estan-expuestos-violadores-atracadores-falta-depuracion-didi_589400.html",
+   "https://listindiario.com/la-republica/20261221/yeni-berenice-dice-didi-depuro-taxista-caso-francheska-maria-peralta_934541.html",
+   "https://panorama.com.do/yeni-berenice-acusa-a-didi-de-no-depurar-taxista-para-evitar-pago-de-una-tasa/",
+   "https://remolacha.net/2026/12/yeni-berenice-alerta-sobre-transporte-digital/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
   "tipo": "otro"
  }
 ]
