@@ -1,24 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-15T15:25:15+00:00",
-  "tema": "Choque de aviones en el aeropuerto JFK de Nueva York",
-  "titulo": "Choque de aviones en pista del aeropuerto JFK de Nueva York deja tres heridos",
-  "urls": [
-   "https://www.diariolibre.com/usa/actualidad/2026/12/15/choque-de-aviones-en-jfk-deja-heridos/3749931",
-   "https://n.com.do/2026/12/15/dos-aviones-chocan-en-el-aeropuerto-jfk-de-nueva-york-y-dejan-tres-heridos-leves/",
-   "https://hoy.com.do/el-mundo/choque-dos-aviones-aeropuerto-jfk-nueva-york-deja-tres-heridos_1111925.html",
-   "https://listindiario.com/las-mundiales/20261215/choque-aviones-pista-aeropuerto-jfk-nueva-york-deja-tres-heridos_933838.html"
-  ],
-  "figuras": [],
-  "video": "https://n.com.do/2026/12/15/dos-aviones-chocan-en-el-aeropuerto-jfk-de-nueva-york-y-dejan-tres-heridos-leves/",
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
   "reel": false,
   "ig_historia": true,
   "fecha": "2026-12-15T17:07:29+00:00",
@@ -3334,6 +3315,50 @@
   "video": "https://www.diariolibre.com/revista/farandula/2026/12/22/anuel-aa-sera-padre-por-quinta-vez-y-revela-el-sexo-del-bebe/3756133",
   "carril_reel": "global",
   "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-22T16:30:04+00:00",
+  "tema": "El viento trae lluvias e inundaciones en Barahona y descenso de temperaturas en varias provincias",
+  "titulo": "Valle Nuevo registra temperaturas mínimas de 1.4 grados Celsius y escarcha en el inicio del invierno",
+  "urls": [
+   "https://elnuevodiario.com.do/lluvias-provocan-inundaciones-en-cabral-barahona/",
+   "https://elnacional.com.do/nacionales/chubascos-15-provincias-producidos-nubosidad-arrastra-viento_589435.html",
+   "https://remolacha.net/2026/12/el-friito-de-valle-nuevo/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Gemini_Generated_Image_6027187e58731a7f.jpeg?resize=1184%2C846&quality=100&ssl=1",
+  "huella": "121272f7c733f5ef",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-22T16:31:28+00:00",
+  "tema": "Condenan a 10 años de prisión al equipo médico de Diego Maradona por su muerte",
+  "titulo": "Tribunal argentino condena hasta a 10 años de prisión a médicos de Diego Maradona por su muerte",
+  "urls": [
+   "https://www.diariolibre.com/deportes/mas-deportes/2026/12/22/muerte-diego-maradona-y-condena-a-medicos-implicados/3756224",
+   "https://elnuevodiario.com.do/seguidores-de-maradona-celebran-las-condenas-en-el-juicio-por-la-muerte-del-astro/",
+   "https://elnuevodiario.com.do/medico-de-cabecera-de-maradona-condenado-a-10-anos-de-prision-en-el-juicio-por-su-muerte/",
+   "https://elnuevodiario.com.do/condenan-a-ocho-anos-de-prision-a-la-coordinadora-medica-de-maradona-y-nueve-su-psicologa/",
+   "https://hoy.com.do/deportes/equipo-medico-maradona-recibe-penas-10-anos-muerte_1112599.html",
+   "https://noticiassin.com/mundo/america/2026/12/22/condenan-a-8-y-9-anos-a-dos-medicas-por-muerte-de-maradona-2193957/",
+   "https://noticiassin.com/mundo/america/2026/12/22/condenan-a-10-anos-al-medico-de-maradona-por-su-muerte-2193950/",
+   "https://acento.com.do/bbc-news-mundo/condenan-a-largas-penas-de-prision-a-6-miembros-del-equipo-medico-de-maradona-por-la-muerte-del-astro-argentino-en-2020-9812240.html"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/0d05f9751e88280ad4e6520d2da48ac2accb4ef3w.jpg?resize=1200%2C1200&quality=100&ssl=1",
+  "huella": "e0c3300ab5216426",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
   "viral": 9,
   "tipo": "otro"
  }
