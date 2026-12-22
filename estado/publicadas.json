@@ -1,48 +1,5 @@
 [
  {
-  "reel": false,
-  "ig_historia": true,
-  "fecha": "2026-12-15T17:07:29+00:00",
-  "tema": "República Dominicana recibe cifra récord de casi 30,000 cruceristas en un solo día",
-  "titulo": "República Dominicana recibe casi 30 mil cruceristas en un solo día con la llegada de nueve barcos",
-  "urls": [
-   "https://eldinero.com.do/391882/rd-recibe-casi-30-mil-cruceristas-en-un-solo-dia-y-espera-otros-80-cruceros-antes-de-finalizar-el-ano/",
-   "https://remolacha.net/2026/12/rd-recibe-casi-30-mil-cruceristas-en-un-solo-dia/"
-  ],
-  "foto": "https://media.eldinero.com.do/wp-content/uploads/2026/12/15111628/WhatsApp-Image-2026-12-15-at-10.56.34-AM-1.jpg",
-  "huella": "72eb89890f9fba9a",
-  "figuras": [
-   "c1"
-  ],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 7,
-  "tipo": "institucional"
- },
- {
-  "reel": false,
-  "tiktok": true,
-  "fecha": "2026-12-15T17:09:55+00:00",
-  "tema": "Rescatan a anciana de 97 años maltratada por su hijo en Santiago",
-  "titulo": "Autoridades rescatan a una anciana de 97 años agredida por su familiar en Santiago",
-  "urls": [
-   "https://listindiario.com/la-republica/provincias/20261215/policia-apresa-hombre-acusado-agredir-madre-97-anos-santiago_933848.html",
-   "https://noticiassin.com/pais/nacional/2026/12/15/policia-rescata-a-mujer-de-97-anos-maltratada-por-familiar-en-santiago-2189141/",
-   "https://acento.com.do/actualidad/apresan-hombre-acusado-de-agredir-a-su-madre-de-97-anos-en-santiago-9808477.html",
-   "https://cdn.com.do/nacionales/rescatan-en-santiago-a-mujer-de-97-anos-y-apresan-a-familiar/",
-   "https://panorama.com.do/rescatan-senora-de-97-anos-victima-de-maltrato-por-un-familiar-en-santiago-apresan-agresor/",
-   "https://remolacha.net/2026/12/ciprian-de-jesus-polanco/",
-   "https://remolacha.net/2026/12/animalazo-tipo-golpea-a-su-madre-de-97-anos/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/12/15/6b2153e419e80.r_d.70-170-0.jpeg",
-  "huella": "4fb733b3d3d0d0d9",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
   "reel": true,
   "ig_reel": true,
   "tiktok_reel": true,
@@ -3360,6 +3317,70 @@
   "video": null,
   "carril": "global",
   "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-22T17:26:01+00:00",
+  "tema": "Corte declara inadmisible apelación de hermanos Espaillat por caso Jet Set",
+  "titulo": "Corte declara inadmisible recurso de los Espaillat sobre calificación penal por tragedia en discoteca",
+  "urls": [
+   "https://n.com.do/2026/12/22/corte-declara-inadmisible-apelacion-de-hermanos-espaillat-sobre-calificacion-penal-caso-jet-set/",
+   "https://eldia.com.do/corte-de-apelacion-declara-inadmisible-recurso-de-los-duenos-del-jet-set-por-caso-jet-set-para-cambiar-acusacion-de-homicidio/",
+   "https://listindiario.com/la-republica/justicia/20261222/corte-apelacion-declara-inadmisible-recurso-antonio-maribel-espaillat-caso-jet-set_934653.html",
+   "https://acento.com.do/actualidad/corte-declara-inadmisible-apelacion-de-los-espaillat-contra-decision-en-caso-jet-set-9812207.html",
+   "https://cdn.com.do/nacionales/corte-declara-inadmisible-recurso-de-los-espaillat-por-jet-set/",
+   "https://almomento.net/declaran-inadmisible-apelacion-de-los-espaillat-en-caso-jet-set/",
+   "https://panorama.com.do/corte-declara-inadmisible-apelacion-en-caso-jet-set/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Hermanos-Espaillat-web.webp",
+  "huella": "36b6a4062828a921",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-22T17:28:47+00:00",
+  "tema": "Embajada de EE. UU. en RD suspende citas consulares durante siete días por festividades",
+  "titulo": "La Embajada de EE. UU. en RD suspenderá servicios consulares por siete días durante las festividades navideñas",
+  "urls": [
+   "https://www.diariolibre.com/usa/actualidad/2026/12/22/embajada-de-ee-uu-en-rd-anuncia-cierre-por-festividades/3756172",
+   "https://eldia.com.do/embajada-de-ee-uu-no-ofrecera-servicios-consulares-rutinarios-por-siete-dias/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Embajada-cerrada_-pasaportes-no-disponibles-1200x675.webp",
+  "huella": "cb4b2e3ef1616169",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-22T17:38:44+00:00",
+  "tema": "Corte declara inadmisible apelación de hermanos Espaillat por caso Jet Set",
+  "titulo": "Corte declara inadmisible apelación de los hermanos Espaillat en caso Jet Set",
+  "urls": [
+   "https://n.com.do/2026/12/22/corte-declara-inadmisible-apelacion-de-hermanos-espaillat-sobre-calificacion-penal-caso-jet-set/",
+   "https://eldia.com.do/corte-de-apelacion-declara-inadmisible-recurso-de-los-duenos-del-jet-set-por-caso-jet-set-para-cambiar-acusacion-de-homicidio/",
+   "https://listindiario.com/la-republica/justicia/20261222/corte-apelacion-declara-inadmisible-recurso-antonio-maribel-espaillat-caso-jet-set_934653.html",
+   "https://acento.com.do/actualidad/corte-declara-inadmisible-apelacion-de-los-espaillat-contra-decision-en-caso-jet-set-9812207.html",
+   "https://cdn.com.do/nacionales/corte-declara-inadmisible-recurso-de-los-espaillat-por-jet-set/",
+   "https://almomento.net/declaran-inadmisible-apelacion-de-los-espaillat-en-caso-jet-set/",
+   "https://panorama.com.do/corte-declara-inadmisible-apelacion-en-caso-jet-set/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
