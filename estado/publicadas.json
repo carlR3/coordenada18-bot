@@ -3358,5 +3358,27 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-22T00:08:43+00:00",
+  "tema": "Inauguración de la renovada Ciudad Colonial tras años de trabajos",
+  "titulo": "Gobierno entrega la renovada Ciudad Colonial tras una inversión superior a los 3,700 millones de pesos",
+  "urls": [
+   "https://elnuevodiario.com.do/abinader-entrega-las-obras-del-programa-integral-de-desarrollo-turistico-y-urbano-de-la-ciudad-colonial/",
+   "https://noticiassin.com/pais/nacional/2026/12/21/gobierno-entrega-obras-de-revitalizacion-en-la-ciudad-colonial-2193624/",
+   "https://acento.com.do/actualidad/abinader-y-collado-inauguran-remozamiento-de-la-ciudad-colonial-tras-cinco-anos-de-trabajos-9811904.html",
+   "https://cdn.com.do/nacionales/abinader-entrega-obras-en-la-ciudad-colonial-por-rd3765-millones/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Abinader-entrega-las-obras-del-Programa-Integral-de-Desarrollo-Turistico-y-Urbano-de-la-Ciudad-Colonial-14.jpeg?resize=1200%2C854&quality=100&ssl=1",
+  "huella": "9c1c47399915151f",
+  "figuras": [
+   "c1"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "institucional"
  }
 ]
