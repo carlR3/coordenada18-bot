@@ -3419,5 +3419,64 @@
   "carril": "dominicano",
   "viral": 6,
   "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-22T22:16:38+00:00",
+  "tema": "Estados Unidos realiza ejercicios militares cerca de Cuba",
+  "titulo": "Ejército de Estados Unidos realiza ejercicios militares en las inmediaciones de la Bahía de Guantánamo",
+  "urls": [
+   "https://n.com.do/2026/12/22/estados-unidos-realiza-ejercicios-militares-cerca-de-cuba-en-medio-de-crecientes-tensiones/",
+   "https://eldia.com.do/estados-unidos-realiza-ejercicios-militares-cerca-de-cuba-en-medio-de-la-tension-bilateral/",
+   "https://acento.com.do/internacional/ee-uu-realiza-ejercicios-militares-cerca-de-cuba-en-medio-de-la-tension-bilateral-9812318.html",
+   "https://panorama.com.do/estados-unidos-realiza-ejercicios-militares-cerca-de-cuba-en-medio-de-la-tension-bilateral/",
+   "https://remolacha.net/2026/12/estados-unidos-realiza-ejercicios-militares-cerca-de-cuba/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Cuba-ejercicios-militares-1.webp",
+  "huella": "0017961745061b00",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-22T22:18:20+00:00",
+  "tema": "Condenan al Ayuntamiento de San Cristóbal por explosión de 2023",
+  "titulo": "TSA condena al Ayuntamiento de San Cristóbal por la explosión que dejó 38 fallecidos en 2023",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/22/ayuntamiento-de-san-cristobal-conocia-el-peligro-de-explosion-tsa/3756456",
+   "https://elnuevodiario.com.do/tsa-condena-al-ayuntamiento-de-san-cristobal-al-pago-de-rd78-millones-por-explosion-de-2023/",
+   "https://remolacha.net/2026/12/condenan-al-ayuntamiento-de-san-cristobal/"
+  ],
+  "foto": "https://remolacha.net/wp-content/uploads/2026/12/Condenan-al-ayuntamiento-de-San-Cristobal.jpg",
+  "huella": "c783dbc39189472f",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-22T22:22:35+00:00",
+  "tema": "TC ordena a la PGR pagar 10.9 millones de pesos a Affe Gutiérrez",
+  "titulo": "Tribunal Constitucional ratifica pago de 10.9 millones de pesos a Affe Gutiérrez",
+  "urls": [
+   "https://listindiario.com/la-republica/20261222/tc-confirma-sentencia-ordena-pgr-pagar-rd-10-9-millones-affe-gutierrez-danos_934642.html",
+   "https://almomento.net/tc-obliga-al-estado-pagar-10-9-millones-pesos-a-affe-gutierrez/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=blrYcPoE2ZY",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
