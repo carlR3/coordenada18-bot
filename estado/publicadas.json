@@ -1,28 +1,5 @@
 [
  {
-  "reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-15T17:23:21+00:00",
-  "tema": "Rescatan a anciana de 97 años maltratada por su hijo en Santiago",
-  "titulo": "Apresan a un hombre acusado de agredir a una mujer de 97 años en Santiago",
-  "urls": [
-   "https://listindiario.com/la-republica/provincias/20261215/policia-apresa-hombre-acusado-agredir-madre-97-anos-santiago_933848.html",
-   "https://noticiassin.com/pais/nacional/2026/12/15/policia-rescata-a-mujer-de-97-anos-maltratada-por-familiar-en-santiago-2189141/",
-   "https://acento.com.do/actualidad/apresan-hombre-acusado-de-agredir-a-su-madre-de-97-anos-en-santiago-9808477.html",
-   "https://cdn.com.do/nacionales/rescatan-en-santiago-a-mujer-de-97-anos-y-apresan-a-familiar/",
-   "https://panorama.com.do/rescatan-senora-de-97-anos-victima-de-maltrato-por-un-familiar-en-santiago-apresan-agresor/",
-   "https://remolacha.net/2026/12/ciprian-de-jesus-polanco/",
-   "https://remolacha.net/2026/12/animalazo-tipo-golpea-a-su-madre-de-97-anos/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "dominicano",
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
   "reel": false,
   "ig_img": true,
   "fecha": "2026-12-15T18:51:13+00:00",
@@ -3381,6 +3358,75 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-22T18:22:06+00:00",
+  "tema": "Ministerio de la Mujer impulsa iniciativas para prevenir violencia",
+  "titulo": "Diputados revisarán el proyecto de Ley Mirabal tras cuestionamientos sobre género, aborto y debido proceso",
+  "urls": [
+   "https://www.diariolibre.com/politica/congreso-nacional/2026/12/22/revision-del-proyecto-ley-mirabal-sobre-violencia-de-genero/3756358",
+   "https://n.com.do/2026/12/22/comision-de-ley-mirabal-abre-posibilidad-de-modificar-o-reducir-articulos-ante-cuestionamientos-informe-se-presentarna-en-marzo-2027/",
+   "https://elnuevodiario.com.do/ley-mirabal-sera-sometida-a-nuevas-consultas-y-revision-para-lograr-mayor-consenso-informa-comision/",
+   "https://hoy.com.do/el-pais/ley-mirabal-diputados-retomaran-enero-consultas-revisar-proyecto_1112610.html",
+   "https://hoy.com.do/opinion/ley-mirabal-hunde-mar_1112565.html",
+   "https://acento.com.do/actualidad/defensa-publica-cuestiona-nueva-ley-mirabal-y-pide-priorizar-la-prevencion-de-la-violencia-9812224.html",
+   "https://acento.com.do/actualidad/comision-bicameral-revisara-articulo-por-articulo-el-proyecto-de-ley-mirabal-9812169.html",
+   "https://cdn.com.do/nacionales/ley-mirabal-revisaran-genero-aborto-y-migracion/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/22/revision-del-proyecto-ley-mirabal-sobre-violencia-de-genero-0282bce9-focus-0.09-0.28-1200-675.png",
+  "huella": "899dcccccccccccc",
+  "figuras": [
+   "c2"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-22T18:24:49+00:00",
+  "tema": "Trump moviliza marines a Guantánamo y aumenta tensión con Cuba",
+  "titulo": "Congresistas de EE. UU. acusan a Trump de preparar una intervención militar contra Cuba",
+  "urls": [
+   "https://www.diariolibre.com/mundo/america-latina/2026/12/22/trump-moviliza-marines-a-guantanamo-presion-militar-sobre-cuba/3756223",
+   "https://n.com.do/2026/12/22/democratas-trump-posible-intervencion-militar-cuba/",
+   "https://noticiassin.com/estados-unidos/2026/12/22/ee-uu-realiza-ejercicios-militares-cerca-de-cuba-en-plena-tension-bilateral-2194026/",
+   "https://acento.com.do/bbc-news-mundo/una-invasion-estadounidense-de-cuba-seria-una-invitacion-al-desastre-le-dice-a-la-bbc-un-destacado-senador-democrata-9812264.html",
+   "https://acento.com.do/bbc-news-mundo/una-invasion-estadounidense-de-cuba-seria-una-invitacion-al-desastre-le-dice-a-la-bbc-uno-de-los-senadores-democratas-mas-destacados-9812212.html",
+   "https://acento.com.do/internacional/estados-unidos-enviara-cientos-de-marines-a-guantanamo-en-medio-de-tensiones-con-cuba-9812185.html",
+   "https://almomento.net/ven-ilegal-e-innecesaria-una-eventual-ee-uu-contra-cuba/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Democratas-acusan-a-Trump-de-preparar-una-operacion-militar-ilegal-contra-Cuba.webp",
+  "huella": "4dacac7e2e5ed224",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-22T18:32:51+00:00",
+  "tema": "Apresan a hombre captado golpeando a mujer con un bate en Pedro Brand",
+  "titulo": "Apresan en Pedro Brand a hombre acusado de golpear a una mujer con un bate tras intervención de vecinos",
+  "urls": [
+   "https://elnacional.com.do/nacionales/policiales/apresan-pedro-brand-hombre-captado-video-agrediendo-batazos-mujer_589455.html",
+   "https://listindiario.com/la-republica/20261222/apresan-hombre-captado-video-agrediendo-mujer-bate-pedro-brand_934644.html",
+   "https://remolacha.net/2026/12/jose-antonio-sepulveda/"
+  ],
+  "figuras": [],
+  "video": "https://x.com/RamontolentinoT/status/2135168476742557987",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
   "tipo": "otro"
  }
 ]
