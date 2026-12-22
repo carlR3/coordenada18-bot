@@ -3360,5 +3360,43 @@
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-22T20:37:22+00:00",
+  "tema": "El clima en RD para Nochebuena y Navidad por vaguada",
+  "titulo": "Pronostican lluvias por vaguada durante las festividades de Nochebuena y Navidad en varias provincias",
+  "urls": [
+   "https://www.diariolibre.com/planeta/clima/2026/12/22/clima-en-rd-como-estara-el-tiempo-en-nochebuena-y-navidad/3756253",
+   "https://hoy.com.do/el-pais/lluvias-nochebuena-navidad-zonas-recibiran-aguaceros-vaguada_1112612.html",
+   "https://acento.com.do/ecologia/clima-en-santo-domingo-republica-dominicana-como-estara-el-pronostico-del-tiempo-manana-miercoles-23-de-diciembre-de-2026-9812255.html",
+   "https://acento.com.do/clima-santo-domingo/pronostico-informe-del-tiempo-hoy-manana.html"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/10/29/preven-lluvias-tormentas-electricas-y-rafagas-en-el-clima-en-rd-fd3ed958-focus-0-0-1200-675.jpg",
+  "huella": "769485959d959dd4",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-22T20:37:51+00:00",
+  "tema": "TC ordena a PGR pagar 10.9 millones a Affe Gutiérrez",
+  "titulo": "Tribunal Constitucional ratifica sentencia que ordena pagar RD$10.9 millones a Affe Gutiérrez",
+  "urls": [
+   "https://listindiario.com/la-republica/20261222/tc-confirma-sentencia-ordena-pgr-pagar-rd-10-9-millones-affe-gutierrez-danos_934642.html",
+   "https://almomento.net/tc-obliga-al-estado-pagar-10-9-millones-pesos-a-affe-gutierrez/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/22/6b2a7ac2976e6.jpeg",
+  "huella": "0f16131313131111",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
