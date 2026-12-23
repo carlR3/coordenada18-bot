@@ -1,92 +1,6 @@
 [
  {
   "reel": false,
-  "ig_historia": true,
-  "fecha": "2026-12-16T21:20:20+00:00",
-  "tema": "FDC reconoce a Eduardo Sanz Lovatón con el Gran Premio a la Excelencia Comercial",
-  "titulo": "FDC otorga el Gran Premio a la Excelencia Comercial a Eduardo Sanz Lovatón por combatir la competencia desleal",
-  "urls": [
-   "https://deultimominuto.com/nacionales/la-fdc-entrega-el-gran-premio/"
-  ],
-  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-4.19.50-PM.jpeg",
-  "huella": "1b0b868c98d8b0b8",
-  "figuras": [
-   "c3"
-  ],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 5,
-  "tipo": "institucional"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-16T21:22:24+00:00",
-  "tema": "Nueva York despliega 200 policías en el metro tras asesinato de chef",
-  "titulo": "Nueva York reforzará la seguridad en el metro tras el asesinato de un chef",
-  "urls": [
-   "https://www.diariolibre.com/usa/actualidad/2026/12/16/desplegaran-mas-policias-en-metro-de-nueva-york-tras-muerte-de-chino/3751339",
-   "https://n.com.do/2026/12/16/policia-de-nueva-york-desplegara-200-agentes-adicionales-en-el-metro-tras-asesinato-de-chef/",
-   "https://listindiario.com/las-mundiales/ee-uu/20261216/nueva-york-instalara-nuevos-torniquetes-mas-estaciones-metro-muerte-chef-chino_933967.html",
-   "https://remolacha.net/2026/12/seguridad-subway-nyc-navidad/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/05/muere-cocinero-chino-tras-recibir-golpiza-en-metro-de-ny-fb368980-focus-0-0-1200-675.jpg",
-  "huella": "d2d3d0658d95c54e",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-16T21:28:10+00:00",
-  "tema": "Cameron Díaz queda fascinada al probar los tres golpes dominicanos",
-  "titulo": "La actriz Cameron Díaz quedó fascinada al probar los tres golpes dominicanos junto a Rhenzy Feliz",
-  "urls": [
-   "https://cdn.com.do/entretenimiento/cameron-diaz-prueba-los-tres-golpes-dominicanos-con-rhenzy-feliz/",
-   "https://remolacha.net/2026/12/cameron-diaz-comida-dominicana/",
-   "https://www.diariolibre.com/revista/farandula/2026/12/16/cameron-diaz-prueba-un-clasico-de-la-cocina-dominicana/3751267"
-  ],
-  "figuras": [],
-  "video": "https://cdn.com.do/entretenimiento/cameron-diaz-prueba-los-tres-golpes-dominicanos-con-rhenzy-feliz/",
-  "carril_reel": "global",
-  "carril": "ambos",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-16T22:14:47+00:00",
-  "tema": "Fallece el economista y dirigente político Haivanjoe NG Cortiñas",
-  "titulo": "Fallece el economista y dirigente político Haivanjoe NG Cortiñas tras varios días internado en Santo Domingo",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/nacional/2026/12/16/muere-el-economista-haivanjoe-ng-cortinas/3751596",
-   "https://elnuevodiario.com.do/fallece-el-economista-haivanjoe-ng-cortinas-tras-permanecer-hospitalizado-por-neumonia/",
-   "https://eldia.com.do/fallece-el-economista-haivanjoe-ng-cortinas/",
-   "https://elnacional.com.do/politica/muere-economista-dirigente-politico-haivanjoe-ng-cortinas_589008.html",
-   "https://noticiassin.com/pais/nacional/2026/12/16/muere-haivanjoe-ng-cortinas-economista-y-dirigente-de-la-fp-2190166/",
-   "https://acento.com.do/actualidad/murio-el-economista-y-dirigente-politico-haivanjoe-ng-cortinas-estuvo-hospitalizado-por-neumonia-9809279.html",
-   "https://cdn.com.do/nacionales/fallece-el-economista-haivanjoe-ng-cortinas-a-los-67-anos/",
-   "https://deultimominuto.com/nacionales/cortinas-fallece-haivanjoe-ng/",
-   "https://almomento.net/fallece-el-dirigente-de-la-fp-y-economista-ng-cortinas/",
-   "https://eldinero.com.do/392102/fallece-el-economista-y-dirigente-politico-haivajoe-ng-cortinas/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/08/13/fuerza-del-pueblo-critica-el-aumento-de-la-deuda-publica-a6037193-focus-min0.33-0.17-1200-675.jpg",
-  "huella": "9787878f07130945",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
@@ -3482,6 +3396,73 @@
   "figuras": [],
   "video": null,
   "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-23T22:19:41+00:00",
+  "tema": "Accidente de autobús y camión en autopista Joaquín Balaguer",
+  "titulo": "Seis heridos deja fuerte choque entre camión de basura y autobús en Santiago",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/23/seis-heridos-en-accidente-entre-camion-de-basura-y-autobus/3757404",
+   "https://deultimominuto.com/nacionales/choque-camion-basura-autobus/",
+   "https://deultimominuto.com/nacionales/accidente-autobus-autopista/",
+   "https://remolacha.net/2026/12/accidente-feo-en-la-autopista-joaquin-balaguer-video/"
+  ],
+  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/1dc844e8-9410-4d08-8143-1bb76c598a4e.jpg",
+  "huella": "0005246242a2e6e6",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-23T22:20:13+00:00",
+  "tema": "Draft de Reingreso de LIDOM: Estrellas eligen a Ronny Simón",
+  "titulo": "Las Estrellas escogen al campeón de bateo Ronny Simón en el inicio del draft de reingreso de la Lidom",
+  "urls": [
+   "https://www.diariolibre.com/deportes/beisbol/2026/12/23/lidom-estrellas-toman-a-ronny-simon-con-el-primer-turno/3757446",
+   "https://n.com.do/2026/12/23/equipos-de-lidom-se-refuerzan-con-24-jugadores-disponibles-en-el-draft-de-reingreso-2026/",
+   "https://n.com.do/2026/12/23/estrellas-eligen-a-ronny-simon-como-primera-seleccion-del-draft-de-reingreso-2026/",
+   "https://eldia.com.do/primera-seleccion-ronny-simon-reforzara-ofensiva-de-las-estrellas-en-el-round-robin/",
+   "https://elnacional.com.do/deportes/cuatro-clasificados-buscan-reforzarse-round-robin_589582.html",
+   "https://noticiassin.com/deportes/mas-deportes/2026/12/23/aguilas-eligen-a-wily-peralta-y-refuerzan-su-pitcheo-2195163/",
+   "https://deultimominuto.com/uncategorized/estrellas-licey-escogido-y-aguilas-seleccionan-seis-jugadores-cada-uno-en-el-draft-de-reingreso/",
+   "https://panorama.com.do/blindados-para-la-batalla-estrellas-licey-escogido-y-aguilas-definen-sus-armas-en-el-draft-de-reingreso-de-lidom/",
+   "https://remolacha.net/2026/12/round-robin-asi-quedaron-las-selecciones-del-draft-de-reingreso/",
+   "https://remolacha.net/2026/12/round-robin-draft-de-reingreso/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2024/11/22/lidom-con-bateo-oportuno-y-relevo-efectivo-los-toros-ganan-focus-0.15-0.65-1200-675.jpg",
+  "huella": "199b8b16d8952610",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-23T22:27:37+00:00",
+  "tema": "Accidente de autobús y camión en autopista Joaquín Balaguer",
+  "titulo": "Seis heridos tras choque entre un camión recolector y un autobús en autopista Joaquín Balaguer",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/23/seis-heridos-en-accidente-entre-camion-de-basura-y-autobus/3757404",
+   "https://deultimominuto.com/nacionales/choque-camion-basura-autobus/",
+   "https://deultimominuto.com/nacionales/accidente-autobus-autopista/",
+   "https://remolacha.net/2026/12/accidente-feo-en-la-autopista-joaquin-balaguer-video/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
  }
