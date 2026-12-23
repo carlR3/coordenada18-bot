@@ -3434,5 +3434,61 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-23T15:32:25+00:00",
+  "tema": "Condenan a cuatro dominicanos por estafar ancianos en EE. UU.",
+  "titulo": "Condenan en Estados Unidos a cuatro dominicanos por estafar más de 5 millones de dólares a ancianos",
+  "urls": [
+   "https://n.com.do/2026/12/23/condenan-a-cuatro-dominicanos-por-estafar-a-mas-de-400-ancianos-en-estados-unidos/",
+   "https://listindiario.com/la-republica/20261223/cuatro-dominicanos-acusados-estafar-abuelos-condenados_934785.html"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/07/13/6a5589fe14aa4.jpeg",
+  "huella": "e4b69636766464d3",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-23T15:33:01+00:00",
+  "tema": "Separación de Laura Castellanos y Rodolfo Pérez",
+  "titulo": "La comunicadora Laura Castellanos y Rodolfo Pérez confirman su separación tras 21 años de relación",
+  "urls": [
+   "https://elnuevodiario.com.do/rodolfo-perez-confirma-su-separacion-de-la-comunicadora-laura-castellanos-tras-21-anos/",
+   "https://listindiario.com/entretenimiento/farandula/20261223/laura-castellanos-separa-rodolfo-perez-21-anos-relacion-tres-hijos_934786.html"
+  ],
+  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/12/23/6b2bd6ed7a7ee.r_d.703-648-0.jpeg",
+  "huella": "2d25a42c342129e9",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-23T15:46:52+00:00",
+  "tema": "Jeremy Peña y Julia Grosso se casan en Punta Cana",
+  "titulo": "El pelotero Jeremy Peña y la futbolista Julia Grosso celebran su boda en Punta Cana",
+  "urls": [
+   "https://elnuevodiario.com.do/jeremy-pena-y-la-futbolista-julia-grosso-se-casan-en-una-ceremonia-frente-al-mar-en-punta-cana/"
+  ],
+  "figuras": [],
+  "video": "https://www.tiktok.com/@juliagrosso7/video/7721380716835015967",
+  "carril_reel": "dominicano",
+  "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
