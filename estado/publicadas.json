@@ -1,43 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-16T23:08:36+00:00",
-  "tema": "Alex Rodríguez confiesa que come sancocho de su madre casi todos los días",
-  "titulo": "Alex Rodríguez presume el sancocho de su madre y asegura que lo come diario",
-  "urls": [
-   "https://listindiario.com/entretenimiento/farandula/20261216/alex-rodriguez-comparte-debilidad-sancocho-madre_934029.html",
-   "https://remolacha.net/2026/12/arod-confiesa-que-come-sancocho-de-su-mama-casi-a-diario-video/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/12/16/6b22f7f5db173.r_d.792-708-0.jpeg",
-  "huella": "8f4f4d0797960f17",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-16T23:09:57+00:00",
-  "tema": "Fallece estudiante de Odontología de la UASD tras ser atropellada por un motorista",
-  "titulo": "Muere estudiante de Odontología de la UASD tras ser atropellada por un motorista en San Isidro",
-  "urls": [
-   "https://hoy.com.do/el-pais/keren-cruz-estudiante-odontologia-murio-imprudencia-motorista_1112061.html",
-   "https://cdn.com.do/nacionales/estudiante-de-odontologia-de-la-uasd-muere-atropellada/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/16/6b22a68aaec63.r_d.494-284-13392.jpeg",
-  "huella": "cace6664b4b494dc",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
