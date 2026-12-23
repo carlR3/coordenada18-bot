@@ -3,68 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-16T14:31:41+00:00",
-  "tema": "Detención de 16 miembros de la banda Dominican Don't Play en España",
-  "titulo": "Policía española desarticula célula de la banda Dominican Don't Play con 16 detenciones",
-  "urls": [
-   "https://www.diariolibre.com/usa/actualidad/2026/12/16/detenciones-de-dominican-dont-play-en-soria-y-otras-ciudades/3751056",
-   "https://elnacional.com.do/nacionales/caen-16-miembros-banda-juvenil-dominican-don-t-play-espana_588958.html",
-   "https://cdn.com.do/internacionales/espana-detiene-a-16-presuntos-miembros-de-dominican-dont-play/",
-   "https://remolacha.net/2026/12/detenidos-16-miembros-de-los-dominican-dont-play-en-espana/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2025/02/13/detienen-en-madrid-cabecilla-de-grupo-de-la-banda-los-trinitarios-focus-min0.18-0.15-1200-675.jpg",
-  "huella": "d6f65a2ce2faeea6",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 10,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-16T14:35:09+00:00",
-  "tema": "Incautación de 50 paquetes de marihuana en Haina procedentes de NY",
-  "titulo": "DNCD y Ministerio Público incautan 50 paquetes de presunta marihuana procedentes de Nueva York",
-  "urls": [
-   "https://n.com.do/2026/12/16/dncd-ocupa-50-paquetes-de-presunta-marihuana-ocultos-entre-ropa-y-alimentos-en-haina/",
-   "https://elnacional.com.do/nacionales/policiales/dncd-incauta-50-paquetes-marihuana-puerto-haina-oriental-procedentes-nueva-york_588970.html",
-   "https://panorama.com.do/encuentran-50-paquetes-de-marihuana-en-contenedor-del-puerto-de-haina-oriental/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-9.56.32-AM.jpeg",
-  "huella": "1451d2c0989096b2",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-16T14:38:37+00:00",
-  "tema": "Detención de 16 miembros de la banda Dominican Don't Play en España",
-  "titulo": "Policía española desarticula célula de la banda Dominican Don't Play con 16 arrestos",
-  "urls": [
-   "https://www.diariolibre.com/usa/actualidad/2026/12/16/detenciones-de-dominican-dont-play-en-soria-y-otras-ciudades/3751056",
-   "https://elnacional.com.do/nacionales/caen-16-miembros-banda-juvenil-dominican-don-t-play-espana_588958.html",
-   "https://cdn.com.do/internacionales/espana-detiene-a-16-presuntos-miembros-de-dominican-dont-play/",
-   "https://remolacha.net/2026/12/detenidos-16-miembros-de-los-dominican-dont-play-en-espana/"
-  ],
-  "figuras": [],
-  "video": "https://x.com/interiorgob/status/2133122449017372978",
-  "carril_reel": "global",
-  "carril": "ambos",
-  "viral": 10,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-16T15:25:37+00:00",
   "tema": "Avengers: Doomsday impone récord de preventa de taquillas en cines de RD",
   "titulo": "La película Avengers: Doomsday estrena en cines dominicanos marcando récord con 84 mil taquillas vendidas en preventa",
@@ -3457,6 +3395,44 @@
   "carril_reel": "global",
   "carril": "global",
   "viral": 10,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-23T14:46:47+00:00",
+  "tema": "Operativo preventivo de Navidad despliega 50,000 colaboradores",
+  "titulo": "El COE activa a más de 50 mil colaboradores para el operativo de Navidad",
+  "urls": [
+   "https://eldia.com.do/lanzamiento-de-operativo-prevencion-por-la-vida-360/",
+   "https://cdn.com.do/nacionales/coe-despliega-50000-colaboradores-en-operativo-de-navidad-y-ano-nuevo/",
+   "https://remolacha.net/2026/12/coe-despliega-desde-hoy-50-mil-miembros-en-operativo-de-navidad/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/operativo-de-Navidad-1200x675.webp",
+  "huella": "f9b03aa72570d8d8",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-23T14:51:03+00:00",
+  "tema": "Conjunto Quisqueya y Los Rosario protagonizan fiestas de fin de año",
+  "titulo": "Conjunto Quisqueya, Los Rosario y El Blachy despedirán el año este sábado en el Jaragua",
+  "urls": [
+   "https://eldia.com.do/conjunto-quisqueya-los-rosario-y-el-blachy-protagonizarann-fin-de-ano-por-adelantado/",
+   "https://deultimominuto.com/entretenimiento/conjunto-quisqueya-26/"
+  ],
+  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/Fin-de-ano-por-aelantado.jpeg",
+  "huella": "6a95357319018009",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
   "tipo": "otro"
  }
 ]
