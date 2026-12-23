@@ -3,62 +3,6 @@
   "reel": true,
   "ig_reel": true,
   "tiktok_reel": true,
-  "fecha": "2026-12-16T16:25:13+00:00",
-  "tema": "Adriano Espaillat se despide de su oficina en el Capitolio de EE. UU.",
-  "titulo": "Adriano Espaillat retira bandera dominicana del Capitolio tras concluir su gestión congresual",
-  "urls": [
-   "https://www.diariolibre.com/usa/actualidad/2026/12/16/adriano-espaillat-se-despide-de-su-oficina-en-washington/3751068",
-   "https://elnacional.com.do/nacionales/bandera-dominicana-sale-capitolio-despedida-adriano-espaillat_588977.html",
-   "https://remolacha.net/2026/12/bandera-de-adriano-espaillat/"
-  ],
-  "figuras": [],
-  "video": "https://x.com/RepEspaillat/status/2132936646844915998",
-  "carril_reel": "dominicano",
-  "carril": "dominicano",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-16T17:19:23+00:00",
-  "tema": "Arlene MC rompe en llanto tras críticas por show en Festival Presidente",
-  "titulo": "Entre lágrimas, Arlene MC responde a críticas sobre su participación en el Festival Presidente",
-  "urls": [
-   "https://listindiario.com/entretenimiento/farandula/20261216/lagrimas-arlene-mc-responde-quienes-critican-participacion-festival-presidente_933996.html",
-   "https://remolacha.net/2026/12/arlene-mc/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2025/11/09/6910cb359c18a.jpeg",
-  "huella": "9cdc92d676625bda",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-16T17:20:05+00:00",
-  "tema": "Fiscal Rosalba Ramos cuestiona controles de seguridad de DiDi tras tragedia de Francheska",
-  "titulo": "Rosalba Ramos exige a la plataforma DiDi aclarar sus controles de antecedentes tras crimen de Francheska Peralta",
-  "urls": [
-   "https://n.com.do/2026/12/16/rosalba-ramos-exige-aclarar-controles-de-didi-tras-caso-de-francheska-peralta/",
-   "https://cdn.com.do/nacionales/rosalba-ramos-pide-aclarar-los-controles-de-seguridad-de-didi/",
-   "https://deultimominuto.com/nacionales/rosalba-ramos-cuestiona-controles/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/07/Rosalba.jpg",
-  "huella": "13333b3369696cf4",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
   "fecha": "2026-12-16T17:27:11+00:00",
   "tema": "Aplazan audiencia contra médico que irrumpíó armado en fiesta de La Vega",
   "titulo": "Aplazan coerción contra médico acusado de amenazar a colegas en La Vega",
@@ -3456,5 +3400,44 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-23T17:28:14+00:00",
+  "tema": "Aumento del flujo turístico en República Dominicana que alcanza los 12 millones de visitantes",
+  "titulo": "República Dominicana supera por primera vez los 12 millones de visitantes en un año",
+  "urls": [
+   "https://acento.com.do/turismo/a-nueve-dias-de-cerrar-2026-rd-ya-supera-los-12-millones-de-visitantes-9812680.html",
+   "https://almomento.net/republica-dominicana-alcanza-12-mm-de-visitantes-en-un-ano/",
+   "https://eldinero.com.do/392662/republica-dominicana-alcanza-por-primera-vez-los-12-millones-de-visitantes-en-un-ano/"
+  ],
+  "foto": "https://media.eldinero.com.do/wp-content/uploads/2026/12/23095654/llegada-de-turistas-a-rd-4.jpg",
+  "huella": "e0e1989999e3e96b",
+  "figuras": [
+   "c1"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-23T17:30:29+00:00",
+  "tema": "Peligrosa tormenta invernal afecta EE. UU. y complica vuelos navideños",
+  "titulo": "Tormenta invernal en EE.UU. causa un muerto, apagones y afecta los desplazamientos navideños",
+  "urls": [
+   "https://noticiassin.com/estados-unidos/2026/12/23/tormenta-invernal-golpea-ee-uu-y-complica-viajes-navidenos-2194823/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2024/03/nIEVE-1200x675.jpg",
+  "huella": "8c0c0cc444050404",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
