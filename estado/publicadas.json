@@ -3479,5 +3479,60 @@
   "carril": "ambos",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-23T00:08:36+00:00",
+  "tema": "Licey gana en el debut de Vladimir Guerrero Jr.",
+  "titulo": "Vladimir Guerrero Jr. deja en suspenso su continuidad con los Tigres del Licey",
+  "urls": [
+   "https://eldia.com.do/vlad-guerrero-jr-deja-en-suspenso-cuantos-juegos-disputara-con-los-tigres-del-licey/",
+   "https://listindiario.com/el-deporte/beisbol/20261222/vladimir-guerrero-jr-refuerzo-u-500-millones-licey_934619.html",
+   "https://acento.com.do/deportes/round-robin-de-lidom-2026-2027-estos-son-los-cuatro-equipos-clasificados-9812338.html"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Vlad-3-1200x675.webp",
+  "huella": "342a33930d8d8b37",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 10,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-23T00:09:10+00:00",
+  "tema": "Defensa Pública cuestiona viabilidad de la Ley Mirabal",
+  "titulo": "Defensa Pública rechaza la Ley Mirabal y pide evaluar fallas de la Ley 24-97",
+  "urls": [
+   "https://listindiario.com/la-republica/justicia/20261222/defensa-publica-rechaza-ley-mirabal-pide-corregir-fallas-aplicacion-ley-24-97_934666.html",
+   "https://cdn.com.do/nacionales/defensa-publica-pide-evaluar-la-ley-24-97-antes-de-la-ley-mirabal/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2025/10/16/68f10c958a7c7.jpeg",
+  "huella": "22c29a8acecccccd",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
+  "tipo": "politica"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-23T00:13:17+00:00",
+  "tema": "Defensa Pública cuestiona viabilidad de la Ley Mirabal",
+  "titulo": "Defensa Pública rechaza nueva Ley Mirabal y pide revisar fallas de la Ley 24-97",
+  "urls": [
+   "https://listindiario.com/la-republica/justicia/20261222/defensa-publica-rechaza-ley-mirabal-pide-corregir-fallas-aplicacion-ley-24-97_934666.html",
+   "https://cdn.com.do/nacionales/defensa-publica-pide-evaluar-la-ley-24-97-antes-de-la-ley-mirabal/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=WP6OiXNH0Rw",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 6,
+  "tipo": "politica"
  }
 ]
