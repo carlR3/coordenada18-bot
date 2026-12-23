@@ -1,81 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-16T15:25:37+00:00",
-  "tema": "Avengers: Doomsday impone récord de preventa de taquillas en cines de RD",
-  "titulo": "La película Avengers: Doomsday estrena en cines dominicanos marcando récord con 84 mil taquillas vendidas en preventa",
-  "urls": [
-   "https://listindiario.com/entretenimiento/cine/20261215/avengers-doomsday-vende-84-000-taquillas-preventa-establece-record-rd_933945.html",
-   "https://cdn.com.do/entretenimiento/avengers-doomsday-debuta-hoy-en-rd-con-record-de-preventa/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/04/17/69e2dce87874b.r_d.1452-462-0.jpeg",
-  "huella": "15363732070f731b",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-16T15:27:46+00:00",
-  "tema": "Bolívar Valera revela que Boletrí se encuentra grave y corre riesgo de muerte súbita",
-  "titulo": "El comentarista Víctor Vargas, conocido como Boletri, será intervenido quirúrgicamente este miércoles en Santiago",
-  "urls": [
-   "https://listindiario.com/entretenimiento/farandula/20261216/bolivar-valera-sobre-salud-boletri-candidato-muerte-subita_933994.html",
-   "https://remolacha.net/2026/12/boli-sobre-salud-de-boletri/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2025/06/30/6862b2dee9315.r_d.65-424-0.jpeg",
-  "huella": "44744446c6c8c8ac",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-16T16:17:09+00:00",
-  "tema": "Aplazan coerción a médico acusado de irrumpió armado en fiesta de La Vega",
-  "titulo": "Aplazan para el viernes la coerción contra médico acusado de amenazar en La Vega",
-  "urls": [
-   "https://hoy.com.do/el-pais/caso-nutribel-hombre-irrumpio-armado-fiesta-podria-enfrentar-cinco-anos-prision_1111974.html",
-   "https://hoy.com.do/el-pais/letal-arma-incidente-nutribel-esto-dice-abogado-medico_1111845.html",
-   "https://noticiassin.com/pais/provincias/2026/12/16/aplazan-para-el-viernes-coercion-contra-medico-acusado-en-la-vega-2189828/",
-   "https://deultimominuto.com/nacionales/justicia/aplazan-para-el-viernes-medida/"
-  ],
-  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/la-vega-1200x675.webp",
-  "huella": "6b494d4d4d5d692b",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-16T16:18:48+00:00",
-  "tema": "Adriano Espaillat se despide de su oficina en el Capitolio de EE. UU.",
-  "titulo": "Adriano Espaillat retira la bandera dominicana del Capitolio tras concluir diez años de gestión congresual",
-  "urls": [
-   "https://www.diariolibre.com/usa/actualidad/2026/12/16/adriano-espaillat-se-despide-de-su-oficina-en-washington/3751068",
-   "https://elnacional.com.do/nacionales/bandera-dominicana-sale-capitolio-despedida-adriano-espaillat_588977.html",
-   "https://remolacha.net/2026/12/bandera-de-adriano-espaillat/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/11/27/adriano-espaillat-dedica-orden-de-duarte-a-su-abuela-y-los-dominicano-e8000caa-focus-0.15-0.38-1200-675.jpg",
-  "huella": "3616161634242c26",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
   "reel": true,
   "ig_reel": true,
   "tiktok_reel": true,
@@ -3490,5 +3414,47 @@
   "carril": "ambos",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-23T16:29:07+00:00",
+  "tema": "Gobernadora de Nueva York indulta al rapero 50 Cent por delitos de 1994",
+  "titulo": "Gobernadora de Nueva York concede indulto al rapero 50 Cent por antiguos delitos de drogas",
+  "urls": [
+   "https://listindiario.com/entretenimiento/urbano/20261223/gobernadora-nueva-york-indulta-rapero-50-cent-dos-delitos-drogas-1994_934779.html",
+   "https://remolacha.net/2026/12/indultan-a-50-cent/",
+   "https://www.diariolibre.com/revista/musica/2026/12/23/rapero-50-cent-recibe-perdon-por-dos-delitos-de-drogas-de-1994/3757132"
+  ],
+  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2023/08/30/64ef6d9caf7c2.r_d.60-156-0.jpeg",
+  "huella": "652d52170d0f0c0c",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-23T16:30:32+00:00",
+  "tema": "Peajes gratis en todo el país durante Nochebuena y fin de año",
+  "titulo": "RD Vial establece paso libre en peajes durante Nochebuena y Fin de Año",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/ciudad/2026/12/23/peajes-gratis-en-nochebuena-y-fin-de-ano-horarios-en-rd/3757142",
+   "https://hoy.com.do/el-pais/peajes-pais-seran-gratis-24-31-diciembre-horarios-detalles_1112696.html",
+   "https://eldia.com.do/peajes-de-todo-el-pais-seran-gratis-el-24-y-el-31-de-diciembre-desde-las-600-de-la-manana-de-cada-dia/",
+   "https://listindiario.com/la-republica/provincias/20261223/pejaes-seran-gratis-25-31-diciembre-pais_934791.html",
+   "https://acento.com.do/economia/peajes-estaran-gratis-durante-24-horas-en-nochebuena-y-ano-nuevo-9812858.html",
+   "https://panorama.com.do/peajes-seran-gratis-24-y-31-de-diciembre/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2bde8944df1.jpeg",
+  "huella": "475aca9399daaa9b",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "institucional"
  }
 ]
