@@ -2,24 +2,6 @@
  {
   "reel": false,
   "ig_img": true,
-  "fecha": "2026-12-16T18:19:00+00:00",
-  "tema": "Joven gana RD$40 millones en Loto online",
-  "titulo": "Joven de 23 años gana 40 millones de pesos en el Loto jugando por internet",
-  "urls": [
-   "https://elnacional.com.do/nacionales/joven-gano-rd-40-millones-quiere-abrirse-camino-cosmetologia_588993.html",
-   "https://noticiassin.com/pais/nacional/2026/12/16/joven-gana-rd40-millones-y-hace-historia-con-loto-de-leidsa-en-linea-2189867/"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/16/6b22c8e98e094.png",
-  "huella": "d0d2b290b030b0f1",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-16T20:11:59+00:00",
   "tema": "Prisión preventiva a dos hombres por alterar imagen de Abinader con IA",
@@ -3419,6 +3401,61 @@
   "video": null,
   "carril": "global",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-23T19:34:26+00:00",
+  "tema": "Unión Europea enviará ayuda de emergencia a Haití por violencia",
+  "titulo": "La Unión Europea envía ayuda de emergencia de 900 mil euros por crisis en Haití",
+  "urls": [
+   "https://hoy.com.do/el-mundo/haiti/ue-enviara-ayuda-emergencia-crisis-haiti_1112658.html",
+   "https://almomento.net/ue-enviara-ayuda-de-emergencia-por-crisis-de-haiti/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3a2dd6921.r_d.408-276-14705.jpeg",
+  "huella": "88cb5259f832791c",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-23T19:35:01+00:00",
+  "tema": "ONU pide diálogo urgente a EE. UU. y Cuba ante creciente tensión",
+  "titulo": "ONU pide diálogo ante escalada de tensiones y retórica sobre la situación en Cuba",
+  "urls": [
+   "https://eldia.com.do/secretario-general-de-la-onu-pide-dialogo-ante-la-escalada-de-la-retorica-sobre-cuba/",
+   "https://deultimominuto.com/internacionales/guterres-pide-dialogo/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Guterres-pide-dialogo-ante-escalada-retorica-sobre-cuba--1200x675.webp",
+  "huella": "6d672665c7c7cbc9",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-23T19:42:09+00:00",
+  "tema": "Trump niega plan inmediato sobre Irán y cae precio del petróleo",
+  "titulo": "Trump afirma que no hay planes inmediatos sobre el conflicto militar en Irán",
+  "urls": [
+   "https://almomento.net/trump-dice-que-no-hay-plan-inmediato-sobre-iran/",
+   "https://eldinero.com.do/392671/el-petroleo-de-texas-baja-3-08-despues-de-que-trump-dijera-que-no-hay-un-plan-sobre-iran/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=eOhO27G10Po",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 7,
   "tipo": "otro"
  }
 ]
