@@ -3432,5 +3432,57 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-23T21:19:14+00:00",
+  "tema": "Cancillería confirma la muerte de dos dominicanos que viajaron a Rusia por ofertas laborales",
+  "titulo": "Cancillería confirma que dos dominicanos murieron en Rusia tras viajar por ofertas de trabajo en la guerra",
+  "urls": [
+   "https://www.diariolibre.com/politica/gobierno/2026/12/23/dos-dominicanos-mueren-tras-viajar-a-rusia-por-ofertas-laborales/3757339",
+   "https://n.com.do/2026/12/23/mirex-registra-63-casos-de-dominicanos-en-rusia-confirma-12-retornos/",
+   "https://hoy.com.do/el-pais/fallecen-dos-dominicanos-viajaron-rusia-ofertas-trabajo-medio-guerra_1112707.html",
+   "https://hoy.com.do/el-pais/rusia-mami-ora-mi-mensaje-dominicano-teme-vida_1105036.html",
+   "https://eldia.com.do/mirex-confirma-fallecimiento-de-2-dominicanos-en-rusia-mientras-gestiona-el-regreso-de-otros-ocho-ciudadanos/",
+   "https://elnacional.com.do/nacionales/cancilleria-confirma-muerte-dos-dominicanos-viajaron-rusia-trabajo_589590.html",
+   "https://listindiario.com/la-republica/gobierno/20261223/cancilleria-dice-gestionado-retorno-12-dominicanos-pais-rusia_934813.html",
+   "https://acento.com.do/economia/cancilleria-facilita-el-regreso-de-12-dominicanos-desde-rusia-y-gestiona-la-salida-de-otros-ocho-9812948.html",
+   "https://cdn.com.do/nacionales/cancilleria-confirma-muerte-de-dos-dominicanos-en-rusia/",
+   "https://cdn.com.do/nacionales/doce-dominicanos-regresaron-de-rusia-mirex-gestiona-otros-ocho/",
+   "https://deultimominuto.com/nacionales/mirex-logra-retorno-de-12/",
+   "https://almomento.net/cancilleria-logra-retornar-a-12-dominicanos-combatian-en-rusia/",
+   "https://eldinero.com.do/392743/mirex-informa-12-dominicanos-han-retornado-a-rd-tras-pelear-en-rusia-y-gestiona-regreso-de-otros-ocho/",
+   "https://panorama.com.do/mirex-afirma-ha-retornado-12-dominicanos-desde-rusia-de-63-casos-recibidos-y-gestiona-el-regreso-de-otros-ocho/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/10/20/6ad7973b88e63.jpeg",
+  "huella": "7b66c7676d682637",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 10,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-23T21:20:13+00:00",
+  "tema": "La última superluna del año iluminará el cielo en Nochebuena",
+  "titulo": "La última superluna del año iluminará República Dominicana este 23 de diciembre con un brillo especial",
+  "urls": [
+   "https://hoy.com.do/vivir/ultima-superluna-ano-iluminara-cielo-diciembre-hora-verla-rd_1112704.html",
+   "https://hoy.com.do/vivir/superluna-noviembre-iluminara-cielo-tres-noches-consecutivas_1109790.html",
+   "https://elnacional.com.do/fama-y-vida/ciencia-y-tecnologia/superluna-grande-nueve-anos-iluminara-nochebuena_589581.html",
+   "https://remolacha.net/2026/12/superluna-5/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/08/28/6a917fcc535bf.webp",
+  "huella": "4d9d360606268e1d",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
