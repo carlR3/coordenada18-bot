@@ -3389,5 +3389,43 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-24T17:24:19+00:00",
+  "tema": "Mueren dos hombres por rabia humana tras mordeduras de perros en San Juan",
+  "titulo": "Confirman la muerte de dos hombres por rabia tras ser mordidos por sus perros en San Juan",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/24/rabia-en-perros-no-vacunados-causa-muertes-en-san-juan/3758028",
+   "https://deultimominuto.com/nacionales/rabia-mueren-dos-hombres-perros/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/24/rabia-en-perros-no-vacunados-causa-muertes-en-san-juan-389880df-focus-0-0-1200-675.jpg",
+  "huella": "3310cc6b696961f1",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-24T17:26:08+00:00",
+  "tema": "Arrestan a asaltantes de mensajeros y madre de uno intenta frenar traslado",
+  "titulo": "Apresan a tres presuntos asaltantes de mensajeros tras operativo policial en Los Mina",
+  "urls": [
+   "https://n.com.do/2026/12/24/policia-arresta-tres-presuntos-asaltantes-de-mensajeros-incluidos-dos-adolescentes-en-sde/",
+   "https://hoy.com.do/el-pais/asaltaban-mensajeros-detenidos-madre-intento-impedir-traslado_1112779.html",
+   "https://panorama.com.do/arrestan-dos-menores-y-un-adulto-que-se-dedicaban-a-asaltar-mensajeros/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/ROBO-e1798123686365.webp",
+  "huella": "090d4d4dc94f4765",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
