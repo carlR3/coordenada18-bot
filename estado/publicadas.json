@@ -3368,5 +3368,70 @@
   "carril": "dominicano",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-24T01:40:55+00:00",
+  "tema": "Bukele anuncia el regreso de 293 militares salvadoreños desplegados en Haití y su relevo",
+  "titulo": "Regresan a El Salvador 293 militares que estaban desplegados en la misión de Haití",
+  "urls": [
+   "https://www.diariolibre.com/mundo/america-latina/2026/12/23/regresan-a-el-salvador-293-militares-desplegados-en-haiti/3757488",
+   "https://hoy.com.do/el-mundo/293-soldados-salvadorenos-abandonan-mision-haiti-bukele-anuncia-reemplazo_1112726.html",
+   "https://elnacional.com.do/nacionales/bukele-informa-retorno-voluntario-otros-293-militares-haiti_589597.html",
+   "https://listindiario.com/las-mundiales/america/20261223/bukele-293-soldados-salvadorenos-mision-haiti-decidieron-regresar-salvador_934877.html",
+   "https://deultimominuto.com/internacionales/bukele-293-soldados/",
+   "https://remolacha.net/2026/12/militares-salvadorenos-2/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/11/04/la-onu-aclara-el-alcance-de-la-ofensiva-salvadorena-en-haiti-65c931b8-focus-0-0-1200-675.jpg",
+  "huella": "193849686969690e",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-24T01:43:20+00:00",
+  "tema": "Empresario absuelto en caso Los Tres Brazos demanda al Estado por RD$200 millones",
+  "titulo": "José De Pool Dominici demanda al Estado por 200 millones de pesos tras su absolución definitiva",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/23/demanda-de-jose-de-pool-dominici-por-rd200-millones/3757550",
+   "https://eldia.com.do/jose-de-pool-dominici-reclama-rd200-millones-al-estado-por-proceso-penal/",
+   "https://almomento.net/demandan-al-estado-rd200-millones-por-caso-los-tres-brazos/",
+   "https://panorama.com.do/empresario-demanda-al-estado-por-rd200-millones-tras-quedar-absuelto-en-caso-los-tres-brazos/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/23/demanda-de-jose-de-pool-dominici-por-rd200-millones-189ad9d3-focus-0.24-0.51-1200-675.jpg",
+  "huella": "6626f6f7e7a78e0c",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-24T01:46:38+00:00",
+  "tema": "Bukele anuncia el regreso de 293 militares salvadoreños desplegados en Haití y su relevo",
+  "titulo": "293 militares salvadoreños regresan desde Haití y son relevados por nuevos voluntarios, informó Bukele",
+  "urls": [
+   "https://www.diariolibre.com/mundo/america-latina/2026/12/23/regresan-a-el-salvador-293-militares-desplegados-en-haiti/3757488",
+   "https://hoy.com.do/el-mundo/293-soldados-salvadorenos-abandonan-mision-haiti-bukele-anuncia-reemplazo_1112726.html",
+   "https://elnacional.com.do/nacionales/bukele-informa-retorno-voluntario-otros-293-militares-haiti_589597.html",
+   "https://listindiario.com/las-mundiales/america/20261223/bukele-293-soldados-salvadorenos-mision-haiti-decidieron-regresar-salvador_934877.html",
+   "https://deultimominuto.com/internacionales/bukele-293-soldados/",
+   "https://remolacha.net/2026/12/militares-salvadorenos-2/"
+  ],
+  "figuras": [],
+  "video": "https://x.com/nayibbukele/status/2135835231500505516",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
