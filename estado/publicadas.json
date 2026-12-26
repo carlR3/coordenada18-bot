@@ -2957,5 +2957,43 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fecha": "2026-12-26T06:31:00+00:00",
+  "tema": "Vaguada provocará lluvias y ráfagas de viento en varias provincias",
+  "titulo": "El COE declara alerta verde en toda la costa atlántica por oleaje peligroso",
+  "urls": [
+   "https://listindiario.com/la-republica/provincias/20261225/coe-coloca-alerta-verde-toda-linea-costera-atlantica-republica-dominicana_935048.html",
+   "https://noticiassin.com/pais/nacional/2026/12/25/coe-declara-alerta-verde-en-toda-la-costa-atlantica-por-oleaje-peligroso-2195795/",
+   "https://almomento.net/coe-declara-alerta-para-la-costa-atlantica-por-el-oleaje-peligroso/",
+   "https://panorama.com.do/el-coe-coloca-en-alerta-verde-la-costa-atlantica-por-oleaje-peligroso/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/08/16/6a81bd1064005.jpeg",
+  "huella": "e7efefffff7febeb",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-26T06:33:38+00:00",
+  "tema": "Merenguero Ala Jazá es sometido a una cirugía de emergencia",
+  "titulo": "El merenguero urbano Ala Jazá fue operado de apendicitis y pausa su agenda",
+  "urls": [
+   "https://hoy.com.do/vivir/alegria/ala-jaza-sometido-cirugia-esto-sobre-salud_1112850.html",
+   "https://listindiario.com/entretenimiento/musica/20261225/ala-jaza-pausa-agenda-31-diciembre-operado-apendicitis_935031.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/05/690b67e5a9285.jpeg",
+  "huella": "125232b1a931b1b1",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
