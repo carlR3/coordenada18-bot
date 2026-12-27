@@ -3,104 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_historia": true,
-  "fecha": "2026-12-19T23:02:03+00:00",
-  "tema": "Will Smith se sincera sobre las dificultades en su matrimonio con Jada Pinkett",
-  "titulo": "El actor Will Smith admite las dificultades de su matrimonio con Jada Pinkett",
-  "urls": [
-   "https://n.com.do/2026/12/19/no-ha-sido-facil-will-smith-habla-sobre-su-matrimonio-con-jada-pinkett/",
-   "https://cdn.com.do/en-desarrollo/will-smith-reconoce-los-retos-de-su-matrimonio-con-jada-pinkett/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/Will.webp",
-  "huella": "212121254526464f",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-19T23:02:36+00:00",
-  "tema": "Película 'Avengers: Doomsday' rompe récord con 180 millones en taquilla",
-  "titulo": "Avengers: Doomsday rompe récord histórico con 180 millones de dólares en taquilla norteamericana",
-  "urls": [
-   "https://listindiario.com/entretenimiento/cine/20261219/avengers-doomsday-rompe-record-taquilla-us-180-millones-recaudados_934357.html",
-   "https://panorama.com.do/avengers-doomsday-rompe-record-de-taquilla-con-us180-millones-recaudados/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/17/6b244867ec767.jpeg",
-  "huella": "52da19393909091d",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-20T01:27:37+00:00",
-  "tema": "Pitbull encabezará el Carnaval de Barranquilla 2027",
-  "titulo": "El cantante Pitbull encabezará el SuperMetro Concierto del Carnaval de Barranquilla en 2027",
-  "urls": [
-   "https://eldia.com.do/pitbull-encabezara-el-gran-concierto-del-carnaval-de-barranquilla-el-6-de-febrero-de-2027/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2020/01/pitbull-maestro-de-premios-lo-nuestro-801312-e1578963908675-1200x675.webp",
-  "huella": "56262b4b4b4b6b4b",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 6,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_historia": true,
-  "fecha": "2026-12-20T01:28:13+00:00",
-  "tema": "Dominicanos conquistan seis medallas en Mundial de Robótica",
-  "titulo": "Delegación dominicana conquista seis medallas en el Mundial de Robótica celebrado en Puerto Rico",
-  "urls": [
-   "https://hoy.com.do/vivir/equipo-dominicano-kinesis-conquista-premio-especial-mundial-robotic_1112400.html",
-   "https://listindiario.com/la-republica/20261219/seis-medallas-republica-dominicana-mundial-robotica_934344.html"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/19/6b26b24bec9cf.jpeg",
-  "huella": "0141a9e1a0acc898",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 6,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-20T01:34:22+00:00",
-  "tema": "Trevor Bauer expulsado y multado por LIDOM tras polémica por sustancia pegajosa",
-  "titulo": "Lidom suspende por un partido y multa con 20 mil pesos al lanzador Trevor Bauer",
-  "urls": [
-   "https://www.diariolibre.com/deportes/beisbol/2026/12/19/lidom-suspende-a-trevor-bauer-por-un-partido-y-lo-multa-con-rd20000/3754322",
-   "https://hoy.com.do/deportes/beisbol/trevor-bauer-sancionado-lidom-ocurrio-partido_1112398.html",
-   "https://eldia.com.do/trevor-bauer-niega-sustancias-en-su-guante-y-cuestiona-expulsion-en-lidom/",
-   "https://eldia.com.do/lidom-suspende-al-lanzador-de-las-estrellas-trevor-bauer/",
-   "https://elnacional.com.do/deportes/lidom-multa-trevor-bauer-20-mil-pesos-suspension-partido-sustancia-pegajosa_589264.html",
-   "https://acento.com.do/deportes/lidom-suspende-a-trevor-bauer-por-uso-de-sustancia-pegajosa-en-el-guante-9811165.html",
-   "https://remolacha.net/2026/12/trevor-bauer-8/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "global",
-  "carril": "ambos",
-  "viral": 10,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
   "fecha": "2026-12-20T03:09:15+00:00",
   "tema": "Melania Trump niega categóricamente vínculos con los archivos de Jeffrey Epstein",
   "titulo": "niega tener vínculos con archivos de",
@@ -2729,6 +2631,51 @@
   "video": null,
   "carril": "ambos",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-27T01:58:46+00:00",
+  "tema": "Fefita La Grande critica que no dejaran cantar a Justin La Voz en discoteca de Tenares",
+  "titulo": "Polémica en Tenares luego de que un cantante menor de edad interpretara sus temas fuera de discoteca",
+  "urls": [
+   "https://n.com.do/2026/12/26/gold-club-comunicado-justin-la-voz-menor-de-edad/",
+   "https://eldia.com.do/cumplir-con-la-ley-y-con-el-publico-gold-club-explica-por-que-impidio-entrada-de-justin-la-voz/",
+   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/tenian-buscar-forma-digna-fefita-critica-ocurrido-justin-voz_589734.html",
+   "https://listindiario.com/entretenimiento/farandula/20261226/fefita-grande-considera-humillacion-merenguero-menor-edad-haya-cantado-fuera-discoteca_935080.html",
+   "https://listindiario.com/entretenimiento/conciertos/20261226/gold-club-aclara-jostin-voz-canto-fuera-discoteca-minoria-edad_935099.html",
+   "https://remolacha.net/2026/12/justin-la-voz/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2ff16310735.r_d.584-370-0.jpeg",
+  "huella": "589999ad8dc586a6",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-27T01:59:38+00:00",
+  "tema": "Decomisan en República Dominicana más de 70,000 galones de diésel con destino a Cuba",
+  "titulo": "Decomisan en Haina 70,200 galones de diésel valorados en más de 31 millones de pesos con destino a Cuba",
+  "urls": [
+   "https://elnacional.com.do/economia/decomisan-haina-70-200-galones-diesel-destino-cuba-valorados-rd-31-6-millones_589743.html",
+   "https://listindiario.com/la-republica/20261226/micm-ceccom-decomisan-70-200-galones-diesel-destino-cuba_935078.html",
+   "https://acento.com.do/economia/autoridades-retienen-70200-galones-de-diesel-vinculados-a-buque-con-destino-a-cuba-9814002.html",
+   "https://almomento.net/republica-dominicana-reporta-decomiso-diesel-destino-a-cuba/",
+   "https://eldinero.com.do/392916/republica-dominicana-decomisa-70200-galones-de-diesel-con-destino-a-cuba/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/26/6b301e55e2719.r_d.640-479-9375.jpeg",
+  "huella": "3a3ae15557b2b05b",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9,
   "tipo": "otro"
  }
 ]
