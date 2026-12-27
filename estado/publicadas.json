@@ -3,27 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_historia": true,
-  "fecha": "2026-12-20T03:09:15+00:00",
-  "tema": "Melania Trump niega categóricamente vínculos con los archivos de Jeffrey Epstein",
-  "titulo": "niega tener vínculos con archivos de",
-  "urls": [
-   "https://www.diariolibre.com/usa/actualidad/2026/12/19/melania-trump-niega-vinculos-en-archivos-jeffrey-epstein/3754333",
-   "https://n.com.do/2026/12/19/melania-trump-rechaza-acusaciones-archivos-epstein/",
-   "https://elnacional.com.do/mundo/melania-trump-niega-vinculos-comprometedores-archivos-epstein_589260.html",
-   "https://almomento.net/melania-trump-rechaza-una-supuesta-vinculacion-a-epstein/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/image-2026-12-19T215859.459.webp",
-  "huella": "333332696968d9d9",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
   "fecha": "2026-12-20T14:29:09+00:00",
   "tema": "Ataque masivo con drones y misiles al puente de Crimea",
   "titulo": "Ucrania lanza ofensiva masiva con más de 200 drones y misiles contra el puente de Crimea",
@@ -2677,5 +2656,49 @@
   "carril": "ambos",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-27T06:24:10+00:00",
+  "tema": "COE reporta 19 fallecidos durante el operativo de Navidad",
+  "titulo": "El COE reporta 19 fallecidos durante el operativo de Nochebuena y Navidad en todo el país",
+  "urls": [
+   "https://elnuevodiario.com.do/19-personas-fellecieron-durante-operativo-de-nochebuena-y-navidad-en-rd-segun-el-coe/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Coe-1-1.jpeg?crop=0px%2C52px%2C1280px%2C672px&resize=1200%2C630&quality=100&ssl=1",
+  "huella": "0f0d311b1b5bd1d8",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-27T06:24:35+00:00",
+  "tema": "Presidente de Cuba afirma que la isla está preparada ante amenazas de EE. UU.",
+  "titulo": "Presidente de Cuba afirma que no habrá rendición ante eventuales agresiones militares de Estados Unidos.",
+  "urls": [
+   "https://n.com.do/2026/12/26/iaz-canel-cuba-no-se-rendira-amenazas-estados-unidos/",
+   "https://n.com.do/2026/12/26/cuba-responde-amenazas-eeuu-fuerzas-armadas/",
+   "https://elnacional.com.do/mundo/diaz-canel-asegura-habra-rendicion-sorpresas-cuba-amenazas-ee-uu_589745.html",
+   "https://listindiario.com/las-mundiales/20261226/presidente-cuba-asegura-isla-rendira-agresion-eeuu_935133.html",
+   "https://listindiario.com/las-mundiales/el-caribe/20261226/cuba-rechaza-amenaza-advierte-pretexto-posible-agresion-militar-eeuu_935128.html",
+   "https://noticiassin.com/mundo/america/2026/12/26/cuba-rechaza-ser-una-amenaza-y-advierte-sobre-agresion-de-eeuu-2196072/",
+   "https://noticiassin.com/mundo/cuba/2026/12/26/far-cita-a-fidel-cuba-resistira-una-agresion-de-ee-uu-2196053/",
+   "https://cdn.com.do/internacionales/diaz-canel-asegura-que-cuba-no-se-rendira-ante-ee-uu/",
+   "https://deultimominuto.com/internacionales/agresion-cuba-estados-unidos/",
+   "https://panorama.com.do/diaz-canel-asegura-que-no-habra-rendicion-ni-sorpresas-en-cuba-tras-amenazas-de-ee-uu/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/image-2026-12-26T214031.820.webp",
+  "huella": "a1d95bbb59595cf6",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "politica"
  }
 ]
