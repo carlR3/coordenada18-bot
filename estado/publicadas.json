@@ -2407,5 +2407,25 @@
   "carril": "global",
   "viral": 7,
   "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-28T10:46:08+00:00",
+  "tema": "República Dominicana cierra el 2026 con récords de inversión y flujo de turistas",
+  "titulo": "Miches alcanza una inversión turística de 1,250 millones de dólares con cinco hoteles en operación",
+  "urls": [
+   "https://hoy.com.do/economia/encuentro-economico/miches-acumula-inversion-turistica-us-1-250-mm_1112915.html",
+   "https://hoy.com.do/economia/encuentro-economico/buscan-posicionar-a-miches-como-destino-turistico-sostenible_1112917.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/27/6b31a90fbe53c.jpeg",
+  "huella": "bceb3f3d3b1ed2dc",
+  "figuras": [
+   "c1"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
+  "tipo": "institucional"
  }
 ]
