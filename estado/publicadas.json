@@ -2512,5 +2512,46 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-28T19:43:49+00:00",
+  "tema": "Joven muere baleada por su pareja en Haina y lo hallan sin vida",
+  "titulo": "Una mujer muere a tiros en Haina y su pareja es hallada sin vida",
+  "urls": [
+   "https://eldia.com.do/muere-mujer-a-tiros-en-haina-su-pareja-es-encontrada-sin-vida-en-los-alcarrizos/",
+   "https://acento.com.do/actualidad/mujer-muere-tras-ser-baleada-por-su-pareja-en-haina-hombre-fue-hallado-muerto-en-los-alcarrizos-9814816.html",
+   "https://deultimominuto.com/nacionales/hombre-senalado-por-la-muerte/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-28T19:46:49+00:00",
+  "tema": "Ataque de EE. UU. a Cuba y tensión regional",
+  "titulo": "Ataque de Estados Unidos a instalaciones militares en Cuba desata tensión regional y ruptura diplomática",
+  "urls": [
+   "https://elnuevodiario.com.do/ataque-de-estados-unidos-a-cuba-desata-choque-entre-trump-y-el-congreso/",
+   "https://hoy.com.do/el-mundo/ee-uu-ataca-cuba-testigos-sintieron-explosiones-habana_1112969.html",
+   "https://hoy.com.do/el-mundo/bombas-pequenas-cazas-f-35-asi-ataque-eeuu-cuba_1113002.html",
+   "https://acento.com.do/france24/estados-unidos-lanza-un-ataque-de-precision-en-cuba-contra-instalaciones-militares-en-la-habana-9814859.html",
+   "https://acento.com.do/bbc-news-mundo/cuba-rompe-relaciones-diplomaticas-con-ee-uu-luego-del-ataque-limitado-que-causo-un-herido-9814823.html",
+   "https://almomento.net/eeuu-ataco-cuba-con-cazas-f-35-y-bombas-de-pequeno-diametro/",
+   "https://eldinero.com.do/392923/trump-anuncia-que-estados-unidos-ha-lanzado-un-ataque-de-precision-contra-cuba/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 10,
+  "tipo": "otro"
  }
 ]
