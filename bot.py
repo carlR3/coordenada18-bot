@@ -2551,11 +2551,12 @@ _VACIAS = {"para", "como", "este", "esta", "estos", "estas", "tras", "sobre", "e
            "millones", "caso", "informo", "informa", "semana", "hoyo", "este", "otros", "otras", "donde"}
 
 
-# Palabras que salen en casi todas las noticias de Haití y El Salvador: que dos las compartan no quiere decir que
+# Palabras que salen en casi todas las noticias de Haití, El Salvador y Cuba: que dos las compartan no quiere decir que
 # sean la misma (si no, después de un reel de Haití se bloqueaban por 2 días las noticias nuevas de Haití)
 _COMUNES_FB = {"haiti", "haitiano", "haitiana", "haitianos", "haitianas", "bukele", "nayib", "salvador", "salvadoreno",
                "salvadorena", "salvadorenos", "salvadorenas", "pandilla", "pandillas", "pandilleros", "militar",
-               "militares", "soldados", "tropas", "fuerzas", "ejercito", "carrefour", "puerto", "principe", "operativo"}
+               "militares", "soldados", "tropas", "fuerzas", "ejercito", "carrefour", "puerto", "principe", "operativo",
+               "cuba", "cubano", "cubana", "cubanos", "cubanas", "habana", "ataque", "ataques", "estados", "unidos"}
 
 
 def mismo_tema(p, r):
