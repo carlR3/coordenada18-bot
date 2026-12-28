@@ -1,25 +1,6 @@
 [
  {
   "reel": false,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-21T23:16:09+00:00",
-  "tema": "Adolescentes muertas en Haina eran usadas como señuelo",
-  "titulo": "Policía aclara que adolescentes de Haina eran señuelos en asaltos y cuatro personas están detenidas",
-  "urls": [
-   "https://eldia.com.do/adolescentes-muerta-y-herida-en-haina-eran-utilizadas-como-senuelo-para-atraer-motoconchistas-y-asaltarlos-segun-la-policia/",
-   "https://listindiario.com/la-republica/20261221/giro-supuesto-asalto-dos-adolescentes-haina_934454.html"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Joven-muerta-en-Asalto-1200x675.webp",
-  "huella": "d0d2cdccc4e4e6e6",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_historia": true,
   "fecha": "2026-12-22T00:08:43+00:00",
   "tema": "Inauguración de la renovada Ciudad Colonial tras años de trabajos",
@@ -2597,6 +2578,63 @@
   "figuras": [],
   "video": null,
   "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-28T23:40:09+00:00",
+  "tema": "Anuncian peloteros galardonados en premios de Lidom",
+  "titulo": "La LIDOM arranca este martes la entrega de galardones a los destacados de la temporada",
+  "urls": [
+   "https://n.com.do/2026/12/28/ronny-simon-luis-pena-y-robinson-martinez-entre-los-que-seran-reconocidos-en-premios-lidom/",
+   "https://elnuevodiario.com.do/simon-peralta-liranzo-y-borg-acaparan-premios-de-la-temporada-regular-el-pelotero-estrella-de-la-semana/",
+   "https://deultimominuto.com/uncategorized/lidom-anunciara-desde-este-martes-los-ganadores-de-los-premios-del-campeonato-2026-2027/",
+   "https://panorama.com.do/simon-peralta-liranzo-y-borg-acaparan-premios-de-la-temporada-regular-el-pelotero-estrella-de-la-semana/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=lyPzQk8_hQ4",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-28T23:46:20+00:00",
+  "tema": "Trump anuncia nuevo proceso legal contra Nicolás Maduro",
+  "titulo": "Estados Unidos prepara un nuevo proceso judicial contra Nicolás Maduro en la ciudad de Miami",
+  "urls": [
+   "https://www.diariolibre.com/mundo/america-latina/2026/12/28/trump-anuncia-procedimiento-legal-contra-maduro-por-narcotrafico/3760588",
+   "https://n.com.do/2026/12/28/trump-anuncia-nuevo-proceso-judicial-contra-nicolas-maduro-por-supuesta-liberacion-de-presos/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Nicolas_Maduro_Cilia_Flores.webp",
+  "huella": "49599b9757dfdfd9",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-28T23:46:43+00:00",
+  "tema": "MrBeast revela que ganó US$3.7 millones con su video de El juego del calamar",
+  "titulo": "MrBeast revela que ganó 3.7 millones de dólares con su video de El juego del calamar",
+  "urls": [
+   "https://remolacha.net/2026/12/mrbeast-1000-millones-de-vistas/"
+  ],
+  "foto": "https://remolacha.net/wp-content/uploads/2026/12/MrBeast.png",
+  "huella": "65172af2c74df6c8",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
   "viral": 8,
   "tipo": "otro"
  }
