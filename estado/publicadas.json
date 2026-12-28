@@ -3,46 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-21T14:26:51+00:00",
-  "tema": "Ocupan 199 botones funerarios rellenos de cocaína con destino a Francia",
-  "titulo": "La DNCD incauta 199 botones funerarios con presunta cocaína que tenían como destino final a Francia",
-  "urls": [
-   "https://n.com.do/2026/12/21/la-droga-se-viste-de-luto-ocupan-199-botones-funerarios-con-presunta-cocaina/",
-   "https://cdn.com.do/nacionales/dncd-incauta-199-laminas-de-presunta-cocaina-con-destino-a-francia/",
-   "https://panorama.com.do/dncd-incauta-199-botones-funerarios-llenos-de-cocaina-con-destino-a-francia/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/Cocaina.jpg",
-  "huella": "2fcdccccf1b3bbb3",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-21T14:32:26+00:00",
-  "tema": "Ocupan 199 botones funerarios rellenos de cocaína con destino a Francia",
-  "titulo": "Confiscan 199 botones funerarios con presunta cocaína en una empresa de envíos hacia Francia",
-  "urls": [
-   "https://n.com.do/2026/12/21/la-droga-se-viste-de-luto-ocupan-199-botones-funerarios-con-presunta-cocaina/",
-   "https://cdn.com.do/nacionales/dncd-incauta-199-laminas-de-presunta-cocaina-con-destino-a-francia/",
-   "https://panorama.com.do/dncd-incauta-199-botones-funerarios-llenos-de-cocaina-con-destino-a-francia/"
-  ],
-  "figuras": [],
-  "video": "https://n.com.do/2026/12/21/la-droga-se-viste-de-luto-ocupan-199-botones-funerarios-con-presunta-cocaina/",
-  "carril_reel": "dominicano",
-  "carril": "ambos",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-21T16:25:37+00:00",
   "tema": "Dominicano Kevin Bryan Solano figura entre los 10 más buscados por la Policía en España",
   "titulo": "Kevin Solano Cruz, entre los 10 fugitivos más buscados por la Policía en España",
@@ -2426,6 +2386,91 @@
   "video": null,
   "carril": "dominicano",
   "viral": 6,
+  "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-28T15:22:38+00:00",
+  "tema": "Leones vencen al Licey y Estrellas a las Águilas en inicio del Round Robin",
+  "titulo": "Estrellas Orientales y Leones del Escogido triunfan en inicio del Round Robin 2026-2027",
+  "urls": [
+   "https://n.com.do/2026/12/28/robles-encabeza-triunfo-7-4-de-leones-sobre-licey-en-inicio-del-round-robin/",
+   "https://n.com.do/2026/12/28/cano-y-mateo-impulsan-triunfo-5-1-de-estrellas-ante-aguilas-en-round-robin/",
+   "https://listindiario.com/el-deporte/beisbol/20261227/cano-mateo-conducen-estrellas-sobre-aguilas_935216.html",
+   "https://deultimominuto.com/deportes/beisbol/estrellas-y-leones-comienzan-con-victorias-el-round-robin/",
+   "https://almomento.net/leones-vencen-licey-y-estrellas-a-las-aguilas-en-el-round-robin/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-28T15:23:51+00:00",
+  "tema": "Cuba rompe relaciones diplomáticas con EE. UU. tras ataque militar en La Habana",
+  "titulo": "Cuba rompe relaciones diplomáticas con Estados Unidos tras un ataque militar en La Habana",
+  "urls": [
+   "https://n.com.do/2026/12/28/cuba-rompe-relaciones-diplomaticas-estados-unidos/",
+   "https://listindiario.com/las-mundiales/20261228/cuba-rompe-relaciones-diplomaticas-ee-uu-ataque-militar-habana_935274.html",
+   "https://noticiassin.com/mundo/cuba/2026/12/28/cuba-rompe-relaciones-diplomaticas-con-ee-uu-tras-ataque-en-la-habana-2196516/",
+   "https://cdn.com.do/internacionales/cuba-rompe-relaciones-con-ee-uu-y-exige-salida-de-diplomaticos/",
+   "https://deultimominuto.com/internacionales/cuba-rompe-relaciones-diplomatica/",
+   "https://panorama.com.do/cuba-rompe-relaciones-diplomaticas-con-ee-uu-tras-el-ataque-militar-en-la-habana/"
+  ],
+  "figuras": [],
+  "video": "https://n.com.do/2026/12/28/cuba-rompe-relaciones-diplomaticas-estados-unidos/",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 10,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-28T15:24:22+00:00",
+  "tema": "Programa Inspire de Supérate insertará laboralmente a 2,000 jóvenes",
+  "titulo": "El Ministerio de Trabajo incorporará al mercado laboral formal a 1,872 jóvenes del programa Inspire",
+  "urls": [
+   "https://elnuevodiario.com.do/ministerio-de-trabajo-incorporara-al-mercado-laboral-a-jovenes-formados-por-el-programa-inspire-de-superate/",
+   "https://panorama.com.do/casi-2-mil-jovenes-del-programa-inspire-tendran-empleo-a-traves-del-ministerio-de-trabajo/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Ministerio-Trabajo-y-Superate.jpeg?crop=0px%2C68px%2C1600px%2C840px&resize=1200%2C630&quality=100&ssl=1",
+  "huella": "00e08a8aa2939a4f",
+  "figuras": [
+   "c2"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-28T15:26:58+00:00",
+  "tema": "Cancillería prepara asistencia y evacuación voluntaria de criollos en Cuba",
+  "titulo": "El Gobierno prepara asistencia para dominicanos en Cuba que deseen abandonar la isla",
+  "urls": [
+   "https://n.com.do/2026/12/28/gobierno-dominicano-prepara-mecanismos-de-asistencia-para-nacionales-que-desean-abandonar-cuba/",
+   "https://eldia.com.do/mirex-ofrece-asistencia-a-dominicanos-en-cuba-que-que-deseen-salir-voluntariamente-de-la-isla/",
+   "https://eldia.com.do/cancilleria-coordina-salida-voluntaria-de-dominicanos-en-cuba-tras-ataques-de-ee-uu/",
+   "https://acento.com.do/actualidad/cancilleria-identifica-a-dominicanos-en-cuba-que-quieran-salir-voluntariamente-de-la-isla-9814696.html",
+   "https://panorama.com.do/cancilleria-afirma-sigue-de-cerca-situacion-en-cuba-y-coordina-asistencia-para-dominicanos/",
+   "https://remolacha.net/2026/12/rd-busca-identificar-a-dominicanos-que-deseen-salir-voluntariamente-de-cuba/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Viaje-y-asistencia-bajo-banderas-nacionales-1200x675.webp",
+  "huella": "88c9c9cdbebe3234",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
   "tipo": "institucional"
  }
 ]
