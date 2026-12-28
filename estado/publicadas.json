@@ -1,52 +1,6 @@
 [
  {
   "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-21T03:19:35+00:00",
-  "tema": "Licey clasifica al Round Robin con grand slam de Triston Casas",
-  "titulo": "Con grand slam de Triston Casas, los Tigres del Licey aseguran boleto al Round Robin",
-  "urls": [
-   "https://www.diariolibre.com/deportes/beisbol/2026/12/20/lidom-licey-asegura-boleto-al-round-robin-estrellas-quedan-primero/3754950",
-   "https://elnuevodiario.com.do/casas-pega-grand-slam-y-licey-firma-su-pase-al-round-robin/",
-   "https://eldia.com.do/grand-slam-del-festejo-casas-clasifica-al-licey-y-las-estrellas-ganan-la-serie-regular/",
-   "https://listindiario.com/el-deporte/beisbol/20261220/triston-casas-da-grand-slam-licey-vence-estrellas-avanza-round-robin_934477.html",
-   "https://acento.com.do/deportes/resultados-lidom-hoy-licey-derrota-a-las-estrellas-con-grand-slam-de-triston-casas-9811481.html",
-   "https://deultimominuto.com/deportes/beisbol/licey-clasifica-al-round-robin-aguilas-quedan-a-un-triunfo-y-gigantes-mantienen-sus-esperanzas/",
-   "https://deultimominuto.com/deportes/beisbol/licey-desata-su-ofensiva-ante-las-estrellas-y-asegura-su-clasificacion-al-round-robin/",
-   "https://panorama.com.do/licey-aplasta-a-las-estrellas-y-clasifica-al-todos-contra-todos/"
-  ],
-  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Triston-Casas-jonron-con-bases-llenas-ante-Licey2026-12-20-at-6.24.31-PM_Cedida-por-Tigres-del-Licey-728x486-1.webp?resize=728%2C486&quality=80&ssl=1",
-  "huella": "964fab360f4d171f",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-21T03:19:58+00:00",
-  "tema": "Inicia el cobro de peaje de ida y vuelta en la autopista 6 de Noviembre",
-  "titulo": "Choferes rechazan el doble cobro de peaje en la autopista 6 de Noviembre",
-  "urls": [
-   "https://hoy.com.do/el-pais/viajas-sur-son-cambios-tendra-peaje-6-noviembre_1112278.html",
-   "https://listindiario.com/la-republica/provincias/20261220/choferes-parada-pintura-expresan-inquietudes-aumento-peaje-6-noviembre_934428.html",
-   "https://listindiario.com/la-republica/20261220/comienzan-cobrar-peaje-entrada-salida-capital-representa-100-aumento_934412.html",
-   "https://almomento.net/transportistas-rechazan-cobro-de-peaje-en-la-6-de-noviembre/",
-   "https://almomento.net/cobraran-ida-y-vuelta-en-peaje-de-la-autopista-6-de-noviembre/",
-   "https://remolacha.net/2026/12/arranca-cobro-peaje-entrada-salida-6-de-noviembre/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/20/6b282b02618f0.jpeg",
-  "huella": "2b2b2f5c5d285919",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "fb_img": true,
   "ig_img": true,
   "fecha": "2026-12-21T14:26:51+00:00",
@@ -2373,6 +2327,45 @@
   "carril_reel": "dominicano",
   "carril": "dominicano",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "tiktok": true,
+  "fecha": "2026-12-28T07:18:50+00:00",
+  "tema": "Condenan a 20 años a hombre por ordenar crimen desde EE. UU.",
+  "titulo": "Condenan a 20 años de cárcel a acusado de pagar un sicariato en Santo Domingo Este",
+  "urls": [
+   "https://n.com.do/2026/12/27/condenan-20-anos-hombre-planifico-asesinato-santo-domingo-este/",
+   "https://acento.com.do/actualidad/condenan-a-20-anos-de-prision-a-dominicano-que-planifico-desde-estados-unidos-un-asesinato-en-santo-domingo-este-9814282.html"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Hombre-tras-las-rejas-en-penumbra.webp",
+  "huella": "a4aca2a331a6c687",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-28T07:19:42+00:00",
+  "tema": "Denuncian bombardeo en carretera colombiana que afecta a miles",
+  "titulo": "Presidente colombiano Abelardo de la Espriella ordena bombardear carretera construida por disidencias",
+  "urls": [
+   "https://hoy.com.do/el-mundo/aberlardo-espriella-ordena-bombardeen-carretera_1112956.html",
+   "https://deultimominuto.com/internacionales/el-bombardeo-de-una-carretera/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/09/6b1a1b380fd88.r_d.454-298-0.jpeg",
+  "huella": "636bfa7d3571c81d",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
   "tipo": "otro"
  }
 ]
