@@ -2367,5 +2367,45 @@
   "carril": "global",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-28T10:25:46+00:00",
+  "tema": "Javier Milei ofrece su apoyo para la liberación de Cuba tras conflicto con EE. UU.",
+  "titulo": "Javier Milei califica como una obligación moral apoyar la liberación del pueblo cubano",
+  "urls": [
+   "https://acento.com.do/rfi/cuba-milei-considera-una-obligacion-moral-apoyar-la-liberacion-del-pueblo-cubano-9814495.html",
+   "https://almomento.net/argentina-ofrece-ayuda-a-cuba-califica-regimen-de-estupidez/",
+   "https://panorama.com.do/milei-dice-que-argentina-apoyara-la-liberacion-de-cuba-ante-el-fracaso-del-socialismo/"
+  ],
+  "foto": "https://i0.wp.com/efe.com/wp-content/uploads/2026/12/OBJ_20261126T133905S0013I_1_1_1_43_7_8.webp?resize=900%2C599&amp;ssl=1",
+  "huella": "4b0b899f597c7cfc",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-28T10:26:16+00:00",
+  "tema": "México defiende la soberanía de Cuba y rechaza la intervención militar de EE. UU.",
+  "titulo": "Presidenta de México Claudia Sheinbaum reafirma defensa de la soberanía de Cuba ante tensiones",
+  "urls": [
+   "https://n.com.do/2026/12/27/marcha-solidaridad-cuba-ciudad-mexico/",
+   "https://n.com.do/2026/12/27/presidenta-de-mexico-reafirma-defensa-de-la-soberania-de-cuba-ante-tensiones-con-ee-uu/",
+   "https://deultimominuto.com/internacionales/mexico-reafirma-su-defensa/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Marcha-de-solidaridad-con-Cuba-en-Ciudad-de-Mexico.webp",
+  "huella": "6d6ded19d3948c8c",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
+  "tipo": "politica"
  }
 ]
