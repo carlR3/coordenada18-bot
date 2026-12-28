@@ -1,62 +1,6 @@
 [
  {
   "reel": false,
-  "fecha": "2026-12-21T17:18:55+00:00",
-  "tema": "Médico irrumpió armado en fiesta privada en La Vega y recibe prisión preventiva",
-  "titulo": "Dictan tres meses de prisión preventiva a médico por amenazar asistentes en una fiesta",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/justicia/2026/12/21/prision-preventiva-para-medico-que-irrumpio-armado-en-fiesta/3755323",
-   "https://n.com.do/2026/12/21/tres-meses-de-prision-preventiva-para-medico-acusado-de-amenazar-con-arma-en-fiesta-en-la-vega/",
-   "https://acento.com.do/actualidad/imponen-tres-meses-de-prision-preventiva-a-medico-acusado-de-irrumpir-armado-en-fiesta-privada-en-la-vega-9811665.html",
-   "https://cdn.com.do/nacionales/prision-preventiva-para-medico-que-irrumpio-armado-en-fiesta/",
-   "https://panorama.com.do/prision-preventiva-para-medico-que-irrumpio-con-arma-de-fuego-a-fiesta-en-la-vega/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/21/prision-preventiva-para-medico-que-irrumpio-armado-en-fiesta-01c77402-focus-0-0-1200-675.jpg",
-  "huella": "139393909191c3c2",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_historia": true,
-  "fecha": "2026-12-21T17:19:38+00:00",
-  "tema": "República Dominicana supera los 11 millones de visitantes y reduce la pobreza",
-  "titulo": "República Dominicana supera los 11 millones de visitantes y reduce la pobreza monetaria en 2026",
-  "urls": [
-   "https://eldinero.com.do/392443/republica-dominicana-supera-los-11-millones-de-visitantes-y-reduce-la-pobreza-monetaria/",
-   "https://presidencia.gob.do/noticias/la-republica-dominicana-supera-los-11-millones-de-visitantes-y-reduce-la-pobreza-monetaria"
-  ],
-  "foto": "https://media.eldinero.com.do/wp-content/uploads/2026/10/08015422/santo-domingo-ciudad-4.jpg",
-  "huella": "5472f327979c4a4b",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "institucional"
- },
- {
-  "reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-21T17:27:36+00:00",
-  "tema": "Periodista Anny Toribio permanece en estado delicado tras sufrir un derrame cerebral",
-  "titulo": "Familiares de la periodista Anny Toribio solicitan donantes de sangre tras sufrir un ACV",
-  "urls": [
-   "https://www.diariolibre.com/revista/cultura/2026/12/21/la-periodista-anny-toribio-permanece-en-estado-delicado/3755344",
-   "https://listindiario.com/la-republica/20261220/periodista-anny-toribio-permanece-delicado-sufrir-acv_934421.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "dominicano",
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_img": true,
   "fecha": "2026-12-21T18:14:48+00:00",
   "tema": "Raulín Rosendo despierta y evoluciona favorablemente en UCI tras coma inducido",
@@ -2489,6 +2433,47 @@
   "video": null,
   "carril": "dominicano",
   "viral": 6,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-28T17:38:49+00:00",
+  "tema": "Superintendencia de Bancos ordena devolución de RD$144 millones a usuarios",
+  "titulo": "La Superintendencia de Bancos ordena devolver RD$144 millones a usuarios financieros entre enero y noviembre",
+  "urls": [
+   "https://www.diariolibre.com/economia/finanzas/2026/12/28/sb-dispuso-devolucion-de-rd144-mm-a-usuarios-financieros/3760280",
+   "https://eldia.com.do/superintendencia-de-bancos-ordena-devolver-rd144-millones-a-usuarios-financieros-en-2026/",
+   "https://acento.com.do/economia/superintendencia-de-bancos-ordena-devolver-rd-144-millones-a-usuarios-financieros-en-2026-9814833.html",
+   "https://deultimominuto.com/economia/sb-ha-ordenado-a-bancos-devolver/",
+   "https://panorama.com.do/superintendencia-de-bancos-dispone-devolucion-de-144-millones-de-pesos-a-usuarios-financieros/",
+   "https://presidencia.gob.do/noticias/sb-dispone-la-devolucion-de-rd-144-millones-usuarios-financieros-entre-enero-y-noviembre"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/02/fachada-de-la-superintendencia-de-bancos.webp",
+  "huella": "d0b0b0a069a70e8c",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-28T17:39:13+00:00",
+  "tema": "Defensor del Pueblo investiga intoxicación de adolescentes con alcohol en Navidad",
+  "titulo": "Defensor del Pueblo abre investigación por 11 adolescentes intoxicados con alcohol en Navidad",
+  "urls": [
+   "https://elnuevodiario.com.do/defensor-del-pueblo-investiga-respuesta-estatal-tras-intoxicacion-de-11-adolescentes-en-navidad/",
+   "https://noticiassin.com/pais/2026/12/28/defensor-investiga-respuesta-estatal-por-11-adolescentes-intoxicados-2196642/",
+   "https://panorama.com.do/quien-les-dio-el-alcohol-defensor-del-pueblo-pide-investigar-los-11-casos-de-adolescentes-intoxicados-en-navidad/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/El-Defensor-del-Pueblo-Foto-Fuente-Externa.jpeg?crop=0px%2C108px%2C1600px%2C840px&resize=1200%2C630&quality=100&ssl=1",
+  "huella": "1f756565c7e3e6e6",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
   "tipo": "institucional"
  }
 ]
