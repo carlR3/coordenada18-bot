@@ -1,65 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-21T16:25:37+00:00",
-  "tema": "Dominicano Kevin Bryan Solano figura entre los 10 más buscados por la Policía en España",
-  "titulo": "Kevin Solano Cruz, entre los 10 fugitivos más buscados por la Policía en España",
-  "urls": [
-   "https://www.diariolibre.com/usa/actualidad/2026/12/21/kevin-bryan-solano-cruz-entre-los-fugitivos-mas-buscados-en-espana/3755304",
-   "https://n.com.do/2026/12/21/kevin-bryan-solano-el-dominicano-entre-los-10-mas-buscados-por-la-policia-en-espana/",
-   "https://listindiario.com/las-mundiales/espana/20261221/dominicano-mas-buscados-policia-espana_934508.html"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/21/6b2927c902fc2.jpeg",
-  "huella": "0092f06968ccccec",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "fecha": "2026-12-21T16:28:00+00:00",
-  "tema": "Muere Frankie Valli, legendario cantante de The Four Seasons, a los 92 años",
-  "titulo": "Fallece a los 92 años Frankie Valli, legendario cantante de The Four Seasons",
-  "urls": [
-   "https://n.com.do/2026/12/21/muere-frankie-valli-four-seasons-92-anos/",
-   "https://hoy.com.do/vivir/tecnologia/frankie-valli-voz-falsete-the-four-seasons-muere-92-anos_1112471.html",
-   "https://listindiario.com/entretenimiento/musica/20261221/muere-92-anos-legendario-cantante-estadounidense-frankie-valli_934506.html",
-   "https://www.diariolibre.com/revista/musica/2026/12/21/la-muerte-de-frankie-valli-icono-de-the-four-seasons/3755187"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/Frankie-Valli.webp",
-  "huella": "cccdcccdcfd7b7b4",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-21T16:31:16+00:00",
-  "tema": "Muere Frankie Valli, legendario cantante de The Four Seasons, a los 92 años",
-  "titulo": "Fallece a los 92 años Frankie Valli, legendario cantante de The Four Seasons",
-  "urls": [
-   "https://n.com.do/2026/12/21/muere-frankie-valli-four-seasons-92-anos/",
-   "https://hoy.com.do/vivir/tecnologia/frankie-valli-voz-falsete-the-four-seasons-muere-92-anos_1112471.html",
-   "https://listindiario.com/entretenimiento/musica/20261221/muere-92-anos-legendario-cantante-estadounidense-frankie-valli_934506.html",
-   "https://www.diariolibre.com/revista/musica/2026/12/21/la-muerte-de-frankie-valli-icono-de-the-four-seasons/3755187"
-  ],
-  "figuras": [],
-  "video": "https://www.youtube.com/watch?v=1OON99rW4Sg",
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "fecha": "2026-12-21T17:18:55+00:00",
   "tema": "Médico irrumpió armado en fiesta privada en La Vega y recibe prisión preventiva",
   "titulo": "Dictan tres meses de prisión preventiva a médico por amenazar asistentes en una fiesta",
@@ -2471,6 +2412,83 @@
   "video": null,
   "carril": "global",
   "viral": 7,
+  "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-28T16:47:45+00:00",
+  "tema": "Grandes figuras del merengue se reúnen en multitudinario festival musical en Santiago",
+  "titulo": "Miles de personas disfrutaron del festival Merengueros: El Festival en el Faro a Colón",
+  "urls": [
+   "https://eldia.com.do/merengueros-el-festival-consagra-el-poder-de-convocatoria-del-merengue/",
+   "https://www.diariolibre.com/revista/musica/2026/12/28/merengueros-el-festival-reune-figuras-del-merengue/3760082"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 6,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-28T16:50:48+00:00",
+  "tema": "Trump advierte que los ataques a Cuba no han terminado y promete que la isla será libre",
+  "titulo": "El presidente estadounidense Donald Trump afirmó que podrían «ir hasta el final» contra Cuba",
+  "urls": [
+   "https://elnuevodiario.com.do/trump-a-lo-mejor-vamos-a-ir-hasta-el-final-cuba-sera-libre/",
+   "https://noticiassin.com/estados-unidos/2026/12/28/trump-dice-que-cuba-sera-libre-y-avisa-que-ira-hasta-el-final-2196585/",
+   "https://deultimominuto.com/internacionales/trump-no-descarta-el-final/",
+   "https://panorama.com.do/trump-a-lo-mejor-vamos-a-ir-hasta-el-final-cuba-sera-libre/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 9,
+  "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-28T16:51:27+00:00",
+  "tema": "Gobierno dispone rebaja en GLP y combustibles tras mantener subsidios de fin de año",
+  "titulo": "Gobierno cierra el año con RD$47 mil millones destinados a subsidiar los combustibles",
+  "urls": [
+   "https://deultimominuto.com/economia/subsidios-a-los-combustibles/",
+   "https://presidencia.gob.do/noticias/gobierno-baja-el-glp-y-los-combustibles-regulares"
+  ],
+  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/895c98cd-c96d-450d-893a-e7879e08ff96.jpeg",
+  "huella": "d3d3dadac9c1a0a8",
+  "figuras": [
+   "c3"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-28T16:52:07+00:00",
+  "tema": "República Dominicana alcanza récord histórico con más de 224 mil operaciones aéreas",
+  "titulo": "República Dominicana alcanza récord histórico con más de 224 mil operaciones aéreas este año",
+  "urls": [
+   "https://panorama.com.do/rd-rompe-record-aeronautico-con-224436-operaciones-aereas/",
+   "https://presidencia.gob.do/noticias/republica-dominicana-alcanza-un-nuevo-record-aeronautico-con-224436-operaciones-aereas"
+  ],
+  "foto": "https://panorama.com.do/wp-content/uploads/2026/12/Foto-2.jpg",
+  "huella": "a0398e99a1a03191",
+  "figuras": [
+   "c1"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
   "tipo": "institucional"
  }
 ]
