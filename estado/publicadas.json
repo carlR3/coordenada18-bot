@@ -1,28 +1,5 @@
 [
  {
-  "reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-21T21:27:26+00:00",
-  "tema": "Yeni Berenice revela que DiDi no depuró a taxista en caso Francheska Peralta",
-  "titulo": "Yeni Berenice asegura que DiDi no depuró antecedentes de taxista acusado de muerte",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/nacional/2026/12/21/didi-y-antecedentes-penales-de-taxista-en-caso-francheska-peralta/3755457",
-   "https://hoy.com.do/el-pais/confirmado-didi-no-depuro-al-taxista-del-caso-francheska-dice-procuradora-yeni-berenice_1112490.html",
-   "https://eldia.com.do/yeni-berenice-revela-que-didi-no-depuro-al-confeso-homicida-de-francheska-peralta-antes-de-contratarlo/",
-   "https://elnacional.com.do/nacionales/judicial/yeni-berenice-usuarios-estan-expuestos-violadores-atracadores-falta-depuracion-didi_589400.html",
-   "https://listindiario.com/la-republica/20261221/yeni-berenice-dice-didi-depuro-taxista-caso-francheska-maria-peralta_934541.html",
-   "https://panorama.com.do/yeni-berenice-acusa-a-didi-de-no-depurar-taxista-para-evitar-pago-de-una-tasa/",
-   "https://remolacha.net/2026/12/yeni-berenice-alerta-sobre-transporte-digital/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "dominicano",
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
   "reel": false,
   "ig_img": true,
   "tiktok": true,
@@ -2553,5 +2530,97 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-28T21:38:11+00:00",
+  "tema": "Myke Towers recibe premio en Santiago y estrena El Padrino",
+  "titulo": "Myke Towers recibe reconocimiento en Santiago y estrena nuevo sencillo de rap",
+  "urls": [
+   "https://n.com.do/2026/12/28/myke-towers-estrena-el-padrino-tras-visita-a-rd-y-vuelve-a-sus-raices-en-el-rap/",
+   "https://elnuevodiario.com.do/myke-towers-recibe-en-santiago-un-reconocimiento-por-el-exito-de-te-imagino-en-el-pais/"
+  ],
+  "figuras": [],
+  "video": "https://www.tiktok.com/@ykz_fans/video/7723844194661321992",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-28T21:43:59+00:00",
+  "tema": "Afectación de vuelos hacia Cuba tras ataque militar de EE. UU.",
+  "titulo": "Aerolínea dominicana y otras internacionales suspenden vuelos a Cuba por conflicto militar",
+  "urls": [
+   "https://elnuevodiario.com.do/aerolinea-dominicana-cancela-vuelos-a-cuba-por-conflicto-en-ese-pais/",
+   "https://elnuevodiario.com.do/copa-airlines-anuncia-la-suspension-temporal-de-sus-vuelos-hacia-y-desde-cuba/",
+   "https://eldia.com.do/air-europa-cancela-sus-vuelos-entre-madrid-y-la-habana-de-este-lunes-y-martes/",
+   "https://listindiario.com/la-republica/20261228/cancelacion-vuelos-cuba-aila-deja-decenas-pasajeros-varados_935316.html",
+   "https://acento.com.do/internacional/copa-airlines-anuncia-la-suspension-temporal-de-sus-vuelos-hacia-y-desde-cuba-9815097.html",
+   "https://eldinero.com.do/393056/skyhigh-suspende-sus-vuelos-a-cuba-por-la-crisis-de-seguridad-tras-el-ataque-a-la-habana/",
+   "https://panorama.com.do/copa-airlines-suspende-vuelos-hacia-cuba-por-restricciones-de-la-faa/",
+   "https://panorama.com.do/sky-high-dominicana-cancela-vuelos-hacia-la-habana-y-santiago-de-cuba-tras-ofensiva-militar/",
+   "https://panorama.com.do/estados-unidos-prolonga-cierre-del-espacio-aereo-cubano-por-riesgos-militares/",
+   "https://remolacha.net/2026/12/cancelacion-de-vuelos-a-cuba/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-28T21:46:19+00:00",
+  "tema": "Detienen al opositor Manuel Cuesta Morúa en Cuba",
+  "titulo": "Arrestan en Cuba al opositor Manuel Cuesta Morúa tras ataque militar de Estados Unidos",
+  "urls": [
+   "https://cdn.com.do/internacionales/quien-es-manuel-cuesta-morua-el-opositor-cubano-detenido/",
+   "https://almomento.net/cuba-oposicion-denuncia-despliegue-y-arresto-4-activistas/"
+  ],
+  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/PLANTILLA-DE-NOEMY-1-2-1280x720.webp",
+  "huella": "2f6f6f6b0f171313",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-28T21:47:02+00:00",
+  "tema": "Reacciones globales divididas por el ataque de EE. UU. a Cuba",
+  "titulo": "China y México condenan el ataque militar de Estados Unidos contra instalaciones en Cuba",
+  "urls": [
+   "https://hoy.com.do/el-mundo/el-caribe/china-condena-ataque-ee-uu-cuba-promete-cooperar-defensa-soberania_1112973.html",
+   "https://eldia.com.do/eres-el-cain-de-america-petro-arremete-contra-de-la-espriella-por-aplaudir-ofensiva-de-ee-uu-contra-cuba/",
+   "https://elnacional.com.do/mundo/china-anuncia-respaldara-firmeza-cuba-salvaguarda-soberania_589884.html",
+   "https://elnacional.com.do/mundo/mexico-ofrece-puente-dialogo-ataque-ee-uu-cuba_589877.html",
+   "https://elnacional.com.do/mundo/ultimo-necesita-nuestro-mundo-enfrentamiento-militar-dice-onu-sobre-ataque-cuba_589867.html",
+   "https://elnacional.com.do/mundo/presidente-colombia-llama-drogadicto-petro-calificado-cain-america_589881.html",
+   "https://elnacional.com.do/mundo/petro-llama-cain-america-presidente-colombiano-respaldar-ofensiva-ee-uu_589872.html",
+   "https://acento.com.do/internacional/latinoamerica-condena-el-ataque-de-ee-uu-a-cuba-y-cuestiona-la-inaccion-de-la-onu-9815024.html",
+   "https://acento.com.do/internacional/guterres-condena-el-ataque-de-ee-uu-a-cuba-y-urge-a-evitar-una-mayor-escalada-9814979.html",
+   "https://almomento.net/rusia-sudafrica-italia-y-otros-paises-condenan-ataques-a-cuba/",
+   "https://almomento.net/colombia-de-la-espriella-aplaude-ataque-de-eeuu-a-cuba/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/28/6b32c6aee0b35.jpeg",
+  "huella": "cd6d6da42c0989c9",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
