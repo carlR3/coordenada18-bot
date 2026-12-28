@@ -7,9 +7,9 @@ Cada ronda:
   2. Lee los artículos y busca una foto limpia (sin logos ni marcas de agua de otros
      medios, sin texto encima, sin menores ni contenido gráfico).
   3. Redacta el título y el pie con las reglas editoriales y legales de Coordenada 18.
-  4. Arma la imagen con la plantilla azul. Cada 2 horas, más o menos (unos 6 al día), arma además con la
-     mejor noticia del momento un reel de 15 a 20 segundos con Remotion (carpeta reel/): gancho, cortes
-     rápidos, voz de Emilio, subtítulos palabra por palabra y la cifra clave en grande.
+  4. Hace hasta dos reels con las noticias más fuertes: uno para RD (Instagram y TikTok) y otro para Facebook.
+     Con video real si lo hay y, si no, con las fotos de la noticia, la voz de Emilio y subtítulos
+     (reels_de_la_ronda). Con las siguientes arma las imágenes en la plantilla azul.
   5. Manda a Telegram la imagen y el reel (cada uno con el texto y sus botones) y el título.
   6. Si está configurado Meta, publica solo la imagen y el reel en Facebook e Instagram y avisa
      en Telegram con los enlaces (o el motivo si algo falla). Con APROBAR=true, en vez de publicar
@@ -24,13 +24,14 @@ Variables de entorno:
   META_PAGE_ID / META_IG_ID (opcionales; por defecto, Coordenada 18 Noticias y @coordenada18)
   SOLO_PUBLICAR     (opcional; "true" = solo publica lo aprobado, sin buscar noticias)
   REELS             (opcional; "no" = no hace reels)
-  REELS_MAX_DIA     (opcional; reels al día, 6 por defecto: uno cada 2 horas de 6:30 am a 5:30 pm)
+  REELS_MAX_DIA     (opcional; reels al día entre las dos redes, 30 por defecto; REELS_CARRIL_MAX_DIA, en cada
+                     una, 15 por defecto)
   REEL_MUESTRA      (opcional; "true" = arma un reel de muestra y lo manda solo a Telegram, sin publicar nada)
   IG_IMAGENES       (opcional; en Instagram las imágenes salen como HISTORIAS; "feed" = como publicación
                      normal; "no" = no se suben a Instagram, donde solo saldrían los reels)
   REEL_VIRAL_MIN    (opcional; potencial viral mínimo, de 1 a 10, para que una noticia salga en reel; 6 por defecto)
-  Carriles: cada noticia es "dominicano" (Instagram y TikTok), "global" (Facebook) o "ambos". Los reels se
-  turnan el carril ronda por ronda. Ver c18_olfato.py (criterios y ejemplos de lo que funciona).
+  Carriles: cada noticia es "dominicano" (Instagram y TikTok), "global" (Facebook) o "ambos". Cada ronda hace un
+  reel de cada carril. Ver c18_olfato.py (criterios y ejemplos de lo que funciona).
 
 Las noticias de los temas que mejor le funcionan a la cuenta (seguridad, Haití, gente indignada, famosos y
 curiosidades) llegan a Telegram con enlaces para buscar un video del hecho en TikTok, X, YouTube y Facebook:
@@ -109,10 +110,22 @@ FUENTES = [
 ]
 # Las direcciones que empiezan con "html:" no son RSS: el bot lee la página y saca los titulares
 # de los enlaces a noticias (lo mismo que haría RSSHub, pero sin servidor aparte).
+# Haití, El Salvador y Bukele: lo que de verdad hace crecer la página de Facebook. Del 16/10 al 28/12/2026 ese
+# tema fue 44 de los 146 reels de la página y trajo 4,575 de los 5,487 seguidores (104 por reel, contra 9 de
+# los demás temas). Los medios dominicanos lo cubren poco y sin el video, así que se leen también estos, pero
+# solo los titulares de ese tema (TEMA_FB), para no llenar la lista.
+TEMA_FB = re.compile(r"\bhait|puerto principe|\bcarrefour\b|\bbukele\b|\bel salvador\b|\bsalvadoren", re.I)
+FUENTES_FB = [
+    ("Infobae El Salvador", ["html:https://www.infobae.com/el-salvador/"]),
+    ("Infobae", ["html:https://www.infobae.com/america/america-latina/"]),
+    ("El Mundo SV", ["https://diario.elmundo.sv/feed", "html:https://diario.elmundo.sv/"]),
+    ("elsalvador.com", ["https://www.elsalvador.com/feed/", "html:https://www.elsalvador.com/noticias/internacional/"]),
+]
 # Google Noticias solo sirve para confirmar que otros medios también tienen la noticia.
 GOOGLE_NEWS = "https://news.google.com/rss?hl=es-419&gl=DO&ceid=DO:es-419"
 # Más confirmaciones de lo que se comenta en RD (virales y farándula)
 GOOGLE_NEWS_RD = [
+    "https://news.google.com/rss/search?q=Hait%C3%AD+(pandillas+OR+Bukele+OR+militares)+when:1d&hl=es-419&gl=DO&ceid=DO:es-419",
     "https://news.google.com/rss/search?q=viral+dominicano+when:1d&hl=es-419&gl=DO&ceid=DO:es-419",
     "https://news.google.com/rss/search?q=far%C3%A1ndula+dominicana+when:1d&hl=es-419&gl=DO&ceid=DO:es-419",
 ]
@@ -127,20 +140,21 @@ MODELOS_LITE = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-
 POR_MEDIO = 25          # titulares que se leen por medio
 HORAS_VENTANA = 10      # solo noticias de las últimas X horas (si el medio trae hora)
 DIAS_HISTORIAL = 7
-LIMITE_SEGUNDOS = 13 * 60  # después de esto no empieza otra noticia (GitHub corta a los 25 min)
+# Reparto del tiempo de la ronda (GitHub la corta a los 48 minutos): primero los reels y después las imágenes
+FIN_REELS = 30 * 60        # los reels tienen que terminar antes de esto
+LIMITE_SEGUNDOS = 36 * 60  # después de esto no empieza otra noticia en imagen
 # Reels (Remotion): solo con las noticias más fuertes, repartidos en el día. REELS=no los apaga.
 REELS = os.getenv("REELS", "").strip().lower() not in ("no", "0", "false", "apagado")
 # Taller de reels: el armado del video se hace en el repositorio público del bot editor (no gasta los
 # minutos de este repositorio privado). Allá solo llega lo que se va a publicar: guion, pie y fotos.
 TALLER_TOKEN = os.getenv("TALLER_TOKEN", "").strip()
 TALLER_REPO = os.getenv("TALLER_REPO", "").strip() or "carlR3/coordenada18-editor"
-# Con el taller: hasta 15 reels al día, uno por ronda. Sin el taller (se arman aquí): 6, uno cada 2 rondas.
-# 6/12/2026: hasta 12 reels al día (uno casi cada ronda), repartidos por carril entre Facebook e Instagram/TikTok
-REELS_MAX_DIA = int(os.getenv("REELS_MAX_DIA", "") or (15 if TALLER_TOKEN else 12))
-REEL_HORAS_ENTRE = float(os.getenv("REEL_HORAS_ENTRE", "") or 0.75)
-REEL_FUERZA = int(os.getenv("REEL_FUERZA", "") or 8)  # una noticia urgente así de fuerte no espera su turno
+# 28/12/2026: cada ronda hace hasta DOS reels, uno para RD (Instagram y TikTok) y otro para Facebook. Antes hacía
+# uno solo y se turnaban el carril, así que Instagram tenía una oportunidad cada dos horas.
+REELS_MAX_DIA = int(os.getenv("REELS_MAX_DIA", "") or 30)              # entre las dos redes
+REELS_CARRIL_MAX_DIA = int(os.getenv("REELS_CARRIL_MAX_DIA", "") or 15)  # en cada red
+REEL_MIN_ENTRE = int(os.getenv("REEL_MIN_ENTRE", "") or 30)            # minutos entre dos reels de la misma red
 REEL_MUESTRA = os.getenv("REEL_MUESTRA", "").strip().lower() == "true"
-REEL_EN_RONDA = [0]
 # Imágenes en Instagram: encendidas (Carlos las quiere, 30/11/2026). IG_IMAGENES=no las apaga.
 IG_IMAGENES = os.getenv("IG_IMAGENES", "").strip().lower() not in ("no", "0", "false", "apagado")
 # Desde el 6/12/2026 las imágenes van a Instagram como HISTORIAS (la cuenta se ve activa sin llenar el feed de
@@ -149,15 +163,14 @@ IG_IMAGENES_FEED = os.getenv("IG_IMAGENES", "").strip().lower() == "feed"
 # Las imágenes dominicanas que más dan de qué hablar (esta nota o más) van al FEED de Instagram, no a historias
 IG_FEED_VIRAL_MIN = int(os.getenv("IG_FEED_VIRAL_MIN", "") or 7)
 # Reels por carril (6/12/2026): "global" → Facebook (monetizar), "dominicano" → Instagram (influencia en RD),
-# "ambos" → las dos. Las rondas se turnan el carril. Solo sale reel si la noticia da de qué hablar.
+# "ambos" → las dos. Solo sale reel si la noticia da de qué hablar.
 REEL_VIRAL_MIN = int(os.getenv("REEL_VIRAL_MIN", "") or 6)
 # Fotos distintas que hacen falta para el reel de fotos (se pueden repetir; una por lo menos del protagonista)
 REEL_FOTOS_MIN = int(os.getenv("REEL_FOTOS_MIN", "") or 3)
-# Noticias que el reel prueba como máximo en cada ronda (cada intento gasta cupo de Gemini)
-REEL_INTENTOS = int(os.getenv("REEL_INTENTOS", "") or 8)
+# Noticias en las que cada reel busca video como máximo (cada intento gasta cupo de Gemini y tiempo)
+REEL_INTENTOS = int(os.getenv("REEL_INTENTOS", "") or 5)
 # Temas, según lo que les funcionó y les fracasó a los reels de la cuenta
 TEMAS_BUENOS = {"seguridad", "haiti", "indignacion", "famosos", "curiosidad"}
-TEMAS_MALOS = {"acto_partido", "anuncio_institucional", "tragedia"}
 
 
 def log(*a):
@@ -240,12 +253,31 @@ def _modelos(rapido):
     return ([preferido] if preferido else []) + [m for m in lista if m != preferido]
 
 
-def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False, media=None):
+# Modelos «en pausa»: el que se queda pegado o se quedó sin cupo no se vuelve a probar por un rato.
+# (28/12/2026: en 92 rondas hubo 157 esperas de 90 segundos a un modelo que no contestó, hasta 9 en la misma
+# ronda; eso se comía los 25 minutos y GitHub cortaba la ronda con el reel a medio hacer.)
+_PAUSA = {}                # modelo -> hora hasta la que descansa
+ULTIMO_MODELO = [""]       # el que contestó la última vez
+FIN_GEMINI = [None]        # hora límite para seguir insistiendo (la pone la etapa de los reels)
+
+
+def _pausa_por_error(codigo, cuerpo):
+    """Segundos que descansa un modelo según el error que dio."""
+    if codigo == 429:
+        if "PerDay" in cuerpo:  # se acabó el cupo gratis del día: no vale la pena insistir en esta ronda
+            return 3 * 3600
+        m = re.search(r'"retryDelay":\s*"(\d+)', cuerpo)
+        return min(600, int(m.group(1)) + 1) if m else 60
+    return 45  # saturado (503 y parecidos)
+
+
+def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False, media=None, evitar=()):
     """Llama a Gemini y devuelve el JSON de la respuesta.
 
     rapido=True usa primero los modelos Lite (para tareas simples como revisar fotos).
-    Si un modelo está saturado (503/429/500) se pasa al siguiente sin esperar; después de
-    probarlos todos, espera un poco y hace una segunda vuelta.
+    Si un modelo está saturado (503/429/500) o no contesta, se pasa al siguiente sin esperar y ese descansa
+    un rato; después de probarlos todos, espera un poco y hace otra vuelta.
+    evitar: modelos que ya contestaron mal esta misma pregunta (se dejan para lo último).
     """
     clave = os.environ["GEMINI_API_KEY"]
     partes = [{"text": prompt}]
@@ -260,24 +292,36 @@ def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False,
     }
     if sistema:
         cuerpo["systemInstruction"] = {"parts": [{"text": sistema}]}
-    ultimo = ""
+    ultimo = "se acabó el tiempo de la ronda para Gemini"
     descartados = set()  # modelos que no existen o no se pueden usar con esta clave
+    tiempo = 45 if rapido and not media else 90
+
+    def queda():
+        return FIN_GEMINI[0] - time.time() if FIN_GEMINI[0] else 10 ** 6
+
     # Cuando Google está saturado (503 en todos los modelos) se vuelve a probar con esperas más largas
     # (15 s, 45 s y 90 s) antes de rendirse: así una saturación de un par de minutos no tumba la ronda.
     for vuelta, espera in enumerate((0, 15, 45, 90)):
+        if queda() < espera + 10:
+            break
         if espera:
             log(f"  Gemini: todos los modelos ocupados; se vuelve a probar en {espera} s")
             time.sleep(espera)
-        for modelo in _modelos(rapido):
-            if modelo in descartados:
-                continue
+        todos = [m for m in _modelos(rapido) if m not in descartados]
+        libres = [m for m in todos if _PAUSA.get(m, 0) <= time.time()]
+        # si todos están descansando, se prueban empezando por el que menos descanso le queda
+        orden = libres or sorted(todos, key=lambda m: _PAUSA.get(m, 0))
+        for modelo in sorted(orden, key=lambda m: m in evitar):
+            if queda() < 10:
+                break
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
             try:
-                r = requests.post(url, json=cuerpo, timeout=(10, 90),
+                r = requests.post(url, json=cuerpo, timeout=(10, min(tiempo, max(10, queda()))),
                                   headers={"x-goog-api-key": clave, "Content-Type": "application/json"})
             except requests.RequestException as e:
                 ultimo = f"{modelo}: {e}"
                 log("  Gemini:", ultimo[:200])
+                _PAUSA[modelo] = time.time() + 600  # se quedó pegado: 10 minutos sin probarlo
                 continue
             if r.status_code == 200:
                 datos = r.json()
@@ -285,14 +329,18 @@ def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False,
                     partes_r = datos["candidates"][0]["content"]["parts"]
                     texto = "".join(p.get("text", "") for p in partes_r if not p.get("thought"))
                     time.sleep(2)  # respeta el límite por minuto del plan gratis
-                    return _extraer_json(texto)
+                    respuesta = _extraer_json(texto)
+                    ULTIMO_MODELO[0] = modelo
+                    return respuesta
                 except (KeyError, IndexError, json.JSONDecodeError) as e:
                     ultimo = f"respuesta inesperada de {modelo}: {e} {str(datos)[:200]}"
                     log("  Gemini:", ultimo)
                     continue
             ultimo = f"{modelo} HTTP {r.status_code}: {r.text[:200]}"
             log("  Gemini:", " ".join(ultimo.split())[:200])
-            if r.status_code not in (429, 500, 502, 503, 504):
+            if r.status_code in (429, 500, 502, 503, 504):
+                _PAUSA[modelo] = time.time() + _pausa_por_error(r.status_code, r.text)
+            else:
                 descartados.add(modelo)
     raise ErrorGemini(ultimo)
 
@@ -375,6 +423,8 @@ def _parece_noticia(ruta):
     partes = [x for x in ruta.lower().split("/") if x]
     if not partes or any(x in _NO_ARTICULO for x in partes):
         return False
+    while len(partes) > 1 and partes[-1].isdigit():
+        partes.pop()
     slug = re.sub(r"\.(html?|php|aspx?)$", "", partes[-1])
     separadores = len(re.findall(r"[-_]", slug))
     if re.search(r"\d{5,}", slug) and separadores >= 2:  # …/proponen-ley-vecinos_931549.html
@@ -433,15 +483,21 @@ def _bajar(url):
         return e
 
 
+def es_tema_fb(texto):
+    """¿Trata del tema que más seguidores da en Facebook (Haití, El Salvador, Bukele)?"""
+    return bool(TEMA_FB.search(sin_tildes(str(texto or ""))))
+
+
 def leer_medios(urls_publicadas):
     ahora = dt.datetime.now(dt.timezone.utc)
-    urls = list(dict.fromkeys([u.removeprefix("html:") for _, us in FUENTES for u in us] + [GOOGLE_NEWS]
+    urls = list(dict.fromkeys([u.removeprefix("html:") for _, us in FUENTES + FUENTES_FB for u in us] + [GOOGLE_NEWS]
                               + GOOGLE_NEWS_RD))
     with ThreadPoolExecutor(max_workers=16) as ex:
         bajados = dict(zip(urls, ex.map(_bajar, urls)))
     items, vistos = [], set()
     FALLIDOS.clear()
-    for medio, opciones in FUENTES:
+    solo_tema_fb = {m for m, _ in FUENTES_FB}
+    for medio, opciones in FUENTES + FUENTES_FB:
         entradas, fallo, de_donde = None, "", ""
         for url in opciones:
             real = url.removeprefix("html:")
@@ -450,10 +506,15 @@ def leer_medios(urls_publicadas):
                 fallo = str(contenido)[:120]
                 continue
             if url.startswith("html:"):
-                ent = extraer_de_portada(contenido, real)
+                ent = extraer_de_portada(contenido, real, 120 if medio in solo_tema_fb else None)
                 de_donde = " (de la página, sin RSS)"
             else:
                 ent = feedparser.parse(contenido).entries
+            if medio in solo_tema_fb:
+                ent = [e for e in ent if es_tema_fb(e.get("title"))]
+                if not ent:
+                    fallo = "sin titulares de Haití o El Salvador"
+                    continue
             if ent:
                 entradas = ent[:POR_MEDIO]
                 break
@@ -461,7 +522,8 @@ def leer_medios(urls_publicadas):
         etiqueta = medio if medio != "Presidencia" else f"Presidencia {opciones[0].split('gob.do', 1)[-1]}"
         if not entradas:
             log(f"  {etiqueta}: no se pudo leer ({fallo})")
-            FALLIDOS.append(etiqueta)
+            if medio not in solo_tema_fb:
+                FALLIDOS.append(etiqueta)
             continue
         fechas = [_fecha(e) for e in entradas]
         # Algunos medios ponen la misma hora a todo; en ese caso la hora no sirve.
@@ -593,6 +655,73 @@ SISTEMA_EDITOR = (
 )
 
 
+def _lista_de_noticias(datos):
+    """La lista de noticias de la respuesta, venga como venga ({"noticias": […]}, […] o [{"noticias": […]}])."""
+    if isinstance(datos, dict):
+        if isinstance(datos.get("noticias"), list):
+            return datos["noticias"]
+        if datos.get("ids"):
+            return [datos]
+        listas = [v for v in datos.values() if isinstance(v, list) and any(isinstance(x, dict) for x in v)]
+        return listas[0] if listas else []
+    if isinstance(datos, list):
+        if len(datos) == 1 and isinstance(datos[0], dict) and not datos[0].get("ids"):
+            return _lista_de_noticias(datos[0])
+        return datos
+    return []
+
+
+def _ids_enteros(ids, total):
+    """Los modelos chiquitos a veces dan los ids como texto («12» o «[12]»)."""
+    out = []
+    for i in ids if isinstance(ids, list) else [ids]:
+        m = re.search(r"\d+", str(i)) if not isinstance(i, bool) else None
+        if m and 0 <= int(m.group(0)) < total and int(m.group(0)) not in out:
+            out.append(int(m.group(0)))
+    return out
+
+
+def _interpretar_seleccion(datos, items, linea, cuenta, nombres):
+    """Convierte la respuesta del editor en candidatas, quitando las que no cumplen las reglas."""
+    elegidas = []
+    for n in _lista_de_noticias(datos):
+        if not isinstance(n, dict):
+            continue
+        ids = _ids_enteros(n.get("ids", []), len(items))
+        grupo = [items[i] for i in ids]
+        medios = {g["medio"].lower() for g in grupo}
+        directos = [g for g in grupo if g["directo"]]
+        if len(medios) < 2 or not directos:
+            contar("no salió en 2 medios")
+            continue
+        if linea and str(n.get("efecto_linea", "")).lower().startswith("desfavorable"):
+            log(f"  descartada por la línea editorial: {n.get('tema')}")
+            contar("línea editorial")
+            continue
+        figuras = [f for f in (n.get("figuras") or []) if f in nombres]
+        llenas = [f for f in figuras if cuenta.get(f, 0) >= next(
+            (d.get("maximo", 3) for d in linea.get("destacar_cada_semana", []) if d["nombre"] == f), 3)]
+        if llenas:
+            # con código, no con el nombre: los registros de las rondas son públicos
+            log(f"  saltada (ya se llegó al máximo de la semana de "
+                f"{', '.join(codigo_figura(linea, f) or '?' for f in llenas)}): {n.get('tema')}")
+            contar("cuota de la semana llena")
+            continue
+        carril = str(n.get("carril", "")).strip().lower()
+        carril = carril if carril in ("dominicano", "global", "ambos") else (
+            "global" if str(n.get("categoria", "")).upper().startswith("INTER") else "dominicano")
+        try:
+            viral = max(1, min(10, int(n.get("viral", 5))))
+        except (TypeError, ValueError):
+            viral = 5
+        tipo = sin_tildes(str(n.get("tipo") or "otro").strip().lower())
+        tipo = tipo if tipo in ("institucional", "politica") else "otro"
+        elegidas.append({"tema": str(n.get("tema") or directos[0]["titulo"]),
+                         "categoria": n.get("categoria", "NACIONALES"), "grupo": grupo, "figuras": figuras,
+                         "carril": carril, "viral": viral, "porque": str(n.get("porque", ""))[:80], "tipo": tipo})
+    return elegidas
+
+
 def seleccionar(items, historial, cantidad):
     linea = cargar_linea()
     cuenta = conteo_semana(historial, linea)
@@ -607,7 +736,8 @@ def seleccionar(items, historial, cantidad):
     prompt = (
         f"Hora actual en RD: {ahora_rd().strftime('%d/%m/%Y %I:%M %p')}.\n\n"
         "Titulares recientes (id | medio | hora RD | titular):\n" + "\n".join(lineas) + "\n\n"
-        "Temas que ya salieron en REEL en las últimas 48 horas (no los repitas, ni con otro enfoque):\n"
+        "Temas que ya salieron en REEL en las últimas 48 horas (no los repitas, ni con otro enfoque; un hecho NUEVO "
+        "de Haití, El Salvador o Bukele no es repetir):\n"
         + ("\n".join(f"- {t}" for t in temas) if temas else "(ninguno)") + "\n\n"
         "Temas que ya salieron solo en IMAGEN en las últimas 48 horas. Inclúyelos otra vez SOLO si son de "
         "7/10 o más de potencial viral (pueden salir en reel); si no, no los repitas:\n"
@@ -621,6 +751,9 @@ def seleccionar(items, historial, cantidad):
         "y que esas sean de lo que se comenta en RD (famosos y farándula, peloteros, sucesos, polémicas, "
         "historias humanas, lo insólito, videos que circulan), NO de Gobierno ni de política: lo institucional "
         "y lo político no va a Instagram ni a TikTok.\n"
+        "- Si hay titulares de Haití, El Salvador o Bukele (operativos, combates, pandillas, militares, rescates), "
+        "incluye los 2 más fuertes en carril \"global\" aunque quede menos espacio para otros temas "
+        "internacionales: es lo que más seguidores da en Facebook.\n"
         "- Descarta columnas de opinión, editoriales, contenido patrocinado, horóscopos, obituarios, "
         "noticias de suicidios y noticias centradas en abuso sexual o en menores víctimas.\n"
         "- No repitas temas ya publicados (salvo lo dicho arriba de los que salieron solo en imagen).\n\n"
@@ -640,42 +773,20 @@ def seleccionar(items, historial, cantidad):
         'comentar; 5 = normal; 1-3 = ruedas de prensa, anuncios, actos), '
         '"porque": "en 8 palabras o menos, por qué da de qué hablar (o por qué no)"}]}'
     )
-    datos = gemini(prompt, sistema=SISTEMA_EDITOR, temperatura=0.2)
-    lista = datos if isinstance(datos, list) else datos.get("noticias", []) if isinstance(datos, dict) else []
-    elegidas = []
-    for n in lista:
-        if not isinstance(n, dict):
-            continue
-        ids = list(dict.fromkeys(i for i in n.get("ids", []) if isinstance(i, int) and 0 <= i < len(items)))
-        grupo = [items[i] for i in ids]
-        medios = {g["medio"].lower() for g in grupo}
-        directos = [g for g in grupo if g["directo"]]
-        if len(medios) < 2 or not directos:
-            contar("no salió en 2 medios")
-            continue
-        if linea and str(n.get("efecto_linea", "")).lower().startswith("desfavorable"):
-            log(f"  descartada por la línea editorial: {n.get('tema')}")
-            contar("línea editorial")
-            continue
-        figuras = [f for f in n.get("figuras", []) if f in nombres]
-        llenas = [f for f in figuras if cuenta.get(f, 0) >= next(
-            (d.get("maximo", 3) for d in linea.get("destacar_cada_semana", []) if d["nombre"] == f), 3)]
-        if llenas:
-            log(f"  saltada (ya se llegó al máximo de la semana de {', '.join(llenas)}): {n.get('tema')}")
-            contar("cuota de la semana llena")
-            continue
-        carril = str(n.get("carril", "")).strip().lower()
-        carril = carril if carril in ("dominicano", "global", "ambos") else (
-            "global" if str(n.get("categoria", "")).upper().startswith("INTER") else "dominicano")
-        try:
-            viral = max(1, min(10, int(n.get("viral", 5))))
-        except (TypeError, ValueError):
-            viral = 5
-        tipo = sin_tildes(str(n.get("tipo") or "otro").strip().lower())
-        tipo = tipo if tipo in ("institucional", "politica") else "otro"
-        elegidas.append({"tema": n.get("tema", directos[0]["titulo"]),
-                         "categoria": n.get("categoria", "NACIONALES"), "grupo": grupo, "figuras": figuras,
-                         "carril": carril, "viral": viral, "porque": str(n.get("porque", ""))[:80], "tipo": tipo})
+    # Si un modelo contesta sin ninguna noticia que sirva, se le pide a otro (28/12/2026: gemini-3.5-flash-lite
+    # contestó vacío en 8 de 49 rondas y cada una de esas rondas se perdió entera)
+    elegidas, malos = [], set()
+    for intento in range(3):
+        datos = gemini(prompt, sistema=SISTEMA_EDITOR, temperatura=0.2 + 0.15 * intento, evitar=malos)
+        MOTIVOS.clear()
+        elegidas = _interpretar_seleccion(datos, items, linea, cuenta, nombres)
+        if elegidas:
+            break
+        malos.add(ULTIMO_MODELO[0])
+        # sin copiar la respuesta: los registros de las rondas son públicos
+        detalle = ", ".join(f"{k}: {v}" for k, v in MOTIVOS.items()) or \
+            f"contestó {type(datos).__name__} con {len(_lista_de_noticias(datos))} noticias"
+        log(f"  {ULTIMO_MODELO[0]} no dio ninguna noticia que sirva ({detalle}); se le pide a otro modelo")
 
     # Las que ayudan a llegar al mínimo de la semana van primero
     def falta(e):
@@ -743,7 +854,7 @@ _NO_FOTO = re.compile(r"logo|avatar|icon|banner|publicidad|anuncio|(?<![a-z])ads
 
 def fotos_del_cuerpo(pagina, url, principal=None, maximo=8):
     """Las fotos que trae el cuerpo de la noticia (galerías incluidas), para que el reel de fotos tenga
-    variedad. Se saltan logos, íconos, avatares y anuncios; el tamaño real lo revisa fotos_extra."""
+    variedad. Se saltan logos, íconos, avatares y anuncios; el tamaño real lo revisa reunir_fotos."""
     from urllib.parse import urljoin
     cuerpo = pagina
     m = re.search(r"<article[\s>].*?</article>", pagina, re.S | re.I)
@@ -911,16 +1022,13 @@ def buscar_foto(candidatas, titular, destino, usadas=None):
 
 
 ULTIMA_FOTO = {}
-ULTIMA_EXTRA = []  # las fotos extra del último reel, con su dirección (para el taller)
 
-
-def fotos_extra(candidatas, titular, principal_url, huella_principal, maximo=2, protagonista=False):
-    """Más fotos limpias de la misma noticia (de otros medios) para los cortes del reel."""
-    out, vistas, revisadas = [], {principal_url}, 0
-    huellas = [huella_principal]
-    ULTIMA_EXTRA.clear()
+def reunir_fotos(candidatas, titular, maximo=5, revisiones=12):
+    """Fotos limpias y distintas para el reel, cada una revisada una sola vez.
+    Devuelve [{"img", "fx", "fy", "protagonista"}, …]."""
+    buenas, huellas, vistas, revisadas = [], [], set(), 0
     for url, medio, referer in candidatas:
-        if len(out) >= maximo or revisadas >= maximo + (4 if protagonista else 1):
+        if len(buenas) >= maximo or revisadas >= revisiones:
             break
         if not url or url in vistas:
             continue
@@ -931,19 +1039,17 @@ def fotos_extra(candidatas, titular, principal_url, huella_principal, maximo=2, 
         h = huella(img)
         if any(misma_foto(h, x) for x in huellas):
             continue
+        huellas.append(h)
         revisadas += 1
         try:
-            apta, fx, fy, motivo = revisar_foto(img, titular, protagonista)
+            apta, fx, fy, motivo = revisar_foto(img, titular)
         except ErrorGemini:
             continue
         if not apta:
-            log(f"    foto extra descartada ({medio}): {motivo}")
+            log(f"    foto descartada ({medio}): {motivo}")
             continue
-        huellas.append(h)
-        out.append((img, fx, fy))
-        ULTIMA_EXTRA.append({"url": url, "referer": referer, "fx": fx, "fy": fy,
-                             "protagonista": PROTAGONISTA[0]})
-    return out
+        buenas.append({"img": img, "fx": fx, "fy": fy, "protagonista": PROTAGONISTA[0]})
+    return buenas
 
 
 # ----------------------------------------------------------------------------- redacción
@@ -1223,12 +1329,40 @@ def limpiar_guion(guion, pie):
 # ----------------------------------------------------------------------------- Telegram
 
 def tg(metodo, timeout=60, **kw):
+    """Llama a Telegram. Si la conexión se corta, prueba otra vez (hasta 4): un corte de un segundo tumbaba la
+    ronda entera y la noticia se quedaba sin publicar (5 veces del 17 al 23/12/2026 entre los dos bots)."""
     token = os.environ["TELEGRAM_TOKEN"]
-    r = requests.post(f"https://api.telegram.org/bot{token}/{metodo}", timeout=timeout, **kw)
-    datos = r.json()
-    if not datos.get("ok"):
-        raise RuntimeError(f"Telegram {metodo}: {datos.get('description')}")
-    return datos["result"]
+    error = None
+    for intento in range(4):
+        if intento:
+            time.sleep(4 * intento)
+        for archivo in (kw.get("files") or {}).values():  # el archivo se manda otra vez desde el principio
+            f = archivo[1] if isinstance(archivo, (tuple, list)) else archivo
+            if hasattr(f, "seek"):
+                f.seek(0)
+        try:
+            r = requests.post(f"https://api.telegram.org/bot{token}/{metodo}", timeout=timeout, **kw)
+            datos = r.json()
+        except (requests.RequestException, ValueError) as e:
+            error = RuntimeError(f"Telegram {metodo}: no contestó ({type(e).__name__})")
+            log(f"  {error}; intento {intento + 1} de 4")
+            continue
+        if datos.get("ok"):
+            return datos["result"]
+        error = RuntimeError(f"Telegram {metodo}: {datos.get('description')}")
+        if r.status_code == 429 or r.status_code >= 500:  # muchas seguidas o caído: se espera lo que pida
+            time.sleep(min(30, int((datos.get("parameters") or {}).get("retry_after") or 0)))
+            continue
+        break
+    raise error
+
+
+def avisar(cid, texto):
+    """Un aviso suelto a Telegram. Si no sale, la ronda sigue."""
+    try:
+        tg("sendMessage", data={"chat_id": cid, "text": texto})
+    except Exception as e:  # noqa: BLE001
+        log(f"  no se pudo avisar por Telegram: {str(e)[:150]}")
 
 
 def chat_id():
@@ -1267,64 +1401,116 @@ def leer_noticia(noticia):
     return [{**g, **LEIDOS_RONDA[g["link"]]} for g in directos]
 
 
-def carril_del_reel(historial):
-    """Las rondas se turnan: si el último reel fue para Instagram (dominicano), este va para Facebook (global)."""
-    for h in reversed(historial):
-        if h.get("reel") and h.get("carril_reel"):
-            return "global" if h["carril_reel"] == "dominicano" else "dominicano"
-    return "dominicano"
+def articulos_vigentes(noticia):
+    """Los artículos de la noticia, sin los viejos. Las sacadas de una portada no traen hora: si el artículo dice
+    que es de anteayer o antes, no sirve. Si sin los viejos ya no sale en 2 medios, devuelve []."""
+    articulos, hoy = leer_noticia(noticia), ahora_rd().date()
+    viejos = [a for a in articulos if not a["fecha"] and a.get("publicada") and (hoy - a["publicada"]).days > 1]
+    if not viejos:
+        return articulos
+    for a in viejos:
+        log(f"    {a['medio']}: es del {a['publicada'].strftime('%d/%m')}, muy vieja, no se usa")
+    links = {a["link"] for a in viejos}
+    if len({g["medio"].lower() for g in noticia["grupo"] if g["link"] not in links}) < 2:
+        return []
+    return [a for a in articulos if a["link"] not in links]
 
 
 def redes_del_reel(carril):
     return {"global": {"facebook"}, "dominicano": {"instagram"}}.get(carril, {"facebook", "instagram"})
 
 
-def pool_del_reel(candidatas, carril):
-    """Todas las noticias que dan de qué hablar (REEL_VIRAL_MIN o más): primero las del carril que le toca a
-    la ronda y después las del otro, cada grupo de la más viral a la menos. Así el bot busca video real entre
-    todas (no solo en un carril) y el reel sale en la red que le corresponde a la noticia que lo tenga."""
-    buenas = [c for c in candidatas if c.get("viral", 5) >= REEL_VIRAL_MIN and not c.get("solo_historia")]
-    return sorted(buenas, key=lambda c: (0 if c.get("carril") in (carril, "ambos") else 1, -c.get("viral", 5))), carril
+# ----------------------------------------------------------------------------- los reels de la ronda
+#
+# Cómo se escoge (28/12/2026). Antes el reel salía de la noticia que trajera video, fuera cual fuera, y si ninguna
+# traía, se probaban las fotos de UNA sola noticia. Resultado de la semana del 21 al 27/12: 17 rondas sin reel por
+# falta de fotos de esa única noticia, y 41 temas dominicanos de 8/10 o más que se quedaron en imagen.
+# Ahora:
+#   1. Cada ronda hace hasta dos reels: el de RD (Instagram y TikTok) y el de Facebook.
+#   2. Se trabaja con las noticias más fuertes (la de más nota y las que estén a un punto). Entre ellas se busca
+#      video real, porque rinde más: con nota de 9 o 10, 4,145 vistas en Instagram contra 1,378 de las de fotos.
+#   3. Si ninguna de las fuertes tiene video, sale el reel de fotos de la más fuerte que tenga 3 buenas; si a la
+#      primera no le alcanzan, se prueba con la segunda, y así.
+#   4. Solo si las fuertes no dan para reel se pasa a las demás.
+
+REELS_NOTAS = {}   # notas redactadas para los reels de la ronda, para no pedirlas dos veces
 
 
-def reel_de_la_ronda(candidatas, historial, cid):
-    """Busca, entre las noticias más fuertes del momento, la que tenga VIDEO REAL, y la publica como reel
-    en la plantilla de Coordenada 18 (Facebook e Instagram). Primero las que traen el video dentro de la
-    noticia; después, para las 3 más fuertes, lo busca en TikTok, Facebook y YouTube. Si ninguna tiene
-    un video que sirva, sale el reel con las fotos de la noticia en movimiento y la voz de Emilio, también en
-    la plantilla (REEL_FOTOS=no lo apaga: entonces solo salen reels con video real)."""
-    inicio = time.time()
-    pool, carril = pool_del_reel(candidatas, carril_del_reel(historial))
-    pool = pool[:10]
-    if not pool:
-        log(f"\n🎬 Sin reel en esta ronda: ninguna noticia llega a {REEL_VIRAL_MIN}/10 de potencial viral")
-        return
-    log(f"\n🎬 Reel de la ronda (carril {carril}): busco entre {len(pool)} noticias la que tenga video…")
-    ya_con_reel = {u for h in historial if h.get("reel") for u in h.get("urls", [])}
-    pool = [c for c in pool if not ({g["link"] for g in c["grupo"]} & ya_con_reel)]
-    # Tampoco el mismo tema con otros artículos: un tema que ya salió en reel no vuelve a salir en reel
+def _nota_de_reel(noticia, articulos):
+    k = tuple(sorted(g["link"] for g in noticia["grupo"]))
+    if k not in REELS_NOTAS:
+        REELS_NOTAS[k] = redactar(noticia, articulos)
+    return dict(REELS_NOTAS[k])
+
+
+def toca_reel(carril, historial, sin_espera=False):
+    """¿Se puede hacer ahora un reel de este carril? Devuelve (sí o no, motivo).
+    sin_espera: no importa que el último de esa red haya salido hace poco."""
+    if REEL_MUESTRA:
+        return True, ""
+    if not REELS:
+        return False, "los reels están apagados"
+    red = "ig_reel" if carril == "dominicano" else "fb_reel"
+    ahora, hoy = dt.datetime.now(dt.timezone.utc), ahora_rd().date()
+    fechas = [(dt.datetime.fromisoformat(h["fecha"]), h) for h in historial if h.get("reel")]
+    del_dia = [(f, h) for f, h in fechas if f.astimezone(RD).date() == hoy]
+    if len(del_dia) >= REELS_MAX_DIA:
+        return False, f"ya salieron {len(del_dia)} hoy"
+    en_red = [f for f, h in del_dia if h.get(red)]
+    if len(en_red) >= REELS_CARRIL_MAX_DIA:
+        return False, f"ya salieron {len(en_red)} hoy en esta red"
+    if en_red and not sin_espera and ahora - max(en_red) < dt.timedelta(minutes=REEL_MIN_ENTRE):
+        return False, "el último de esta red salió hace poco"
+    return True, ""
+
+
+def ya_tuvo_reel(noticia, historial):
+    """Una noticia que ya salió en reel no vuelve a salir en reel, aunque venga de otros artículos."""
+    enlaces = {g["link"] for g in noticia["grupo"]}
+    p = _palabras_clave(noticia["tema"] + " " + " ".join(g["titulo"] for g in noticia["grupo"][:2]))
     hace2d = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=2)
-    palabras_reel = [_palabras_clave(h.get("tema", "") + " " + h.get("titulo", "")) for h in historial
-                     if h.get("reel") and dt.datetime.fromisoformat(h["fecha"]) > hace2d]
+    for h in historial:
+        if not h.get("reel"):
+            continue
+        if enlaces & set(h.get("urls", [])):
+            return True
+        if dt.datetime.fromisoformat(h["fecha"]) > hace2d:
+            if mismo_tema(p, _palabras_clave(h.get("tema", "") + " " + h.get("titulo", ""))):
+                return True
+    return False
 
-    def _ya_tuvo_reel(c):
-        p = _palabras_clave(c["tema"] + " " + " ".join(g["titulo"] for g in c["grupo"][:2]))
-        return any(len(p & r) >= 2 and len(p & r) / max(1, min(len(p), len(r))) >= 0.25 for r in palabras_reel)
-    repetidas = [c for c in pool if _ya_tuvo_reel(c)]
-    for c in repetidas:
-        log(f"  {c['tema']}: ya salió en reel, no se repite")
-    pool = [c for c in pool if c not in repetidas]
+
+def pool_del_reel(candidatas, carril, historial):
+    """Las noticias que dan para reel en este carril, de la más fuerte a la menos. En Facebook van primero las de
+    Haití, El Salvador y Bukele (lo que da seguidores allá)."""
+    pool = []
+    for c in candidatas:
+        if c.get("viral", 5) < REEL_VIRAL_MIN or c.get("solo_historia") or c.get("carril") not in (carril, "ambos"):
+            continue
+        c["tema_fb"] = es_tema_fb(c["tema"] + " " + " ".join(g["titulo"] for g in c["grupo"][:3]))
+        if ya_tuvo_reel(c, historial):
+            log(f"  {c['tema'][:80]}: ya salió en reel, no se repite")
+            continue
+        pool.append(c)
+    return sorted(pool, key=lambda c: (carril == "global" and not c["tema_fb"], -c.get("viral", 5)))
+
+
+def separar_fuertes(pool, carril):
+    """Las más fuertes (la de más nota y las que estén a un punto) y las demás."""
     if not pool:
-        log("  todas las noticias fuertes ya salieron en reel; sin reel en esta ronda")
-        return
-    with ThreadPoolExecutor(max_workers=3) as ex:
-        list(ex.map(leer_noticia, pool))
+        return [], []
+    tope = max(c.get("viral", 5) for c in pool)
+    fuertes = [c for c in pool if c.get("viral", 5) >= tope - 1 or (carril == "global" and c.get("tema_fb"))]
+    return fuertes, [c for c in pool if c not in fuertes]
+
+
+def _videos_por_noticia(candidatas):
+    """{posición: [(red, enlace), …]} con los videos que traen las noticias y se pueden bajar."""
     bajables = {"X", "Facebook", "TikTok"} | ({"YouTube"} if os.getenv("YT_COOKIES") else set()) \
         | ({"Instagram"} if os.getenv("IG_COOKIES") else set())
-
     # un video que sale en las páginas de varias noticias distintas es de la barra lateral del medio
     veces = {}
-    for c in pool:
+    for c in candidatas:
         for v in {v for a in leer_noticia(c) for v in a.get("videos", [])}:
             veces[v] = veces.get(v, 0) + 1
 
@@ -1333,95 +1519,176 @@ def reel_de_la_ronda(candidatas, historial, cid):
         m = re.search(r"(?:x\.com/|tiktok\.com/@|facebook\.com/)([\w.]+)", v[1])
         cuenta = re.sub(r"[^a-z0-9]", "", (m.group(1) if m else "").lower())
         nombre = re.sub(r"[^a-z0-9]", "", sin_tildes(medio.lower()))
-        return bool(cuenta and len(nombre) >= 4 and (nombre in cuenta or cuenta in nombre))
+        return len(cuenta) >= 4 and len(nombre) >= 4 and (nombre in cuenta or cuenta in nombre)
 
-    def todos(c):
-        return list(dict.fromkeys(v for a in leer_noticia(c) for v in a.get("videos", [])
-                                  if veces.get(v, 0) < 2 and not de_la_cuenta_del_medio(v, a["medio"])))
+    out = {}
+    for i, c in enumerate(candidatas):
+        articulos = leer_noticia(c)
+        todos = list(dict.fromkeys(v for a in articulos for v in a.get("videos", [])
+                                   if veces.get(v, 0) < 2 and not de_la_cuenta_del_medio(v, a["medio"])))
+        out[i] = ([v for v in todos if v[0] in bajables]
+                  + [(f"{a['medio']} (página)", a["link"]) for a in articulos if a.get("reproductor")])
+        if todos or out[i]:
+            redes = sorted({r if r in bajables else f"{r} (no se puede bajar sin cuenta)" for r, _ in todos})
+            pagina = any(a.get("reproductor") for a in articulos)
+            log(f"  🎥 {c['tema'][:80]}: {', '.join(redes)}{' + reproductor en la página' if pagina else ''}")
+    return out
 
-    def videos(c):
-        return [v for v in todos(c) if v[0] in bajables]
-    con_video = [c for c in pool if videos(c) or any(a.get("reproductor") for a in leer_noticia(c))]
-    for c in pool:
-        redes = sorted({r for r, _ in todos(c)})
-        pagina = any(a.get("reproductor") for a in leer_noticia(c))
-        if redes or pagina:
-            nota_r = ", ".join(r if r in bajables else f"{r} (no se puede bajar sin cuenta)" for r in redes)
-            log(f"  🎥 {c['tema'][:80]}: {nota_r or ''}{' + reproductor en la página' if pagina else ''}")
-    sin_video = [c for c in pool if c not in con_video][:3]
-    orden = [(c, False) for c in con_video] + [(c, True) for c in sin_video]
-    if not orden:
-        log("  no hay noticias nuevas para reel")
-        return
+
+def _reel_con_video_de(noticia, candidatos, carril, limite):
+    """Busca video real de esta noticia y arma el reel. Devuelve (ruta, duración, nota) o None."""
+    articulos = articulos_vigentes(noticia)
+    if not any(len(a["texto"]) >= 300 for a in articulos):
+        return None
+    log(f"\n  → {noticia['tema']}")
+    try:
+        nota = _nota_de_reel(noticia, articulos)
+    except ErrorGemini as e:
+        log(f"    no se pudo redactar: {str(e)[:150]}")
+        return None
+    resumen = " ".join(a["texto"][:600] for a in articulos if a["texto"])[:1500]
+    ruta, dur, clip = c18_clip.reel_con_video(
+        candidatos, nota["titulo_limpio"], resumen, nota["titulo"], nota["categoria"],
+        os.path.join(SALIDA, f"reel_{carril}.mp4"), os.path.join(SALIDA, "video_ronda"), gemini,
+        nota.get("busqueda_video", ""), noticia.get("figuras") or nota.get("claves", []), "",
+        nota.get("guion", ""), nota.get("claves", []), "", bool(nota.get("alerta")),
+        larga=carril == "global" and noticia.get("tema_fb", False), fin=limite)
+    nota["clip"] = clip
+    return (ruta, dur, nota) if ruta else None
+
+
+def fotos_de_la_noticia(noticia, items, historial):
+    """Todas las fotos que hay a mano de esta noticia: las de sus artículos, las de otros titulares de la ronda sobre
+    lo mismo (Vladimir Jr. salió 5 rondas con 9/10 y nunca llegó a reel por tener una sola foto, con el debut
+    en todos los medios) y las que el bot ya publicó de este tema."""
+    articulos = leer_noticia(noticia)
+    fotos = [(a["imagen"], a["medio"], a["link"]) for a in articulos if a.get("imagen")]
+    fotos += [(u, a["medio"], a["link"]) for a in articulos for u in a.get("imagenes", [])]
+    fotos += [(u, a["medio"], a["link"]) for a in articulos for u in a.get("imagenes_cuerpo", [])]
+    p = _palabras_clave(noticia["tema"] + " " + " ".join(g["titulo"] for g in noticia["grupo"][:2]))
+    propias = {g["link"] for g in noticia["grupo"]}
+
+    def parecido(texto):
+        r = _palabras_clave(texto)
+        comunes = len(p & r)
+        return comunes if comunes >= 2 and comunes / max(1, min(len(p), len(r))) >= 0.3 else 0
+    hermanas = sorted((i for i in items if i["directo"] and i["link"] not in propias and parecido(i["titulo"])),
+                      key=lambda i: -parecido(i["titulo"]))[:4]
+    if hermanas:
+        for a in leer_noticia({"grupo": hermanas}):
+            fotos += [(u, a["medio"], a["link"]) for u in [a.get("imagen")] + a.get("imagenes_cuerpo", [])[:4] if u]
+    hace3 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)
+    for h in historial:
+        if h.get("foto") and dt.datetime.fromisoformat(h["fecha"]) > hace3 \
+                and parecido(h.get("tema", "") + " " + h.get("titulo", "")):
+            fotos.append((h["foto"], "publicada antes", (h.get("urls") or [""])[0]))
+    return fotos
+
+
+def _reel_de_fotos_de(noticia, items, historial, carril):
+    """Reel con las fotos de esta noticia y la voz de Emilio. Devuelve (ruta, duración, nota) o None.
+    Hacen falta REEL_FOTOS_MIN fotos distintas (con 2 repetidas se ve mal: Carlos, 6/12/2026) y por lo menos una
+    del protagonista (hablaba de Yailin y solo salieron fanáticos)."""
+    articulos = articulos_vigentes(noticia)
+    if not any(len(a["texto"]) >= 300 for a in articulos):
+        return None
+    candidatas = fotos_de_la_noticia(noticia, items, historial)
+    distintas = len({f[0] for f in candidatas})
+    log(f"\n  📷 {noticia['tema']}: {distintas} foto(s) para revisar")
+    if distintas < REEL_FOTOS_MIN:
+        return None
+    buenas = reunir_fotos(candidatas, noticia["grupo"][0]["titulo"], maximo=REEL_FOTOS_MIN + 2)
+    if len(buenas) < REEL_FOTOS_MIN:
+        log(f"    solo {len(buenas)} foto(s) buena(s) (hacen falta {REEL_FOTOS_MIN})")
+        return None
+    if not any(f["protagonista"] for f in buenas):
+        log("    ninguna foto muestra al protagonista de la noticia")
+        return None
+    buenas.sort(key=lambda f: not f["protagonista"])  # que empiece con el protagonista
+    try:
+        nota = _nota_de_reel(noticia, articulos)
+    except ErrorGemini as e:
+        log(f"    no se pudo redactar: {str(e)[:150]}")
+        return None
+    motivos = (nota.get("clip") or {}).get("motivos") or ["ninguna de las noticias fuertes trajo un video que sirva"]
+    ruta, dur = c18_clip.reel_de_fotos([(f["img"], f["fx"], f["fy"]) for f in buenas], nota,
+                                       os.path.join(SALIDA, f"reel_{carril}.mp4"),
+                                       os.path.join(SALIDA, "fotos_ronda"), bool(nota.get("alerta")))
+    nota["clip"] = {"motivos": motivos}
+    return ruta, dur, nota
+
+
+def reel_del_carril(carril, candidatas, items, historial, cid, limite):
+    """Hace y publica el reel de un carril. Devuelve True si salió."""
+    red = "Facebook" if carril == "global" else "Instagram y TikTok"
+    pool = pool_del_reel(candidatas, carril, historial)[:10]
+    log(f"\n🎬 Reel para {red}: {len(pool)} noticia(s) con {REEL_VIRAL_MIN}/10 o más")
+    if not pool:
+        return False
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        list(ex.map(leer_noticia, pool))
+    videos = _videos_por_noticia(pool)
+    # las fotos (revisarlas y armar el reel) necesitan unos 4 minutos: la búsqueda de video no se los puede comer
+    limite_video = limite - 4 * 60
+    con_fotos = os.getenv("REEL_FOTOS", "").strip().lower() not in ("no", "0", "false", "apagado")
     intentos = 0
-    for noticia, buscar in orden:
-        if time.time() - inicio > 9 * 60:
-            log("  se acabó el tiempo del reel de esta ronda")
+    for grupo in separar_fuertes(pool, carril):
+        # 1) video real; entre las de igual nota, primero las que ya lo traen
+        for c in sorted(grupo, key=lambda c: (pool.index(c) if carril == "global" and c["tema_fb"] else 99,
+                                              -c.get("viral", 5), not videos[pool.index(c)])):
+            if intentos >= REEL_INTENTOS or time.time() > limite_video:
+                break
+            intentos += 1
+            try:
+                hecho = _reel_con_video_de(c, videos[pool.index(c)], carril, limite_video)
+            except Exception as e:  # noqa: BLE001  (una noticia con problemas no deja sin reel a las demás)
+                log(f"    esta noticia falló ({type(e).__name__}: {str(e)[:150]}); se prueba con otra")
+                continue
+            if hecho:
+                publicar_reel_de_la_ronda(*hecho, c, historial, cid, carril)
+                return True
+        # 2) fotos: la más fuerte que tenga 3 buenas
+        for c in grupo if con_fotos else []:
+            if time.time() > limite - 2 * 60:
+                log("  se acabó el tiempo de este reel")
+                return False
+            try:
+                hecho = _reel_de_fotos_de(c, items, historial, carril)
+            except Exception as e:  # noqa: BLE001
+                log(f"    el reel de fotos falló ({str(e)[:200]})")
+                continue
+            if hecho:
+                publicar_reel_de_la_ronda(*hecho, c, historial, cid, carril)
+                return True
+    log(f"  ninguna noticia dio para reel de {red} en esta ronda")
+    return False
+
+
+def reels_de_la_ronda(candidatas, items, historial, cid, inicio):
+    """Hasta dos reels por ronda: primero el de RD (Instagram y TikTok) y después el de Facebook."""
+    fin = inicio + FIN_REELS
+    REELS_NOTAS.clear()
+    for n, carril in enumerate(("dominicano", "global")):
+        queda = fin - time.time()
+        if queda < 5 * 60:
+            log("\nSe acabó el tiempo de la ronda para más reels.")
             break
-        if intentos >= REEL_INTENTOS:
-            log(f"  ya se probaron {REEL_INTENTOS} noticias para el reel en esta ronda")
-            break
-        articulos = leer_noticia(noticia)
-        if not any(len(a["texto"]) >= 300 for a in articulos):
+        # si el de RD salió también en Facebook, el segundo solo se hace si hay algo de Haití o El Salvador
+        estrella = carril == "global" and any(c["carril"] in ("global", "ambos") and es_tema_fb(c["tema"])
+                                              for c in candidatas)
+        hacer, motivo = toca_reel(carril, historial, sin_espera=estrella)
+        if not hacer:
+            log(f"\nSin reel para {'Facebook' if carril == 'global' else 'Instagram y TikTok'}: {motivo}")
             continue
-        intentos += 1
-        log(f"\n  → {noticia['tema']}")
+        limite = time.time() + (queda * 0.5 if n == 0 else queda)  # el primero le deja tiempo al segundo
+        FIN_GEMINI[0] = limite
         try:
-            nota = redactar(noticia, articulos)
-        except ErrorGemini as e:
-            log(f"    no se pudo redactar: {e}")
-            continue
-        candidatos = videos(noticia) + [(f"{a['medio']} (página)", a["link"]) for a in articulos if a.get("reproductor")]
-        resumen = " ".join(a["texto"][:600] for a in articulos if a["texto"])[:1500]
-        salida = os.path.join(SALIDA, "reel_ronda.mp4")
-        ruta, dur, clip = c18_clip.reel_con_video(
-            candidatos, nota["titulo_limpio"], resumen, nota["titulo"], nota["categoria"], salida,
-            os.path.join(SALIDA, "video_ronda"), gemini, nota.get("busqueda_video", "") if buscar else "",
-            noticia.get("figuras") or nota.get("claves", []), "", nota.get("guion", ""), nota.get("claves", []),
-            "", bool(nota.get("alerta")))
-        nota["clip"] = clip
-        if ruta:
-            publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril)
-            return
-    # Sin video real: el reel con las fotos de la noticia y la voz de Emilio, en la plantilla (REEL_FOTOS=no lo apaga)
-    if os.getenv("REEL_FOTOS", "").strip().lower() not in ("no", "0", "false", "apagado") and pool:
-        noticia = pool[0]
-        articulos = leer_noticia(noticia)
-        try:
-            nota = redactar(noticia, articulos)
-            fotos = [(a["imagen"], a["medio"], a["link"]) for a in articulos if a.get("imagen")]
-            fotos += [(u, a["medio"], a["link"]) for a in articulos for u in a.get("imagenes", [])]
-            fotos += [(u, a["medio"], a["link"]) for a in articulos for u in a.get("imagenes_cuerpo", [])]
-            ruta_foto, _, url_foto, huella_foto = buscar_foto(fotos, noticia["grupo"][0]["titulo"],
-                                                             os.path.join(SALIDA, "foto_reel.jpg"),
-                                                             {"urls": set(), "huellas": set()})
-            if ruta_foto:
-                principal = (ULTIMA_FOTO["img"], ULTIMA_FOTO["fx"], ULTIMA_FOTO["fy"])
-                principal_protagonista = PROTAGONISTA[0]
-                extra = fotos_extra(fotos, noticia["grupo"][0]["titulo"], url_foto, huella_foto,
-                                    maximo=REEL_FOTOS_MIN + 2, protagonista=True)
-                # Con 2 fotos repetidas en todo el video se ve mal (Carlos, 6/12/2026): hacen falta 3.
-                if 1 + len(extra) < REEL_FOTOS_MIN:
-                    log(f"  reel de fotos: solo {1 + len(extra)} foto(s) buena(s) (hacen falta "
-                        f"{REEL_FOTOS_MIN}); no se hace")
-                    return
-                # Puede llevar fotos del público o del lugar, pero por lo menos una tiene que ser del
-                # protagonista (Carlos: la noticia hablaba de Yailin y solo salieron fanáticos).
-                marcas = [principal_protagonista] + [e.get("protagonista", True) for e in ULTIMA_EXTRA]
-                if not any(marcas):
-                    log("  reel de fotos: ninguna foto muestra al protagonista de la noticia; no se hace")
-                    return
-                if not principal_protagonista:  # que el reel empiece con la del protagonista
-                    i = next(i for i, m in enumerate(marcas[1:]) if m)
-                    principal, extra[i] = extra[i], principal
-                ruta, dur = c18_clip.reel_de_fotos([principal] + extra, nota, os.path.join(SALIDA, "reel_ronda.mp4"),
-                                                   os.path.join(SALIDA, "fotos_ronda"), bool(nota.get("alerta")))
-                nota["clip"] = {"motivos": ["ninguna noticia de la ronda trajo un video que sirva"]}
-                publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril)
-                return
+            reel_del_carril(carril, candidatas, items, historial, cid, limite)
         except Exception as e:  # noqa: BLE001
-            log(f"  el reel de fotos falló ({e})")
-    log("  ninguna noticia de esta ronda trajo un video que sirva: no hay reel")
+            log(f"\nEl reel falló: {str(e)[:300]}")
+            traceback.print_exc()
+        finally:
+            FIN_GEMINI[0] = None
 
 
 def publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril="ambos"):
@@ -1434,24 +1701,26 @@ def publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril="
         dur += extra
     carril_noticia = noticia.get("carril", "ambos")
     redes = redes_del_reel(carril_noticia)  # global → Facebook, dominicano → Instagram y TikTok, ambos → todas
-    if carril_noticia != "ambos":
-        carril = carril_noticia  # para turnar bien el carril de la próxima ronda
     if REEL_MUESTRA:  # hoja con un cuadro cada 2.5 s, para revisar la muestra sin abrir Telegram
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", ruta, "-vf",
                         "fps=1/2.5,scale=216:-2,tile=6x3:padding=6:color=white", "-frames:v", "1",
-                        os.path.join(SALIDA, "hoja1.jpg")], check=False, timeout=120)
-        with open(os.path.join(SALIDA, "noticia1.txt"), "w", encoding="utf-8") as f:
+                        os.path.join(SALIDA, f"hoja_{carril}.jpg")], check=False, timeout=120)
+        with open(os.path.join(SALIDA, f"noticia_{carril}.txt"), "w", encoding="utf-8") as f:
             f.write(nota["titulo_limpio"] + "\n\n" + nota["pie"] + aviso_video(nota) + "\n")
-    with open(ruta, "rb") as f:
-        enviado = tg("sendVideo", data={"chat_id": cid, "caption": nota["pie"][:1000], "supports_streaming": "true",
-                                        "width": 1080, "height": 1350, "duration": int(dur)},
-                     files={"video": ("coordenada18.mp4", f, "video/mp4")}, timeout=300)
+    mensaje = None  # si Telegram falla, el reel se publica igual
+    try:
+        with open(ruta, "rb") as f:
+            mensaje = tg("sendVideo", data={"chat_id": cid, "caption": nota["pie"][:1000], "supports_streaming": "true",
+                                            "width": 1080, "height": 1350, "duration": int(dur)},
+                         files={"video": ("coordenada18.mp4", f, "video/mp4")}, timeout=300)["message_id"]
+    except Exception as e:  # noqa: BLE001
+        log(f"  no se pudo mandar el reel a Telegram ({str(e)[:150]}); se publica igual")
     if REEL_MUESTRA:
-        _responder(cid, enviado["message_id"], "🎬 Reel de muestra: no se publicó nada.\n"
+        _responder(cid, mensaje, "🎬 Reel de muestra: no se publicó nada.\n"
                    f"Se habría publicado en: {' y '.join(sorted(redes | ({'tiktok'} if 'instagram' in redes else set()))).title()} "
                    f"(carril {carril_noticia}, {noticia.get('viral', '?')}/10: {noticia.get('porque', '')})"
                    + aviso_video(nota))
-        enviar_texto_grupos(cid, nota, enviado["message_id"])
+        enviar_texto_grupos(cid, nota, mensaje)
         return
     lineas, info = [], {}
     if meta_activo() and not APROBAR:
@@ -1486,9 +1755,11 @@ def publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril="
                     lineas.append(f"⚠️ Reel en TikTok no salió: {str(e)[:250]}")
             else:
                 lineas.append(f"⏸️ Reel en TikTok: ya salieron {LIMITE_TIKTOK} en 24 horas, que es lo más que deja.")
-    _responder(cid, enviado["message_id"], "\n".join(lineas) + aviso_video(nota))
-    enviar_texto_grupos(cid, nota, enviado["message_id"])
-    REEL_EN_RONDA[0] += 1
+    _responder(cid, mensaje, "\n".join(lineas) + aviso_video(nota))
+    enviar_texto_grupos(cid, nota, mensaje)
+    if meta_activo() and not APROBAR and not info:
+        log(f"  ✘ el reel no salió en ninguna red: {nota['titulo_limpio']}")
+        return
     historial.append({
         "reel": True, **info,
         "fecha": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
@@ -1603,13 +1874,27 @@ def _botones(que="Publicar"):
     ]})
 
 
+class CorteMeta(RuntimeError):
+    """Se cortó la conexión con Meta: no se sabe si lo último que se mandó llegó o no."""
+
+
 def graph(metodo, ruta, params=None, files=None, token=None):
     p = dict(params or {})
     p["access_token"] = (token or os.environ["META_PAGE_TOKEN"]).strip()
-    if metodo == "GET":
-        r = requests.get(f"{GRAPH}/{ruta}", params=p, timeout=60)
+    # las consultas se repiten si se corta la conexión; las publicaciones no, para no publicar doble
+    for intento in range(3 if metodo == "GET" else 1):
+        if intento:
+            time.sleep(5)
+        try:
+            if metodo == "GET":
+                r = requests.get(f"{GRAPH}/{ruta}", params=p, timeout=60)
+            else:
+                r = requests.post(f"{GRAPH}/{ruta}", data=p, files=files, timeout=180)
+            break
+        except requests.RequestException as e:
+            corte = type(e).__name__
     else:
-        r = requests.post(f"{GRAPH}/{ruta}", data=p, files=files, timeout=180)
+        raise CorteMeta(f"Meta no contestó ({corte})")
     try:
         datos = r.json()
     except ValueError:
@@ -1706,7 +1991,20 @@ def _ig_publicar(cont, intentos, pausa):
         time.sleep(pausa)
     else:
         raise RuntimeError("Instagram tardó demasiado procesando el archivo")
-    media = graph("POST", f"{META_IG_ID}/media_publish", params={"creation_id": cont})["id"]
+    for n in range(4):
+        try:
+            media = graph("POST", f"{META_IG_ID}/media_publish", params={"creation_id": cont})["id"]
+            break
+        except CorteMeta:  # se cortó justo al publicar: si ya salió, no se publica otra vez
+            time.sleep(10)
+            if graph("GET", cont, params={"fields": "status_code"}).get("status_code") == "PUBLISHED":
+                return "https://www.instagram.com/coordenada18/"
+            if n == 3:
+                raise
+        except RuntimeError as e:  # 9007: todavía no está listo de verdad (no se publicó nada)
+            if "9007" not in str(e) or n == 3:
+                raise
+            time.sleep(10)
     try:
         return graph("GET", media, params={"fields": "permalink"}).get("permalink") or "https://www.instagram.com/coordenada18/"
     except RuntimeError:
@@ -1750,9 +2048,12 @@ def publicar_instagram(url_imagen, texto):
 def _rupload(url, datos):
     """Sube un video a los servidores de Meta (rupload)."""
     token = os.environ["META_PAGE_TOKEN"].strip()
-    r = requests.post(url, data=datos, timeout=600, headers={
-        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(datos)),
-        "Content-Type": "application/octet-stream"})
+    try:
+        r = requests.post(url, data=datos, timeout=600, headers={
+            "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(datos)),
+            "Content-Type": "application/octet-stream"})
+    except requests.RequestException as e:  # todavía no se ha publicado nada: se puede reintentar
+        raise RuntimeError(f"se cortó la subida del video a Meta ({type(e).__name__})") from None
     try:
         res = r.json()
     except ValueError:
@@ -1790,6 +2091,8 @@ def publicar_facebook_reel(video, texto, portada=None):
             poner_portada_facebook(vid, portada)
         _like_reel(vid)
         return f"https://www.facebook.com/reel/{vid}"
+    except CorteMeta:  # no se sabe si salió: mejor no publicarlo otra vez como video normal
+        raise
     except RuntimeError as e:
         # si los Reels fallan, se publica como video normal de la página
         log(f"  reel de Facebook falló ({e}); se intenta como video normal")
@@ -1867,7 +2170,7 @@ TIKTOK_POR_RONDA = int(os.getenv("TIKTOK_POR_RONDA", "") or 1)  # así se repart
 _TIKTOK = {}
 TIKTOK_EN_RONDA = [0]
 # Cupo de TikTok que se guarda para los reels (los reels del carril dominicano van a Instagram Y a TikTok)
-TIKTOK_RESERVA_REELS = int(os.getenv("TIKTOK_RESERVA_REELS", "") or 6)
+TIKTOK_RESERVA_REELS = int(os.getenv("TIKTOK_RESERVA_REELS", "") or 10)
 
 
 def tiktoks_24h(historial):
@@ -2102,8 +2405,9 @@ def _responder(cid, msg_id, texto):
         texto = texto + "\n" + "\n".join(NOTAS_LIKE)
         NOTAS_LIKE.clear()
     try:
-        datos = {"chat_id": cid, "text": texto, "reply_to_message_id": msg_id,
-                 "disable_web_page_preview": True}
+        datos = {"chat_id": cid, "text": texto, "disable_web_page_preview": True}
+        if msg_id:  # sin mensaje al que responder (Telegram falló antes), va suelto
+            datos["reply_to_message_id"] = msg_id
         botones = _botones_like(texto)
         if botones:
             datos["reply_markup"] = json.dumps({"inline_keyboard": botones})
@@ -2239,37 +2543,6 @@ def mandar_al_taller(nota, fotos):
         raise RuntimeError(f"GitHub respondió {r.status_code}: {r.text[:200]}")
 
 
-def quiere_reel(nota, historial):
-    """¿Esta noticia lleva reel? Cada 2 horas, más o menos, sale uno con la mejor noticia del momento (hasta
-    REELS_MAX_DIA al día), para que la página nunca se quede quieta aunque no haya noticias fuertes.
-    Los temas que no pegan en reels (actos de partido, anuncios de instituciones, desgracias) esperan a otra
-    noticia, salvo que lleve rato sin salir ninguno. Devuelve (sí o no, motivo)."""
-    if REEL_MUESTRA:
-        return True, ""
-    if not REELS:
-        return False, ""
-    if REEL_EN_RONDA[0] >= 1:
-        return False, "ya se hizo uno en esta ronda"
-    ahora = dt.datetime.now(dt.timezone.utc)
-    hoy = ahora_rd().date()
-    del_dia = [dt.datetime.fromisoformat(h["fecha"]) for h in historial
-               if h.get("reel") and dt.datetime.fromisoformat(h["fecha"]).astimezone(RD).date() == hoy]
-    if len(del_dia) >= REELS_MAX_DIA:
-        return False, f"ya salieron {REELS_MAX_DIA} hoy"
-    desde_ultimo = ahora - max(del_dia) if del_dia else None
-    urgente = nota.get("urgente") and nota.get("fuerza", 5) >= REEL_FUERZA
-    if desde_ultimo is not None and desde_ultimo < dt.timedelta(hours=REEL_HORAS_ENTRE):
-        if not (urgente and desde_ultimo >= dt.timedelta(hours=1)):
-            return False, "el último salió hace poco (se reparten en el día)"
-    # «atrasado»: lleva rato sin reel (o ya son las 8 y no ha salido ninguno hoy)
-    atrasado = (ahora_rd().hour >= 8 if desde_ultimo is None
-                else desde_ultimo >= dt.timedelta(hours=REEL_HORAS_ENTRE + 1.5))
-    tema = nota.get("tema", "otro")
-    if tema in TEMAS_MALOS and not nota.get("urgente") and not atrasado:
-        return False, f"es de un tema que no pega en reels ({tema.replace('_', ' ')}); espera otra noticia"
-    return True, ""
-
-
 _VACIAS = {"para", "como", "este", "esta", "estos", "estas", "tras", "sobre", "entre", "desde", "hasta", "pero",
            "porque", "donde", "cuando", "luego", "ante", "contra", "durante", "segun", "tiene", "tienen", "fueron",
            "sera", "seran", "hace", "dice", "dijo", "afirma", "asegura", "anuncia", "nuevo", "nueva", "nuevos",
@@ -2278,13 +2551,25 @@ _VACIAS = {"para", "como", "este", "esta", "estos", "estas", "tras", "sobre", "e
            "millones", "caso", "informo", "informa", "semana", "hoyo", "este", "otros", "otras", "donde"}
 
 
+# Palabras que salen en casi todas las noticias de Haití y El Salvador: que dos las compartan no quiere decir que
+# sean la misma (si no, después de un reel de Haití se bloqueaban por 2 días las noticias nuevas de Haití)
+_COMUNES_FB = {"haiti", "haitiano", "haitiana", "haitianos", "haitianas", "bukele", "nayib", "salvador", "salvadoreno",
+               "salvadorena", "salvadorenos", "salvadorenas", "pandilla", "pandillas", "pandilleros", "militar",
+               "militares", "soldados", "tropas", "fuerzas", "ejercito", "carrefour", "puerto", "principe", "operativo"}
+
+
+def mismo_tema(p, r):
+    """¿Las palabras clave de dos noticias dicen que son la misma?"""
+    p, r = p - _COMUNES_FB, r - _COMUNES_FB
+    return len(p & r) >= 2 and len(p & r) / max(1, min(len(p), len(r))) >= 0.25
+
+
 def _palabras_clave(texto):
     return {w for w in re.findall(r"[a-z0-9ñ]+", sin_tildes(texto.lower())) if len(w) > 3 and w not in _VACIAS}
 
 
 def ronda(cantidad, sin_enviar=False, solo_publicar=False):
     TIKTOK_EN_RONDA[0] = 0
-    REEL_EN_RONDA[0] = 0
     if REEL_MUESTRA:
         cantidad = 1
     os.makedirs(SALIDA, exist_ok=True)
@@ -2296,7 +2581,7 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
             procesar_aprobaciones(cid)
         except Exception as e:  # noqa: BLE001
             traceback.print_exc()
-            tg("sendMessage", data={"chat_id": cid, "text": f"⚠️ Error al revisar las aprobaciones: {str(e)[:300]}"})
+            avisar(cid, f"⚠️ Error al revisar las aprobaciones: {str(e)[:300]}")
     if solo_publicar:
         log("Solo se publicaron las aprobadas (no se buscaron noticias nuevas).")
         return []
@@ -2314,6 +2599,12 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
     log(f"Escogiendo noticias entre {len(items)} titulares…")
     candidatas = seleccionar(items, historial, cantidad)
     log(f"  {len(candidatas)} candidatas ({time.time() - inicio:.0f} s)")
+
+    # Primero los reels: uno para RD (Instagram y TikTok) y otro para Facebook. Así la noticia más fuerte sale en
+    # reel y no se repite en imagen, y las imágenes son de otras noticias (28/12/2026: antes iban primero las
+    # imágenes y el tema más fuerte del momento se gastaba ahí). Si no dio para reel, sale en imagen.
+    if not sin_enviar and candidatas:
+        reels_de_la_ronda(candidatas, items, historial, cid, inicio)
 
     # fotos de los últimos 3 días: no se repiten (los medios usan fotos de archivo para varias noticias)
     hace3 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)
@@ -2335,7 +2626,7 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
         if {g["link"] for g in noticia["grupo"]} & urls:
             return True
         p = _palabras_clave(noticia["tema"] + " " + " ".join(g["titulo"] for g in noticia["grupo"][:2]))
-        return any(len(p & r) >= 2 and len(p & r) / max(1, min(len(p), len(r))) >= 0.25 for r in palabras)
+        return any(mismo_tema(p, r) for r in palabras)
 
     def ya_salio_en_reel(noticia):
         return _parecida(noticia, urls_reel, palabras_reel)
@@ -2344,40 +2635,20 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
         return _parecida(noticia, urls_img, palabras_img)
 
     hechas = []
-    for noticia in ([] if REEL_MUESTRA else candidatas):  # en las muestras de reel solo se hace el reel
-        if len(hechas) >= cantidad:
-            break
-        if ya_salio_en_reel(noticia):
-            log(f"\n→ {noticia['tema']}: ya salió en reel, no se publica en imagen")
-            contar("ya salió en reel")
-            continue
-        if ya_salio_en_imagen(noticia):
-            log(f"\n→ {noticia['tema']}: ya salió en imagen (queda disponible para reel)")
-            continue
-        if time.time() - inicio > LIMITE_SEGUNDOS:
-            log("\nSe acabó el tiempo de esta ronda; lo demás queda para la próxima.")
-            break
+
+    def preparar_y_publicar(noticia):
+        """Busca la foto, redacta, arma la imagen y la publica."""
         log(f"\n→ {noticia['tema']}")
         directos = [g for g in noticia["grupo"] if g["directo"]][:4]
-        articulos = leer_noticia(noticia)
-        # Las sacadas de una portada no traen hora: si el artículo dice que es de anteayer o antes, no sirve
-        hoy_rd = ahora_rd().date()
-        viejos = [a for a in articulos if not a["fecha"] and a.get("publicada")
-                  and (hoy_rd - a["publicada"]).days > 1]
-        if viejos:
-            for a in viejos:
-                log(f"    {a['medio']}: es del {a['publicada'].strftime('%d/%m')}, muy vieja, no se usa")
-            articulos = [a for a in articulos if a not in viejos]
-            links_viejos = {a["link"] for a in viejos}
-            vigentes = {g["medio"].lower() for g in noticia["grupo"] if g["link"] not in links_viejos}
-            if not articulos or len(vigentes) < 2:
-                log("    sin la vieja ya no sale en 2 medios, se salta")
-                contar("noticia vieja")
-                continue
+        articulos = articulos_vigentes(noticia)
+        if not articulos:
+            log("    sin la vieja ya no sale en 2 medios, se salta")
+            contar("noticia vieja")
+            return
         if not any(len(a["texto"]) >= 300 for a in articulos):
             log("    sin texto suficiente, se salta")
             contar("no se pudo leer el artículo")
-            continue
+            return
 
         fotos = [(a["imagen"], a["medio"], a["link"]) for a in articulos if a.get("imagen")]
         fotos += [(u, a["medio"], a["link"]) for a in articulos for u in a.get("imagenes", [])]
@@ -2387,7 +2658,7 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
         if not ruta_foto:
             log("    sin foto limpia (o solo fotos ya usadas), se salta")
             contar("sin foto limpia")
-            continue
+            return
         usadas["urls"].add(url_foto)
         usadas["huellas"].add(huella_foto)
 
@@ -2396,7 +2667,7 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
         except ErrorGemini as e:
             log(f"    no se pudo redactar: {e}")
             contar("Gemini no pudo redactarla")
-            continue
+            return
 
         # «ÚLTIMO MINUTO» solo si algún medio la publicó en las últimas 2 horas
         limite = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=2)
@@ -2411,9 +2682,7 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
             titulo=nota["titulo"], categoria=nota["categoria"], foto=ruta_foto, foco=0.5,
             logo=None, sin_logo=False, alerta=nota["alerta"], urgente=nota["urgente"],
             credito=None, dato=None, dato_sub=None, salida=ruta_img))
-        # El reel ya no sale de cada noticia: al final de la ronda se busca, entre las noticias del momento,
-        # la que tenga VIDEO REAL (reel_de_la_ronda).
-        ruta_video, dur, en_taller = None, 0, False
+        ruta_video, dur, en_taller = None, 0, False  # los reels van aparte (reels_de_la_ronda)
         with open(os.path.join(SALIDA, f"noticia{n}.txt"), "w", encoding="utf-8") as f:
             f.write(nota["titulo_limpio"] + "\n\n" + nota["pie"] + "\n\nGUION:\n" + nota["guion"] + "\n")
         log(f"    ✔ {nota['titulo_limpio']} ({time.time() - inicio:.0f} s)")
@@ -2421,13 +2690,17 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
 
         # Se manda enseguida, sin esperar a la otra noticia
         if not sin_enviar:
-            enviados = enviar(cid, nota, n, ruta_img, ruta_video, dur)
+            try:
+                enviados = enviar(cid, nota, n, ruta_img, ruta_video, dur)
+            except Exception as e:  # noqa: BLE001
+                log(f"    no se pudo mandar a Telegram ({str(e)[:150]}); se publica igual")
+                enviados = [{"message_id": None}]
             if REEL_MUESTRA:
                 _responder(cid, enviados[-1]["message_id"],
                            ("🎬 Reel de muestra: no se publicó nada en Facebook, Instagram ni TikTok."
                             if ruta_video else f"⚠️ El reel de muestra no salió: {nota.get('reel_error', 'sin detalle')}")
                            + aviso_video(nota))
-                continue
+                return
             publicado = {}
             if meta_activo() and not APROBAR:
                 log("    publicando en Facebook e Instagram…")
@@ -2454,28 +2727,36 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
             })
             guardar_historial(historial)
 
-    # Reel de la ronda: entre las noticias del momento, la que tenga VIDEO REAL
-    if not sin_enviar and candidatas:
-        hacer, motivo = quiere_reel({}, historial)
-        if hacer:
-            try:
-                reel_de_la_ronda(candidatas, historial, cid)
-            except Exception as e:  # noqa: BLE001
-                log(f"\nEl reel de la ronda falló: {e}")
-                traceback.print_exc()
-        elif motivo:
-            log(f"\nSin reel en esta ronda: {motivo}")
+    for noticia in ([] if REEL_MUESTRA else candidatas):  # en las muestras de reel solo se hace el reel
+        if len(hechas) >= cantidad:
+            break
+        if ya_salio_en_reel(noticia):
+            log(f"\n→ {noticia['tema']}: ya salió en reel, no se publica en imagen")
+            contar("ya salió en reel")
+            continue
+        if ya_salio_en_imagen(noticia):
+            log(f"\n→ {noticia['tema']}: ya salió en imagen (queda disponible para reel)")
+            continue
+        if time.time() - inicio > LIMITE_SEGUNDOS:
+            log("\nSe acabó el tiempo de esta ronda; lo demás queda para la próxima.")
+            break
+        try:
+            preparar_y_publicar(noticia)
+        except Exception as e:  # noqa: BLE001  (antes una sola noticia con problemas tumbaba la ronda entera)
+            log(f"    esta noticia falló y se salta: {type(e).__name__}: {str(e)[:200]}")
+            traceback.print_exc()
+            contar("falló al prepararla")
 
     if not hechas and not sin_enviar and not REEL_MUESTRA:
         directos = sum(1 for i in items if i["directo"])
         detalle = "\n".join(f"• {k}: {v}" for k, v in sorted(MOTIVOS.items(), key=lambda x: -x[1]))
-        tg("sendMessage", data={"chat_id": cid, "text":
+        avisar(cid,
             f"Coordenada 18 · ronda de las {ahora_rd().strftime('%I:%M %p')}: no encontré noticias nuevas "
             "confirmadas en 2 medios y con foto limpia. Pruebo otra vez en la próxima ronda.\n\n"
             f"Leí {directos} titulares nuevos."
             + (f" No respondieron: {', '.join(FALLIDOS)}." if FALLIDOS else "")
             + (f" Noticias descartadas y por qué:\n{detalle}" if detalle else
-               " Ninguna noticia salió en 2 medios a la vez.")})
+               " Ninguna noticia salió en 2 medios a la vez."))
     if not sin_enviar:
         guardar_historial(historial)
     log(f"\nListo: {len(hechas)} noticia(s) en {time.time() - inicio:.0f} s.")
@@ -2495,7 +2776,7 @@ def main():
     except Exception as e:  # noqa: BLE001
         traceback.print_exc()
         # Google saturado (no es una falla del bot): la ronda se salta sin marcar error, la próxima sigue normal
-        saturado = isinstance(e, ErrorGemini) and any(f"HTTP {c}" in str(e) for c in (429, 500, 502, 503, 504))
+        saturado = isinstance(e, ErrorGemini) and not any(f"HTTP {c}" in str(e) for c in (400, 401, 403, 404))
         if not a.sin_enviar and os.getenv("TELEGRAM_TOKEN"):
             try:
                 tg("sendMessage", data={"chat_id": chat_id(), "text": (
