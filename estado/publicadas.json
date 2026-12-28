@@ -2,45 +2,6 @@
  {
   "reel": false,
   "ig_img": true,
-  "fecha": "2026-12-21T18:14:48+00:00",
-  "tema": "Raulín Rosendo despierta y evoluciona favorablemente en UCI tras coma inducido",
-  "titulo": "El salsero Raulín Rosendo despierta y muestra una evolución favorable en cuidados intensivos",
-  "urls": [
-   "https://n.com.do/2026/12/21/raulin-rosendo-esta-estable-y-permanece-en-uci-tras-coma-inducido/",
-   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/buenas-noticias-raulin-rosendo-evoluciona-favorablemente-cuidados-intensivos_589387.html",
-   "https://cdn.com.do/entretenimiento/raulin-rosendo-despierta-y-presenta-mejoria-en-cuidados-intensivos/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2022/08/Raulín-Rosendo.jpg",
-  "huella": "f3f3f3f3f1c9c9d8",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-21T18:15:52+00:00",
-  "tema": "Procuraduría confirma que DiDi falló en depuración de taxista en caso Francheska Peralta",
-  "titulo": "Procuraduría afirma que DiDi no depuró a conductor acusado del crimen contra Francheska Peralta",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/nacional/2026/12/21/didi-y-antecedentes-penales-de-taxista-en-caso-francheska-peralta/3755457",
-   "https://n.com.do/2026/12/21/procuraduria-afirma-que-didi-no-depuro-al-conductor-senalado-en-caso-de-francheska-peralta/",
-   "https://elnuevodiario.com.do/yeni-berenice-revela-fallas-en-la-depuracion-de-conductores-de-didi-tras-caso-francheska-peralta/",
-   "https://hoy.com.do/el-pais/confirmado-didi-no-depuro-al-taxista-del-caso-francheska-dice-procuradora-yeni-berenice_1112490.html"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-3.51.16-PM.webp",
-  "huella": "3313131b36361489",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-21T20:18:53+00:00",
   "tema": "Edenorte suspende los apagones programados hasta el 5 de enero por Navidad",
@@ -2475,5 +2436,81 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-28T18:48:53+00:00",
+  "tema": "Localizan sanos y salvos a enfermera y adolescente reportados como desaparecidos en Santiago",
+  "titulo": "Policía localiza sanos y salvos a enfermera y adolescente reportados como desaparecidos en Santiago",
+  "urls": [
+   "https://n.com.do/2026/12/28/pn-localiza-a-enfermera-y-adolescente-de-16-anos-reportados-desaparecidos-en-santiago/",
+   "https://deultimominuto.com/nacionales/policia-localiza-sanos-y-salvos-2/",
+   "https://remolacha.net/2026/12/rd-aparecen-sanos-y-salvos-la-enfermera-y-el-menor-desaparecidos/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-28T18:50:42+00:00",
+  "tema": "Nayib Bukele muestra en video cómo regresa la vida nocturna a calles de Haití tras operativos salvadoreños",
+  "titulo": "Tropas salvadoreñas devuelven la actividad nocturna a sectores de Puerto Príncipe",
+  "urls": [
+   "https://www.infobae.com/el-salvador/2026/12/28/la-actividad-nocturna-volvio-a-puerto-principe-tras-los-operativos-de-tropas-salvadorenas-contra-las-pandillas/"
+  ],
+  "figuras": [],
+  "video": "https://www.infobae.com/el-salvador/2026/12/28/la-actividad-nocturna-volvio-a-puerto-principe-tras-los-operativos-de-tropas-salvadorenas-contra-las-pandillas/",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-28T18:51:11+00:00",
+  "tema": "Exilio cubano en Miami se lanza a las calles a celebrar ataque militar de EE. UU.",
+  "titulo": "El exilio cubano en Miami celebra en las calles el ataque de Estados Unidos contra la isla",
+  "urls": [
+   "https://n.com.do/2026/12/28/exilio-cubano-en-miami-ve-en-ataque-de-eeuu-el-primer-paso-hacia-el-fin-del-castrismo/",
+   "https://elnuevodiario.com.do/video-exilio-cubano-en-miami-ve-en-ataque-de-ee-uu-el-primer-paso-hacia-el-fin-del-castrismo/",
+   "https://elnacional.com.do/mundo/grito-cuba-libre-exilio-cubano-celebra-miami-ataque-trump-isla_589809.html",
+   "https://eldinero.com.do/392964/al-grito-de-cuba-libre-el-exilio-cubano-celebra-en-miami-el-ataque-de-trump-a-la-isla/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/05b1433d0362e5711d1f356432f155deec8d67b8w-1.webp",
+  "huella": "177941c26c69d3b3",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-28T18:51:53+00:00",
+  "tema": "EE. UU. utilizó cazas F-35 y bombas de alta precisión en ataque militar a Cuba",
+  "titulo": "Estados Unidos atacó con cazas F-35 y bombas instalaciones militares en el puerto de La Habana",
+  "urls": [
+   "https://n.com.do/2026/12/28/estos-son-los-aviones-y-las-bombas-que-utilizo-estados-unidos-para-atacar-a-cuba/",
+   "https://noticiassin.com/mundo/cuba/2026/12/28/eeuu-ataca-cuba-con-cuatro-cazas-f-35-y-bombas-pequenas-2196682/",
+   "https://almomento.net/eeuu-ataco-cuba-con-cazas-f-35-y-bombas-de-pequeno-diametro/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/6f387034-9337-4b1c-a8c4-1c67a7722325-768x1024.png",
+  "huella": "77dd4bcb99679f6f",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
