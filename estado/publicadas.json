@@ -2659,5 +2659,42 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-29T01:36:45+00:00",
+  "tema": "EE.UU. destruye dron iraní sospechoso de minar estrecho de Ormuz",
+  "titulo": "Fuerzas de EE.UU. destruyen dron iraní que intentaba colocar minas en el estrecho de Ormuz",
+  "urls": [
+   "https://noticiassin.com/mundo/2026/12/29/ee-uu-destruye-un-dron-irani-sospechoso-de-minar-ormuz-2197064/",
+   "https://noticiassin.com/estados-unidos/2026/12/28/eeuu-destruye-un-dron-irani-en-el-estrecho-de-ormuz-2197040/",
+   "https://deultimominuto.com/internacionales/eeuu-dron-irani-estrecho-ormuz/"
+  ],
+  "figuras": [],
+  "video": "https://noticiassin.com/estados-unidos/2026/12/28/eeuu-destruye-un-dron-irani-en-el-estrecho-de-ormuz-2197040/",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-29T01:37:16+00:00",
+  "tema": "Empleado devuelve RD$470 mil encontrados en basura y recibe recompensa",
+  "titulo": "Trabajador municipal que devolvió más de 470 mil pesos hallados en la basura recibe recompensa en San Francisco",
+  "urls": [
+   "https://elnacional.com.do/nacionales/trabajador-municipal-devuelve-rd-470-mil-encontro-basura_589888.html",
+   "https://remolacha.net/2026/12/antonio-de-la-cruz-almonte/"
+  ],
+  "foto": "https://remolacha.net/wp-content/uploads/2026/12/antonio-de-la-cruz-almonte.png",
+  "huella": "12e3c5c8525b38ba",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
