@@ -2860,5 +2860,86 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-29T20:44:34+00:00",
+  "tema": "Arresto de hombre por chantaje sexual a menor de 15 años",
+  "titulo": "Arrestan a hombre por presunta explotación sexual y chantaje a un adolescente en el Distrito Nacional",
+  "urls": [
+   "https://elnuevodiario.com.do/arrestan-hombre-acusado-de-presunta-explotacion-sexual-y-amenazas-contra-adolescente-de-15-anos/",
+   "https://hoy.com.do/el-pais/pn-apresa-hombre-investigado-supuesta-explotacion-sexual-chantaje-menor-15-anos_1113090.html",
+   "https://eldia.com.do/policia-arresta-a-hombre-acusado-de-amenazar-y-chantajear-a-adolescente-para-procurar-encuentros-sexuales/",
+   "https://panorama.com.do/arrestan-hombre-investigado-por-presunta-explotacion-sexual-amenazas-y-chantaje-contra-adolescente-de-15-anos/",
+   "https://remolacha.net/2026/12/mario-alberto-crispin-roman/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-29T20:50:07+00:00",
+  "tema": "Adelantan liberación de Sean 'Diddy' Combs",
+  "titulo": "Adelantan para el 7 de enero de 2028 la salida de prisión del rapero estadounidense Sean Diddy Combs",
+  "urls": [
+   "https://noticiassin.com/vida-y-estilo/arte/2026/12/29/sean-diddy-combs-adelanta-su-salida-de-prision-al-7-de-enero-de-2028-2197573/",
+   "https://cdn.com.do/entretenimiento/sean-diddy-combs-saldra-de-prision-el-7-de-enero-de-2028/",
+   "https://remolacha.net/2026/12/se-adelanta-la-fecha-de-liberacion-de-diddy/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-29T20:50:54+00:00",
+  "tema": "Anthony Davis es traspasado a los Warriors",
+  "titulo": "Anthony Davis llega a los Warriors y Draymond Green es enviado a los Wizards",
+  "urls": [
+   "https://www.diariolibre.com/deportes/baloncesto/2026/12/29/anthony-davis-llega-a-warriors-y-draymond-green-va-a-washington/3761396",
+   "https://n.com.do/2026/12/29/warriors-acuerdan-recibir-a-anthony-davis-y-enviar-a-draymond-green-a-washington/",
+   "https://eldia.com.do/warriors-adquiere-a-anthony-davis-y-envian-a-draymond-green-a-wizards/",
+   "https://panorama.com.do/warriors-adquieren-anthony-davis-cambio-wizards/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/i-1200x675.webp",
+  "huella": "9b1913a36b5cccdc",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-29T20:51:16+00:00",
+  "tema": "Carolina Mejía anuncia Plásticos por Juguetes",
+  "titulo": "Carolina Mejía anuncia la séptima edición de Plásticos por Juguetes para el próximo 9 de enero",
+  "urls": [
+   "https://hoy.com.do/el-pais/carolina-lanza-septima-edicion-plasticos-juguetes-proximo-sabado-09-enero_1113086.html",
+   "https://eldia.com.do/carolina-anuncia-septima-edicion-de-plasticos-por-juguetes-para-el-9-de-enero/",
+   "https://deultimominuto.com/nacionales/carolina-anuncia/",
+   "https://panorama.com.do/anuncian-septima-edicion-de-plasticos-por-juguetes-sera-el-9-de-enero/",
+   "https://remolacha.net/2026/12/plasticos-por-juguetes-2027/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b34096a6ad49.jpeg",
+  "huella": "b2b2999292da3a9a",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
+  "tipo": "otro"
  }
 ]
