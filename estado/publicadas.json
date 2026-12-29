@@ -2799,5 +2799,66 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-29T19:39:29+00:00",
+  "tema": "El salario exento del pago de Impuesto Sobre la Renta subirá a 40,000 pesos en 2027",
+  "titulo": "Nueva escala del ISR eximirá a empleados con ingresos de hasta 40 mil pesos mensuales desde 2027",
+  "urls": [
+   "https://www.diariolibre.com/economia/finanzas/2026/12/29/escala-salarial-del-isr-en-2027-cuanto-pagaras-en-rd/3761266",
+   "https://listindiario.com/economia/20261229/ingresos-rd-40-000-quedaran-exentos-pago-isr_935307.html",
+   "https://remolacha.net/2026/12/exentos-pago-isr/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-29T19:39:50+00:00",
+  "tema": "Asociación de Bancos aclara que balances mínimos en cuentas no son retenciones",
+  "titulo": "La ABA aclara que el balance mínimo no representa una retención de fondos bancarios",
+  "urls": [
+   "https://www.diariolibre.com/economia/negocios/2026/12/29/aba-aclara-balance-minimo-requerido-no-es-una-retencion-de-fondos/3761128",
+   "https://hoy.com.do/economia/cerrar-cuenta-mantener-balance-minimo-esto-dice-aba_1113078.html",
+   "https://listindiario.com/economia/20261229/aba-explica-balances-minimos-cuentas-ahorro-significan-retencion-fondos_935408.html",
+   "https://acento.com.do/economia/aba-explica-que-los-bancos-pueden-cobrar-cargos-por-no-mantener-el-balance-minimo-en-cuentas-de-ahorro-9815751.html",
+   "https://eldinero.com.do/393107/aba-aclara-que-los-balances-minimos-en-cuentas-de-ahorro-no-constituyen-una-retencion-de-fondos/",
+   "https://remolacha.net/2026/12/balances-minimos-en-cuentas-de-ahorro/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/07/15/imagen-ahorro-e7ac09a2-focus-0-0-1200-675.jpg",
+  "huella": "0d0d6bda99199cbd",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-29T19:40:15+00:00",
+  "tema": "Intrant refuerza la restricción de circulación de vehículos pesados por Año Nuevo",
+  "titulo": "INTRANT restringirá circulación de vehículos pesados por las festividades de Año Nuevo",
+  "urls": [
+   "https://n.com.do/2026/12/29/intrant-desarrolla-segunda-fase-restriccion-de-vehiculos-pesados-desde-este-miercoles-por-festividades-de-ano-nuevo/",
+   "https://eldia.com.do/intrant-restringira-circulacion-de-vehiculos-pesados-desde-este-miercoles-por-ano-nuevo/",
+   "https://acento.com.do/actualidad/intrant-restringe-circulacion-de-vehiculos-pesados-desde-este-miercoles-por-ano-nuevo-9815795.html",
+   "https://remolacha.net/2026/12/reanudan-este-miercoles-restriccion-de-vehiculos-pesados-por-ano-nuevo/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/09/INTRANT-3.jpg",
+  "huella": "c7e399ccaececcb0",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "institucional"
  }
 ]
