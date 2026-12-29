@@ -1,45 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-22T01:40:35+00:00",
-  "tema": "Mujeres acusan de abuso sexual infantil a escritor mexicano",
-  "titulo": "Tres mujeres denuncian abuso sexual infantil contra el empresario mexicano Manelick de la Parra",
-  "urls": [
-   "https://noticiassin.com/mundo/2026/12/22/tres-mujeres-acusan-a-manelick-de-la-parra-de-abuso-infantil-2193743/",
-   "https://deultimominuto.com/internacionales/acusan-de-abuso-sexual-infantil-3/"
-  ],
-  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/SIN-87-1200x675.webp",
-  "huella": "0d8d8989cc9c9c94",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-22T01:42:03+00:00",
-  "tema": "Neymar renueva contrato con el Santos hasta 2027",
-  "titulo": "Neymar extiende su vínculo con el Santos hasta el final de la temporada 2027",
-  "urls": [
-   "https://elnuevodiario.com.do/neymar-renueva-con-el-santos-hasta-diciembre-de-2027/",
-   "https://noticiassin.com/deportes/futbol/2026/12/22/neymar-renueva-con-el-santos-hasta-diciembre-de-2027-2193724/"
-  ],
-  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/rss-efef26e07e09b858ff8440a61cf9659855df6de3f2ew.jpg?resize=1200%2C1200&quality=100&ssl=1",
-  "huella": "d3dd4d1f0e4eda5a",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-22T14:33:05+00:00",
@@ -2696,5 +2657,60 @@
   "carril": "ambos",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-29T02:45:00+00:00",
+  "tema": "Bomba ciclónica en EE. UU. deja muertos y miles sin energía",
+  "titulo": "Una potente bomba ciclónica deja al menos tres muertos y miles de afectados en Estados Unidos",
+  "urls": [
+   "https://eldia.com.do/tormenta-invernal-deja-a-miles-sin-energia-electrica-a-su-paso-por-la-costa-este-de-ee-uu/",
+   "https://cdn.com.do/internacionales/bomba-ciclonica-deja-tres-muertos-y-600-000-sin-luz-en-ee-uu/"
+  ],
+  "figuras": [],
+  "video": "https://cdn.com.do/internacionales/bomba-ciclonica-deja-tres-muertos-y-600-000-sin-luz-en-ee-uu/",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-29T02:45:28+00:00",
+  "tema": "Avengers: Doomsday arrasa en taquilla superando los US$1,500 millones",
+  "titulo": "Avengers: Doomsday lidera la taquilla navideña en cines de Estados Unidos y Canadá",
+  "urls": [
+   "https://n.com.do/2026/12/28/avengers-doomsday-se-mantiene-al-frente-de-la-taquilla-ante-el-embate-de-jumanji-y-werwulf/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/dims.apnews-jpg.webp",
+  "huella": "412b2b86269a94fc",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-29T02:45:56+00:00",
+  "tema": "Abren convocatoria para Medalla al Mérito de la Mujer 2027",
+  "titulo": "Ministerio de la Mujer abre convocatoria para la Medalla al Mérito 2027",
+  "urls": [
+   "https://acento.com.do/observatorio-de-genero/abren-convocatoria-para-la-medalla-al-merito-de-la-mujer-dominicana-2027-9814949.html",
+   "https://eldinero.com.do/393046/abren-convocatoria-a-la-medalla-al-merito-de-la-mujer-2027/"
+  ],
+  "foto": "https://media.eldinero.com.do/wp-content/uploads/2026/12/28161100/La-ministra-de-la-Mujer-Gloria-Reyes-convoco-a-instituciones-y-organizaciones-de-distintos-sectores-a-postular-a-mujeres-que-han-contribuido-a-transformar.jpg",
+  "huella": "3333131319393131",
+  "figuras": [
+   "c2"
+  ],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
+  "tipo": "institucional"
  }
 ]
