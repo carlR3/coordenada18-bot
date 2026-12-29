@@ -2712,5 +2712,61 @@
   "carril": "dominicano",
   "viral": 6,
   "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-29T13:50:07+00:00",
+  "tema": "ONU destina US$7.5 millones urgentes ante ola de violencia en Carrefour, Haití",
+  "titulo": "La ONU destina 7,5 millones de dólares para asistencia urgente en Haití",
+  "urls": [
+   "https://n.com.do/2026/12/29/la-onu-destina-75-millones-dolares-para-ayuda-urgente-a-haiti-por-la-violencia-en-la-comuna-de-carrefour/",
+   "https://hoy.com.do/el-mundo/onu-destina-7-5-millones-ayudar-desplazados-haiti_1113029.html",
+   "https://eldia.com.do/la-onu-destina-75-millones-dolares-para-ayuda-urgente-a-haiti-por-la-violencia-en-la-comuna-de-carrefour/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 7,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-29T13:51:31+00:00",
+  "tema": "Juez Raymundo Mejía anuncia acciones legales contra Ramón Tolentino tras acusaciones",
+  "titulo": "Juez Raymundo Mejía anuncia acciones legales contra el comunicador Ramón Tolentino tras recibir amenazas",
+  "urls": [
+   "https://elnacional.com.do/nacionales/judicial/juez-raymundo-mejia-anuncia-acciones-legales-ramon-tolentino-pese-disculpas-publicas_589932.html",
+   "https://listindiario.com/la-republica/20261229/magistrado-raymundo-accionara-comunicador-ramon-tolentino-dicen-me-poner-29_935376.html",
+   "https://remolacha.net/2026/12/ramon-tolentino-bajo-presion-y-su-abogado-sale-al-frente/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/06/15/6a302472bfa0f.jpeg",
+  "huella": "715151d454b4f26a",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-29T13:54:37+00:00",
+  "tema": "Díaz-Canel desafía a EE. UU. tras ataques: «Aquí no se rinde nadie, cojones»",
+  "titulo": "Miguel Díaz-Canel niega negociar con EE.UU. tras bombardeo a instalaciones militares en La Habana",
+  "urls": [
+   "https://hoy.com.do/el-mundo/miguel-diaz-canel-gobierno-cuba-negocia-presion_1113033.html",
+   "https://listindiario.com/las-mundiales/20261228/presidente-cuba-manifestacion-ataque-estados-unidos-rinde-nadie-cojones_935324.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/28/6b331180905d7.jpeg",
+  "huella": "44a0b030a4b42466",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
