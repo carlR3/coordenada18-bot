@@ -1,45 +1,5 @@
 [
  {
-  "reel": false,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-22T14:33:05+00:00",
-  "tema": "Joven muere electrocutado mientras usaba su celular cargando",
-  "titulo": "Joven Anferni Joel Báez Pimentel muere electrocutado en Boca Chica por falla eléctrica",
-  "urls": [
-   "https://hoy.com.do/el-pais/la-tragedia-de-anferni_1112583.html",
-   "https://eldia.com.do/joven-de-24-anos-muere-electrocutado-mientras-utilizaba-su-celular-cargando/",
-   "https://remolacha.net/2026/12/celular-corriente-muerte/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/22/6b2a71fdba56d.jpeg",
-  "huella": "d5f5f37b71f16969",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-22T14:34:54+00:00",
-  "tema": "Britney Spears defiende a Justin Timberlake tras revelaciones de sus memorias",
-  "titulo": "Britney Spears defiende a Justin Timberlake y lamenta revelar detalles de su pasado",
-  "urls": [
-   "https://n.com.do/2026/12/22/britney-spears-defiende-a-justin-timberlake-y-lamenta-revelar-detalles-de-su-relacion/",
-   "https://hoy.com.do/vivir/alegria/britney-spears-defiende-justin-timberlake-dice-escribio-memorias-fines-comerciales_1112584.html",
-   "https://www.diariolibre.com/revista/musica/2026/12/22/britney-spears-defiende-a-justin-timberlake-en-sus-memorias/3756060"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/22/6b2a7639bcd57.jpeg",
-  "huella": "36dcccd4d0d2c8e1",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
   "reel": true,
   "ig_reel": true,
   "tiktok_reel": true,
@@ -2767,6 +2727,80 @@
   "video": null,
   "carril": "global",
   "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-29T14:44:02+00:00",
+  "tema": "Papa León XIV rompe tradición en el Vaticano al adoptar a Max, un cachorro chow chow",
+  "titulo": "El Vaticano presenta a Max, el cachorro chow chow regalado al entorno del papa León XIV",
+  "urls": [
+   "https://www.diariolibre.com/mundo/europa/2026/12/29/vaticano-presenta-a-max-el-cachorro-chow-chow-de-toda-la-familia/3761092",
+   "https://n.com.do/2026/12/29/habemus-canem-el-papa-leon-xiv-ya-tiene-un-nuevo-companero-de-cuatro-patas/",
+   "https://listindiario.com/las-mundiales/20261229/papa-leon-xiv-rompe-prohibicion-vaticano-adoptar-perro_935313.html",
+   "https://remolacha.net/2026/12/habemus-firulais-video/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=_luUghyP9Qo",
+  "carril_reel": "dominicano",
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-29T14:48:19+00:00",
+  "tema": "Cristiano Ronaldo aborda su eventual retiro del fútbol y petición de Georgina Rodríguez",
+  "titulo": "Cristiano Ronaldo revela que su pareja le pidió anotar 8 goles más y retirarse del fútbol profesional",
+  "urls": [
+   "https://elnuevodiario.com.do/retirada-de-cristiano-encabeza-un-2027-de-cambios-en-portugal-quien-sera-su-relevo/",
+   "https://panorama.com.do/cristiano-ronaldo-georgina-peticion-mil-goles-retiro/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=M3AwglLVgnw",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-29T14:49:07+00:00",
+  "tema": "Embajada de EE. UU. aclara proceso para renunciar a la residencia y pedir visa de turista",
+  "titulo": "Embajada de EE.UU. detalla proceso para renunciar a la residencia permanente y solicitar visa",
+  "urls": [
+   "https://www.diariolibre.com/usa/actualidad/2026/12/29/residencia-permanente-de-estados-unidos-y-visa-no-inmigrante/3761096",
+   "https://eldia.com.do/embajada-de-ee-uu-explica-como-renunciar-a-la-residencia-permanente-para-solicitar-una-visa-de-no-inmigrante/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/f4184b81-7a9d-4941-a5cd-950ebc3b2a50-1200x675.webp",
+  "huella": "299c959132f26365",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-29T14:49:27+00:00",
+  "tema": "Dengue supera los mil casos semanales en República Dominicana y enciende alarmas",
+  "titulo": "Casos de dengue en República Dominicana superan los mil al cierre del año 2026",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/salud/2026/12/29/dengue-supera-los-mil-casos-en-rd-y-registra-su-mayor-cifra-semanal/3761007",
+   "https://cdn.com.do/nacionales/dengue-en-rd-supera-1000-casos-y-marca-record-en-diciembre/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/08/25/autoridades-sanitarias-exhortan-eliminar-criaderos-de-dengue-5f9d0cbb-focus-0-0-1200-675.jpg",
+  "huella": "2727271737b70b33",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
   "tipo": "otro"
  }
 ]
