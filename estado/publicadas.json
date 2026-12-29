@@ -1,65 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-22T23:11:10+00:00",
-  "tema": "Supremo confirma multa a Luis Rubiales por el beso no consentido",
-  "titulo": "El Supremo de España ratifica condena contra Luis Rubiales por agresión sexual",
-  "urls": [
-   "https://n.com.do/2026/12/22/jennifer-hermoso-se-acabo-condena-luis-rubiales/",
-   "https://hoy.com.do/el-mundo/estados-unidos/supremo-confirma-la-multa-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso_1112589.html",
-   "https://hoy.com.do/deportes/el-boche-que-le-dio-juez-a-entrenador-dio-el-beso-jugadora_1034069.html"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/Jennifer-Hermoso.webp",
-  "huella": "f670686a73d393b0",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-22T23:11:58+00:00",
-  "tema": "Deslizamiento de tierra en Perú deja al menos 23 muertos",
-  "titulo": "Al menos 23 muertos deja un deslizamiento de tierra y lodo en Perú",
-  "urls": [
-   "https://acento.com.do/bbc-news-mundo/al-menos-48-muertos-por-dos-deslizamientos-de-tierra-en-menos-de-una-semana-tras-fuertes-lluvias-en-peru-9812419.html",
-   "https://cdn.com.do/internacionales/deslizamiento-en-peru-deja-23-muertos-y-mas-de-100-heridos/",
-   "https://almomento.net/peru-al-menos-23-muertos-y-100-heridos-por-un-alud-de-lodo/"
-  ],
-  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/Deslizamiento-de-tierra-en-Peru.webp",
-  "huella": "1c55cf641fd99cb5",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-22T23:19:21+00:00",
-  "tema": "Rauw Alejandro confirma que es papá con emotivo mensaje",
-  "titulo": "El cantante urbano Rauw Alejandro confirma que es papá con un emotivo mensaje",
-  "urls": [
-   "https://eldia.com.do/se-acabo-el-misterio-rauw-alejandro-confirma-que-es-papa/",
-   "https://noticiassin.com/vida-y-estilo/de-las-redes/2026/12/22/rauw-alejandro-confirma-su-paternidad-con-emotivo-mensaje-navideno-2194364/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "global",
-  "carril": "ambos",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_img": true,
   "fecha": "2026-12-23T00:08:36+00:00",
   "tema": "Licey gana en el debut de Vladimir Guerrero Jr.",
@@ -2876,6 +2817,64 @@
   "video": null,
   "carril": "dominicano",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-29T23:43:52+00:00",
+  "tema": "Erik González repite como Caballero del Año en la Lidom",
+  "titulo": "Erik González hace historia al repetir como Caballero del Año en la Lidom",
+  "urls": [
+   "https://n.com.do/2026/12/29/erik-gonzalez-vuelve-a-ganar-por-segundo-ano-consecutivo-el-caballero-del-ano-de-la-lidom/",
+   "https://elnuevodiario.com.do/erik-gonzalez-repite-como-caballero-del-ano-en-lidom/",
+   "https://noticiassin.com/deportes/beisbol/2026/12/29/erik-gonzalez-repite-como-caballero-del-ano-de-lidom-2197669/",
+   "https://panorama.com.do/erik-gonzalez-repite-como-el-caballero-del-ano-de-lidom/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=ahayua_chgI",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-29T23:46:21+00:00",
+  "tema": "Anthony Davis es traspasado a los Warriors y Draymond Green a los Wizards",
+  "titulo": "Anthony Davis llega a los Warriors y Draymond Green pasa a Washington en gran traspaso de la NBA",
+  "urls": [
+   "https://www.diariolibre.com/deportes/baloncesto/2026/12/29/anthony-davis-llega-a-warriors-y-draymond-green-va-a-washington/3761396",
+   "https://hoy.com.do/deportes/anthony-davis-warriors-draymond-green-wizards_1113094.html",
+   "https://eldia.com.do/warriors-adquiere-a-anthony-davis-y-envian-a-draymond-green-a-wizards/",
+   "https://remolacha.net/2026/12/warriors-adquiere-a-anthony-davis/"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=1896647248044333",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-29T23:47:07+00:00",
+  "tema": "Amenaza de bomba obliga a desalojar avión de Frontier en LaGuardia",
+  "titulo": "Avión de Frontier Airlines es inspeccionado en el aeropuerto LaGuardia tras amenaza de bomba",
+  "urls": [
+   "https://elnuevodiario.com.do/avion-de-frontier-airlines-es-inspeccionado-por-amenaza-de-bomba-tras-aterrizar-en-laguardia/",
+   "https://noticiassin.com/mundo/2026/12/29/amenaza-de-bomba-evacua-avion-de-frontier-en-laguardia-nueva-york-2197682/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/magic-2026-12-29T190718.409-1200x675.webp",
+  "huella": "0a3c0fc174188105",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
   "tipo": "otro"
  }
 ]
