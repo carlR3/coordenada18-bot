@@ -1,78 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-23T03:17:07+00:00",
-  "tema": "Muerte de Clint Eastwood a los 96 años",
-  "titulo": "Fallece a los 96 años el legendario actor y director de cine estadounidense Clint Eastwood",
-  "urls": [
-   "https://www.diariolibre.com/revista/cine/2026/12/22/muere-clint-eastwood-leyenda-del-cine/3756757",
-   "https://n.com.do/2026/12/22/muere-clint-eastwood-a-los-96-anos-leyenda-del-cine-y-de-hollywood/",
-   "https://elnacional.com.do/fama-y-vida/muere-clint-eastwood-leyenda-cine-96-anos_589524.html",
-   "https://listindiario.com/entretenimiento/cine/20261222/fallece-leyenda-cine-clint-eastwood_934757.html",
-   "https://noticiassin.com/vida-y-estilo/streaming/2026/12/23/clint-eastwood-peliculas-clave-de-una-leyenda-de-hollywood-2194539/",
-   "https://noticiassin.com/vida-y-estilo/cine/2026/12/23/muere-clint-eastwood-a-los-96-anos-leyenda-de-hollywood-2194524/",
-   "https://acento.com.do/bbc-news-mundo/muere-a-los-96-anos-el-iconico-actor-y-director-clint-eastwood-legendario-hombre-duro-de-hollywood-9812557.html",
-   "https://acento.com.do/bbc-news-mundo/muere-a-los-96-anos-el-actor-y-director-clint-eastwood-el-legendario-hombre-duro-de-hollywood-9812541.html",
-   "https://acento.com.do/bbc-news-mundo/muere-a-los-96-anos-el-iconico-actor-y-director-clint-eastwood-9812525.html",
-   "https://almomento.net/muere-clint-eastwood-leyenda-de-hollywood-a-los-96-anos/"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/22/6b2b33acc5d14.jpeg",
-  "huella": "24464646464d4c4d",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 10,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-23T03:17:45+00:00",
-  "tema": "SpaceX logra una recuperación exitosa de sus partes",
-  "titulo": "SpaceX logra recuperar por primera vez las dos partes del megacohete Starship en Texas",
-  "urls": [
-   "https://www.diariolibre.com/planeta/ciencia/2026/12/22/spacex-starship-logra-recuperacion-exitosa-de-sus-partes/3756784",
-   "https://cdn.com.do/estilos-de-vida/spacex-recupera-por-primera-vez-las-dos-partes-de-starship/",
-   "https://remolacha.net/2026/12/doble-captura-del-cohete-starship/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/23/spacex-starship-logra-recuperacion-exitosa-de-sus-partes-ebdfb6b9-focus-0-0-1200-675.jpg",
-  "huella": "f0b8ccdcc8b3d3f6",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-23T03:22:30+00:00",
-  "tema": "Muerte de Clint Eastwood a los 96 años",
-  "titulo": "Fallece a los 96 años el icónico actor y director Clint Eastwood en California",
-  "urls": [
-   "https://www.diariolibre.com/revista/cine/2026/12/22/muere-clint-eastwood-leyenda-del-cine/3756757",
-   "https://n.com.do/2026/12/22/muere-clint-eastwood-a-los-96-anos-leyenda-del-cine-y-de-hollywood/",
-   "https://elnacional.com.do/fama-y-vida/muere-clint-eastwood-leyenda-cine-96-anos_589524.html",
-   "https://listindiario.com/entretenimiento/cine/20261222/fallece-leyenda-cine-clint-eastwood_934757.html",
-   "https://noticiassin.com/vida-y-estilo/streaming/2026/12/23/clint-eastwood-peliculas-clave-de-una-leyenda-de-hollywood-2194539/",
-   "https://noticiassin.com/vida-y-estilo/cine/2026/12/23/muere-clint-eastwood-a-los-96-anos-leyenda-de-hollywood-2194524/",
-   "https://acento.com.do/bbc-news-mundo/muere-a-los-96-anos-el-iconico-actor-y-director-clint-eastwood-legendario-hombre-duro-de-hollywood-9812557.html",
-   "https://acento.com.do/bbc-news-mundo/muere-a-los-96-anos-el-actor-y-director-clint-eastwood-el-legendario-hombre-duro-de-hollywood-9812541.html",
-   "https://acento.com.do/bbc-news-mundo/muere-a-los-96-anos-el-iconico-actor-y-director-clint-eastwood-9812525.html",
-   "https://almomento.net/muere-clint-eastwood-leyenda-de-hollywood-a-los-96-anos/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 10,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_historia": true,
   "fecha": "2026-12-23T14:46:47+00:00",
   "tema": "Operativo preventivo de Navidad despliega 50,000 colaboradores",
@@ -2968,6 +2896,85 @@
   "video": null,
   "carril": "ambos",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-30T13:50:37+00:00",
+  "tema": "Policía rescata sana y salva a niña de 10 años que caminaba extraviada en Puñal",
+  "titulo": "Policía Nacional localiza y entrega al Conani a niña que deambulaba sola en Puñal",
+  "urls": [
+   "https://n.com.do/2026/12/30/policia-localiza-nina-extraviada-punal-conani/",
+   "https://elnuevodiario.com.do/pn-localiza-a-nina-de-10-anos-reportada-como-desaparecida-en-punal-santiago/",
+   "https://cdn.com.do/nacionales/policia-protege-a-nina-de-10-anos-extraviada-en-punal/",
+   "https://deultimominuto.com/nacionales/policia-rescata-a-nina-de-10-anos/",
+   "https://remolacha.net/2026/12/policia-localiza-a-nina-de-10-anos-extraviada-en-punal/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-30T13:55:53+00:00",
+  "tema": "Kim Jong-un condena ataque de EE. UU. a Cuba y amenaza con expandir su arsenal nuclear",
+  "titulo": "Kim Jong-un condena la acción militar de Estados Unidos en Cuba pero destaca relación con Trump",
+  "urls": [
+   "https://n.com.do/2026/12/30/kim-jong-un-condena-ataque-de-ee-uu-contra-cuba-y-promete-ampliar-arsenal-nuclear/",
+   "https://eldia.com.do/el-lider-norcoreano-condena-el-ataque-a-cuba-aunque-destaca-su-buena-relacion-con-trump/",
+   "https://listindiario.com/las-mundiales/asia/20261229/lider-norcoreano-condena-ataque-cuba-destaca-buena-relacion-trump_935507.html",
+   "https://cdn.com.do/internacionales/kim-jong-un-condena-ataque-a-cuba-y-destaca-su-relacion-con-trump/",
+   "https://panorama.com.do/el-lider-norcoreano-condena-el-ataque-a-cuba-aunque-destaca-su-buena-relacion-con-trump/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-30T13:59:21+00:00",
+  "tema": "Luinny Corporán anuncia la salida del aire de su popular programa radial Fogaraté",
+  "titulo": "El locutor Bolívar Valera respalda la decisión de Luinny Corporán de cerrar Fogaraté Radio",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/farandula/bolivar-valera-destaca-valentia-luinny-corporan-poner-fogarate-radio_590024.html",
+   "https://elnacional.com.do/fama-y-vida/farandula/luinny-corporan-anuncia-salida-aire-programa-fogarate-prepara-renovacion-total_590013.html",
+   "https://remolacha.net/2026/12/fogarate-sale-del-aire/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/29/6b345c36544e8.jpeg",
+  "huella": "4c4c4d071f171717",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-30T14:00:19+00:00",
+  "tema": "Air Europa suspende todos sus vuelos entre Madrid y La Habana tras crisis militar",
+  "titulo": "Air Europa suspende vuelos a Cuba por recomendación de seguridad europea",
+  "urls": [
+   "https://n.com.do/2026/12/30/air-europa-cancela-todos-sus-vuelos-entre-madrid-y-la-habana-hasta-el-4-de-enero/",
+   "https://eldia.com.do/air-europa-cancela-todos-sus-vuelos-entre-madrid-y-la-habana-hasta-el-4-de-enero/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/aireuropa-1-1200x675.webp",
+  "huella": "361e66762b93362b",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
