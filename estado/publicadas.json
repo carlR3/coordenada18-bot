@@ -3052,5 +3052,29 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-30T18:38:48+00:00",
+  "tema": "Presidente Luis Abinader confirma viajes oficiales a Brasil, Ecuador y Panamá para el inicio de 2027",
+  "titulo": "El presidente Luis Abinader iniciará el 2027 con tres viajes oficiales a Brasil, Ecuador y Panamá",
+  "urls": [
+   "https://www.diariolibre.com/politica/gobierno/2026/12/30/luis-abinader-inicia-el-2027-con-viajes-a-brasil-ecuador-y-panama/3762237",
+   "https://n.com.do/2026/12/30/abinader-iniciara-el-2027-con-tres-viajes-oficiales-a-brasil-ecuador-y-panama/",
+   "https://eldia.com.do/abinader-iniciara-2027-con-viajes-oficiales-a-brasil-ecuador-y-panama/",
+   "https://listindiario.com/la-republica/20261230/abinader-viajara-brasil-ecuador-panama-enero-lunes-toma-posesion-lula_935552.html",
+   "https://cdn.com.do/nacionales/abinader-viajara-a-brasil-ecuador-y-panama-en-enero-de-2027-2/",
+   "https://deultimominuto.com/nacionales/abinader-viajara-a-brasil/",
+   "https://remolacha.net/2026/12/abinader-viajara-a-brasil-ecuador-y-panama-en-enero/",
+   "https://presidencia.gob.do/noticias/director-de-prensa-del-presidente-informa-agenda-internacional-que-desarrollara-el"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Agenda-de-Abinader-1200x675.webp",
+  "huella": "b96929b9a9aeadab",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
+  "tipo": "institucional"
  }
 ]
