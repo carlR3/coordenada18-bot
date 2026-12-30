@@ -1,61 +1,6 @@
 [
  {
   "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-23T00:08:36+00:00",
-  "tema": "Licey gana en el debut de Vladimir Guerrero Jr.",
-  "titulo": "Vladimir Guerrero Jr. deja en suspenso su continuidad con los Tigres del Licey",
-  "urls": [
-   "https://eldia.com.do/vlad-guerrero-jr-deja-en-suspenso-cuantos-juegos-disputara-con-los-tigres-del-licey/",
-   "https://listindiario.com/el-deporte/beisbol/20261222/vladimir-guerrero-jr-refuerzo-u-500-millones-licey_934619.html",
-   "https://acento.com.do/deportes/round-robin-de-lidom-2026-2027-estos-son-los-cuatro-equipos-clasificados-9812338.html"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Vlad-3-1200x675.webp",
-  "huella": "342a33930d8d8b37",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 10,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_historia": true,
-  "fecha": "2026-12-23T00:09:10+00:00",
-  "tema": "Defensa Pública cuestiona viabilidad de la Ley Mirabal",
-  "titulo": "Defensa Pública rechaza la Ley Mirabal y pide evaluar fallas de la Ley 24-97",
-  "urls": [
-   "https://listindiario.com/la-republica/justicia/20261222/defensa-publica-rechaza-ley-mirabal-pide-corregir-fallas-aplicacion-ley-24-97_934666.html",
-   "https://cdn.com.do/nacionales/defensa-publica-pide-evaluar-la-ley-24-97-antes-de-la-ley-mirabal/"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2025/10/16/68f10c958a7c7.jpeg",
-  "huella": "22c29a8acecccccd",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 6,
-  "tipo": "politica"
- },
- {
-  "reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-23T00:13:17+00:00",
-  "tema": "Defensa Pública cuestiona viabilidad de la Ley Mirabal",
-  "titulo": "Defensa Pública rechaza nueva Ley Mirabal y pide revisar fallas de la Ley 24-97",
-  "urls": [
-   "https://listindiario.com/la-republica/justicia/20261222/defensa-publica-rechaza-ley-mirabal-pide-corregir-fallas-aplicacion-ley-24-97_934666.html",
-   "https://cdn.com.do/nacionales/defensa-publica-pide-evaluar-la-ley-24-97-antes-de-la-ley-mirabal/"
-  ],
-  "figuras": [],
-  "video": "https://www.youtube.com/watch?v=WP6OiXNH0Rw",
-  "carril_reel": "dominicano",
-  "carril": "dominicano",
-  "viral": 6,
-  "tipo": "politica"
- },
- {
-  "reel": false,
   "fb_img": true,
   "ig_historia": true,
   "fecha": "2026-12-23T03:17:07+00:00",
@@ -2876,5 +2821,43 @@
   "carril": "global",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-30T00:38:16+00:00",
+  "tema": "DNCD apresa a «Jaraca», buscado por homicidio, con más de 13 kilos de drogas",
+  "titulo": "DNCD arresta a presunto sicario y decomisa más de 13 kilos de drogas en Tamboril y La Vega",
+  "urls": [
+   "https://n.com.do/2026/12/29/dncd-ocupa-13-mil-gramos-en-tamboril-y-la-vega-tambien-apresan-a-jaraca-profugo-por-homicidio-y-registro-de-drogas/",
+   "https://eldia.com.do/dncd-captura-a-jaraca-profugo-por-homicidio-y-ocupa-mas-de-13-kilos-de-drogas-en-tamboril-y-la-vega/",
+   "https://acento.com.do/actualidad/dncd-apresa-en-tamboril-a-jaraca-buscado-por-homicidio-y-le-ocupa-cocaina-9816032.html",
+   "https://panorama.com.do/dncd-ocupa-mas-de-13-kilos-de-drogas-y-arresta-a-17-personas-en-tamboril-y-la-vega/",
+   "https://remolacha.net/2026/12/jarony-chanel-garcia-hernandez/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-30T00:39:30+00:00",
+  "tema": "Vaguada incrementará las lluvias en este martes en varias provincias incluido el Gran Santo Domingo",
+  "titulo": "Una vaguada provocará lluvias en el Gran Santo Domingo y varias regiones del país",
+  "urls": [
+   "https://listindiario.com/la-republica/20261229/vaguada-provocara-incremento-lluvias-martes_935382.html"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/09/20/6aafe3b55345b.jpeg",
+  "huella": "cf17777741530613",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "institucional"
  }
 ]
