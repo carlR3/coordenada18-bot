@@ -1,81 +1,5 @@
 [
  {
-  "reel": false,
-  "ig_historia": true,
-  "fecha": "2026-12-23T14:46:47+00:00",
-  "tema": "Operativo preventivo de Navidad despliega 50,000 colaboradores",
-  "titulo": "El COE activa a más de 50 mil colaboradores para el operativo de Navidad",
-  "urls": [
-   "https://eldia.com.do/lanzamiento-de-operativo-prevencion-por-la-vida-360/",
-   "https://cdn.com.do/nacionales/coe-despliega-50000-colaboradores-en-operativo-de-navidad-y-ano-nuevo/",
-   "https://remolacha.net/2026/12/coe-despliega-desde-hoy-50-mil-miembros-en-operativo-de-navidad/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/operativo-de-Navidad-1200x675.webp",
-  "huella": "f9b03aa72570d8d8",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "institucional"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-23T14:51:03+00:00",
-  "tema": "Conjunto Quisqueya y Los Rosario protagonizan fiestas de fin de año",
-  "titulo": "Conjunto Quisqueya, Los Rosario y El Blachy despedirán el año este sábado en el Jaragua",
-  "urls": [
-   "https://eldia.com.do/conjunto-quisqueya-los-rosario-y-el-blachy-protagonizarann-fin-de-ano-por-adelantado/",
-   "https://deultimominuto.com/entretenimiento/conjunto-quisqueya-26/"
-  ],
-  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/Fin-de-ano-por-aelantado.jpeg",
-  "huella": "6a95357319018009",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-23T15:32:25+00:00",
-  "tema": "Condenan a cuatro dominicanos por estafar ancianos en EE. UU.",
-  "titulo": "Condenan en Estados Unidos a cuatro dominicanos por estafar más de 5 millones de dólares a ancianos",
-  "urls": [
-   "https://n.com.do/2026/12/23/condenan-a-cuatro-dominicanos-por-estafar-a-mas-de-400-ancianos-en-estados-unidos/",
-   "https://listindiario.com/la-republica/20261223/cuatro-dominicanos-acusados-estafar-abuelos-condenados_934785.html"
-  ],
-  "foto": "https://listindiario.com/files/main_image/uploads/2026/07/13/6a5589fe14aa4.jpeg",
-  "huella": "e4b69636766464d3",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-23T15:33:01+00:00",
-  "tema": "Separación de Laura Castellanos y Rodolfo Pérez",
-  "titulo": "La comunicadora Laura Castellanos y Rodolfo Pérez confirman su separación tras 21 años de relación",
-  "urls": [
-   "https://elnuevodiario.com.do/rodolfo-perez-confirma-su-separacion-de-la-comunicadora-laura-castellanos-tras-21-anos/",
-   "https://listindiario.com/entretenimiento/farandula/20261223/laura-castellanos-separa-rodolfo-perez-21-anos-relacion-tres-hijos_934786.html"
-  ],
-  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/12/23/6b2bd6ed7a7ee.r_d.703-648-0.jpeg",
-  "huella": "2d25a42c342129e9",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
@@ -3006,6 +2930,85 @@
   ],
   "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-2.06.43-PM.jpeg",
   "huella": "8f4e329aaaaec60f",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-30T15:43:28+00:00",
+  "tema": "Luinny Corporán anuncia el retiro del aire de su popular programa Fogaraté Radio",
+  "titulo": "Luinny Corporán anuncia la salida del aire del programa Fogaraté Radio para una reestructuración total",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/farandula/bolivar-valera-destaca-valentia-luinny-corporan-poner-fogarate-radio_590024.html",
+   "https://cdn.com.do/entretenimiento/luinny-corporan-anuncia-que-fogarate-sale-del-aire/"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=2186089128708036",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-30T15:53:06+00:00",
+  "tema": "Muere en accidente náutico el arquero del Santos FC Diógenes Vinicius junto a su bebé y familiares",
+  "titulo": "Muere Diógenes Vinicius, portero del Santos FC, en accidente marítimo en Brasil",
+  "urls": [
+   "https://hoy.com.do/deportes/futbol/diogenes-vinicius-portero-santos-fc-murio-accidente-nautico_1113160.html",
+   "https://hoy.com.do/el-mundo/muere-diogenes-vinicius-portero-santos-bebe-dos-familiares_1113151.html",
+   "https://listindiario.com/entretenimiento/20261230/muere-futbolista-brasileno-diogenes-vinicius-madre-hijo-ninera-pequeno_935526.html",
+   "https://deultimominuto.com/deportes/futbol/neymar-despide-con-dolor-a-diogenes-tras-confirmarse-su-muerte/",
+   "https://deultimominuto.com/deportes/futbol/muere-el-arquero-del-santos-diogenes-vinicius-tras-accidente-de-lancha-en-brasil/",
+   "https://remolacha.net/2026/12/diogenes-vinicius/"
+  ],
+  "figuras": [],
+  "video": "https://www.tiktok.com/@espnbrasil/video/7725117718021573906",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-30T15:53:46+00:00",
+  "tema": "Cuatro personas mueren en trágico accidente de tránsito en la autopista Duarte",
+  "titulo": "Cuatro personas mueren tras deslizamiento de vehículo en el kilómetro 78 de la autopista Duarte",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/sucesos/2026/12/30/cuatro-personas-mueren-en-accidente-de-transito-en-autopista-duarte/3762081",
+   "https://elnuevodiario.com.do/cuatro-personas-fallecen-en-accidente-ocurrido-en-tramo-piedra-blanca-villa-sonador/",
+   "https://deultimominuto.com/nacionales/personas-mueren-en-accidente/",
+   "https://deultimominuto.com/nacionales/cuatro-personas-mueren-2/",
+   "https://almomento.net/m-nouel-cuatro-muertos-deja-accidente-en-autopista-duarte/",
+   "https://remolacha.net/2026/12/cuatro-muertos-en-accidente-en-la-autopista-duarte/"
+  ],
+  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/b453acec-952d-418a-b577-a55e251b9577.jpeg",
+  "huella": "e66343978c196505",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-30T15:56:13+00:00",
+  "tema": "Estrellas Orientales apalean al Licey y le propinan su tercera derrota consecutiva",
+  "titulo": "Las Estrellas Orientales propinan tercera derrota consecutiva a los Tigres del Licey",
+  "urls": [
+   "https://n.com.do/2026/12/30/estrellas-desatan-ofensiva-de-14-imparables-y-propinan-tercera-derrota-consecutiva-al-licey/",
+   "https://listindiario.com/el-deporte/beisbol/20261229/simon-lidera-ofensiva-estrellas-imponen-8-2-tigres-licey_935515.html"
+  ],
+  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/12/29/6b347a230bde4.r_d.839-463-0.jpeg",
+  "huella": "343a5a9d9dd91915",
   "figuras": [],
   "video": null,
   "carril": "dominicano",
