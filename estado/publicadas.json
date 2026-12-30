@@ -3,25 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_historia": true,
-  "fecha": "2026-12-23T19:34:26+00:00",
-  "tema": "Unión Europea enviará ayuda de emergencia a Haití por violencia",
-  "titulo": "La Unión Europea envía ayuda de emergencia de 900 mil euros por crisis en Haití",
-  "urls": [
-   "https://hoy.com.do/el-mundo/haiti/ue-enviara-ayuda-emergencia-crisis-haiti_1112658.html",
-   "https://almomento.net/ue-enviara-ayuda-de-emergencia-por-crisis-de-haiti/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3a2dd6921.r_d.408-276-14705.jpeg",
-  "huella": "88cb5259f832791c",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
   "fecha": "2026-12-23T19:35:01+00:00",
   "tema": "ONU pide diálogo urgente a EE. UU. y Cuba ante creciente tensión",
   "titulo": "ONU pide diálogo ante escalada de tensiones y retórica sobre la situación en Cuba",
@@ -3076,5 +3057,79 @@
   "carril": "dominicano",
   "viral": 6,
   "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-30T19:45:37+00:00",
+  "tema": "Motín en cárcel de Dajabón deja recluso herido de perdigones",
+  "titulo": "Un interno resulta herido durante un motín en la cárcel de Dajabón por reclamos de supuestos abusos",
+  "urls": [
+   "https://deultimominuto.com/nacionales/interno-resulta-herido/",
+   "https://remolacha.net/2026/12/yonauri-julian-dominguez/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-30T19:55:05+00:00",
+  "tema": "EE. UU. deportará a inmigrantes cubanos a terceros países si La Habana rechaza recibirlos",
+  "titulo": "EE.UU. enviará a inmigrantes cubanos a terceros países tras ruptura de relaciones diplomáticas",
+  "urls": [
+   "https://n.com.do/2026/12/30/seguira-la-deportacion-de-cubanos-a-otros-paises-en-caso-de-la-habana-negarse-a-recibirlos-afirma-ee-uu/",
+   "https://eldia.com.do/ee-uu-deportara-a-inmigrantes-cubanos-a-otros-paises-si-la-habana-se-niega-a-recibirlos/",
+   "https://deultimominuto.com/internacionales/eeuu-deportara-cubanos/",
+   "https://panorama.com.do/ee-uu-deportara-a-inmigrantes-cubanos-a-otros-paises-si-la-habana-se-niega-a-recibirlos/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-30T19:55:38+00:00",
+  "tema": "Prisión preventiva a hombre acusado de matar a su expareja en Santiago",
+  "titulo": "Imponen prisión preventiva a hombre acusado de matar a su expareja en Santiago",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/justicia/2026/12/30/prision-preventiva-para-hombre-acusado-de-matar-a-su-expareja/3762163",
+   "https://eldia.com.do/juez-dicta-tres-meses-de-prision-preventiva-a-hombre-imputado-de-matar-a-su-expareja-y-herir-a-otra-persona-en-santiago/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/30/prision-preventiva-para-hombre-acusado-de-matar-a-su-expareja-1d527771-focus-0-0-1200-675.jpg",
+  "huella": "9919b1b2a2e5e5c5",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-30T19:56:19+00:00",
+  "tema": "Ratifican coerción a imputados en el caso de corrupción Onco14",
+  "titulo": "Un tribunal ratificó la prisión preventiva y el arresto domiciliario a dos implicados en el caso Onco14 en Santiago",
+  "urls": [
+   "https://eldia.com.do/juez-mantiene-prision-a-presunto-cabecilla-de-la-red-de-corrupcion-del-caso-onco14-y-arresto-domiciliario-a-su-expareja/",
+   "https://acento.com.do/actualidad/ratifican-medidas-de-coercion-a-imputados-a-partir-de-la-operacion-onco14-9816696.html",
+   "https://panorama.com.do/tribunal-ratifica-coercion-a-imputados-a-partir-de-la-operacion-onco14/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/lawyer-holds-gavel-justice-and-Depositphotos_121588206_L-588x330-1-1200x675.webp",
+  "huella": "fe7430abf3f9b7e2",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
