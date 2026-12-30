@@ -2894,5 +2894,80 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-30T02:43:57+00:00",
+  "tema": "Policía desmantela taller clandestino en Bonao y confisca casi 3,000 puñales",
+  "titulo": "Desmantelan taller en Bonao con 2,928 puñales y apresan a siete hombres",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/29/pn-desmantela-fabrica-de-armas-blancas-en-bonao-y-ocupa-2928-punales/3761706",
+   "https://acento.com.do/actualidad/policia-incauta-2928-punales-y-desmantela-taller-de-fabricacion-de-armas-blancas-en-bonao-9816065.html"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=0UKAAkNJPss",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-30T02:51:07+00:00",
+  "tema": "Alofoke Radio Show alcanza 10 millones de suscriptores y obtiene el botón Diamond de YouTube",
+  "titulo": "Alofoke Radio Show llega a 10 millones de suscriptores en YouTube y gana botón de diamante",
+  "urls": [
+   "https://elnuevodiario.com.do/alofoke-radio-show-alcanza-los-10-millones-de-suscriptores-en-youtube-y-obtiene-el-reconocimiento-diamond/",
+   "https://deultimominuto.com/entretenimiento/alofoke-radio-show-3/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-30T02:51:35+00:00",
+  "tema": "Bukele respalda postura de Trump sobre Cuba y prioriza la seguridad en cumbre regional",
+  "titulo": "Nayib Bukele afirma que la seguridad es indispensable para el desarrollo regional en cumbre en Florida",
+  "urls": [
+   "https://www.infobae.com/el-salvador/2026/12/30/bukele-afirmo-en-la-reunion-del-escudo-de-las-americas-que-la-seguridad-es-la-base-para-el-desarrollo/",
+   "https://diario.elmundo.sv/politica/bukele-respalda-acciones-de-trump-en-cuba-en-reunion-de-lideres-del-escudo-de-las-americas"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/4P5BG64VGJDMZI6B445IT3LFRE.jpg?auth=653856f887b0adb57da34c44a8abc9620178595212037be6552fa1cdeca8b372&smart=true&width=1200&height=630&quality=85",
+  "huella": "a7a3273719d9c9cd",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-30T02:53:04+00:00",
+  "tema": "Panamá investiga salida de gemelas registradas falsamente con documentos dominicanos",
+  "titulo": "Fiscalía de Panamá investiga la salida ilícita de gemelas registradas falsamente como dominicanas",
+  "urls": [
+   "https://eldia.com.do/panama-investiga-la-salida-ilicita-de-gemelas-registradas-falsamente-como-dominicanas/",
+   "https://remolacha.net/2026/12/gemelas-documentos-falsos/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Procurador-fiscal-general-panameno-Luis-Carlos-Gomez-1200x675.webp",
+  "huella": "3b7b3333b379e8da",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
