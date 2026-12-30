@@ -2976,5 +2976,40 @@
   "carril": "ambos",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-30T14:43:55+00:00",
+  "tema": "Google confirma el robo de su código fuente e inteligencias artificiales",
+  "titulo": "Google confirma el robo del código fuente de sus modelos Gemini en Navidad",
+  "urls": [
+   "https://n.com.do/2026/12/30/google-confirma-robo-de-codigo-fuente-de-gemini-durante-navidad/",
+   "https://remolacha.net/2026/12/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=wVUXOjrGxUo",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-30T14:44:28+00:00",
+  "tema": "Policía localiza sano y salvo a empresario reportado como desaparecido en Santiago",
+  "titulo": "Policía Nacional localiza sano y salvo a empresario reportado como desaparecido en Santiago",
+  "urls": [
+   "https://n.com.do/2026/12/30/pn-localiza-sano-y-salvo-a-empresario-desaparecido-en-santiago/",
+   "https://cdn.com.do/nacionales/pn-localiza-en-santiago-a-empresario-reportado-como-desaparecido/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-2.06.43-PM.jpeg",
+  "huella": "8f4e329aaaaec60f",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
