@@ -2859,5 +2859,40 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-30T01:44:48+00:00",
+  "tema": "Actor Pablo Lyle sale de prisión en Florida y pasa a custodia de ICE",
+  "titulo": "El actor mexicano Pablo Lyle sale de prisión y queda bajo custodia del ICE en EE.UU.",
+  "urls": [
+   "https://eldia.com.do/el-actor-mexicano-pablo-lyle-sale-de-prision-pero-queda-en-manos-del-ice/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-30T01:45:16+00:00",
+  "tema": "EE. UU. exhibe ante la ONU arsenal de drones y lanchas explosivas de Cuba",
+  "titulo": "Exhiben arsenal de drones cubanos ante la ONU en medio de la tensión con Washington",
+  "urls": [
+   "https://elnuevodiario.com.do/el-arsenal-de-drones-cubanos-atacados-por-trump-amenaza-real-a-ee-uu/",
+   "https://deultimominuto.com/internacionales/misiles-drones-y-lanchas/"
+  ],
+  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/51270ee1-3340-4921-bd29-5bf1a1dfe7d9.avif",
+  "huella": "12939a5e8dcde927",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
