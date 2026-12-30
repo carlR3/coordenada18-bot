@@ -1,61 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-23T19:35:01+00:00",
-  "tema": "ONU pide diálogo urgente a EE. UU. y Cuba ante creciente tensión",
-  "titulo": "ONU pide diálogo ante escalada de tensiones y retórica sobre la situación en Cuba",
-  "urls": [
-   "https://eldia.com.do/secretario-general-de-la-onu-pide-dialogo-ante-la-escalada-de-la-retorica-sobre-cuba/",
-   "https://deultimominuto.com/internacionales/guterres-pide-dialogo/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Guterres-pide-dialogo-ante-escalada-retorica-sobre-cuba--1200x675.webp",
-  "huella": "6d672665c7c7cbc9",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-23T19:42:09+00:00",
-  "tema": "Trump niega plan inmediato sobre Irán y cae precio del petróleo",
-  "titulo": "Trump afirma que no hay planes inmediatos sobre el conflicto militar en Irán",
-  "urls": [
-   "https://almomento.net/trump-dice-que-no-hay-plan-inmediato-sobre-iran/",
-   "https://eldinero.com.do/392671/el-petroleo-de-texas-baja-3-08-despues-de-que-trump-dijera-que-no-hay-un-plan-sobre-iran/"
-  ],
-  "figuras": [],
-  "video": "https://www.youtube.com/watch?v=eOhO27G10Po",
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-23T20:18:33+00:00",
-  "tema": "Restringen playas en Puerto Plata por fuerte oleaje",
-  "titulo": "Puerto Plata prohíbe el acceso a sus playas por fuertes oleajes y corrientes peligrosas",
-  "urls": [
-   "https://eldia.com.do/restringen-uso-de-playas-en-puerto-plata-debido-a-fuertes-oleajes-y-corrientes-peligrosas/",
-   "https://remolacha.net/2026/12/oleaje-9/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-2.38.53-PM-1200x675.webp",
-  "huella": "f87be919317141e0",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-23T21:19:14+00:00",
@@ -3130,6 +3075,77 @@
   "video": null,
   "carril": "dominicano",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-30T20:43:00+00:00",
+  "tema": "Talan 41 árboles y abren vías ilegales en área protegida de Jarabacoa",
+  "titulo": "Medio Ambiente paraliza trabajos y tala de árboles en área protegida de Jarabacoa",
+  "urls": [
+   "https://elnacional.com.do/nacionales/talan-41-arboles-abren-665-metros-vias-pese-prohibicion-area-protegida-jarabacoa_590077.html",
+   "https://noticiassin.com/pais/nacional/2026/12/30/ministerio-paraliza-obras-ilegales-en-area-protegida-de-jarabacoa-2198193/",
+   "https://panorama.com.do/medio-ambiente-paraliza-apertura-de-caminos-ilegales-en-zona-protegida-de-jarabacoa/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-30T20:45:33+00:00",
+  "tema": "Nayib Bukele respalda acciones de Donald Trump contra Cuba y defiende poder militar",
+  "titulo": "Nayib Bukele respalda el liderazgo de Donald Trump durante la cumbre del Escudo de las Américas",
+  "urls": [
+   "https://diario.elmundo.sv/politica/bukele-a-trump-podriamos-hacerlo-por-nuestra-propia-cuenta-pero-con-su-apoyo-y-el-del-resto-es-mucho-mas-facil"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-30T20:46:08+00:00",
+  "tema": "Ocupan armas y pertrechos tras allanamientos en Esperanza y detienen a tres",
+  "titulo": "Policía ocupa cinco armas de fuego y detiene a tres personas en Esperanza, Valverde",
+  "urls": [
+   "https://n.com.do/2026/12/30/ocupan-armas-de-fuego-y-otros-objetos-durante-allanamientos-en-esperanza-tres-detenidos/",
+   "https://remolacha.net/2026/12/vainas-ocupadas-durante-allanamientos-en-esperanza/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-4.28.28-PM.webp",
+  "huella": "c5d3e1c8d78c8c8c",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-30T20:47:03+00:00",
+  "tema": "Joven de 23 años fallece tras sufrir un accidente de motocicleta en Dajabón",
+  "titulo": "Un joven de 23 años pierde la vida en accidente de motocicleta en Dajabón",
+  "urls": [
+   "https://n.com.do/2026/12/30/joven-muere-accidente-motocicleta-dajabon/",
+   "https://remolacha.net/2026/12/melvin-roja/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Joven-de-23-anos-muere-tras-sufrir-un-accidente-de-motocicleta-en-Dajabon.webp",
+  "huella": "bcac8c0c4ce62303",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
   "tipo": "otro"
  }
 ]
