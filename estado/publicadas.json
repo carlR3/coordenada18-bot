@@ -3211,5 +3211,79 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-31T13:45:52+00:00",
+  "tema": "El tradicional Rally del Borracho celebra 56 años en Don Bosco",
+  "titulo": "El tradicional Rally del Borracho celebra 56 años de historia en Don Bosco este 31 de diciembre",
+  "urls": [
+   "https://panorama.com.do/el-rally-del-borracho-la-tradicion-que-cada-31-de-diciembre-reune-a-generaciones-en-don-bosco/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-31T13:49:37+00:00",
+  "tema": "Nueva Zelanda recibe el 2027 con masivo espectáculo pirotécnico",
+  "titulo": "Nueva Zelanda y Kiribati se convierten en los primeros lugares en recibir el año 2027",
+  "urls": [
+   "https://n.com.do/2026/12/31/nueva-zelanda-recibe-2027-fuegos-artificiales/",
+   "https://almomento.net/la-remota-isla-navidad-en-kiribati-da-la-bienvenida-a-2027/",
+   "https://remolacha.net/2026/12/ya-es-ano-nuevo-en-nueva-zelanda-video/"
+  ],
+  "figuras": [],
+  "video": "https://x.com/LaHoraMX/status/2138591244716548272",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-31T13:50:26+00:00",
+  "tema": "Estrellas y Águilas ganan y hunden al Licey en el Round Robin",
+  "titulo": "Las Estrellas remontan en el noveno y propinan la cuarta derrota al hilo al Licey",
+  "urls": [
+   "https://elnacional.com.do/deportes/estrellas-remontan-noveno-hunden-licey_590111.html",
+   "https://almomento.net/estrellas-y-aguilas-vuelven-a-ganar-round-robin-dominicano/",
+   "https://remolacha.net/2026/12/cuarencena-en-la-lidom-aguilas-y-estrellas-se-sientan-en-una-mesa-para-dos-mientras-estalla-la-armonia-del-round-robin/",
+   "https://remolacha.net/2026/12/round-robin-resultados-del-dia-9/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/31/6b35d80aa401b.jpeg",
+  "huella": "cdcb1aecacb5b6f5",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-31T13:51:04+00:00",
+  "tema": "Trump promulga ley que prohíbe autos conectados chinos por 15 años",
+  "titulo": "Trump firma ley que prohíbe por 15 años los vehículos conectados chinos en Estados Unidos",
+  "urls": [
+   "https://panorama.com.do/china-rechaza-la-ley-firmada-por-trump-que-restringe-la-venta-de-vehiculos-conectados-chinos/",
+   "https://panorama.com.do/trump-firma-una-ley-que-restringe-los-vehiculos-conectados-chinos-en-estados-unidos-durante-quince-anos/"
+  ],
+  "foto": "https://panorama.com.do/wp-content/uploads/2026/12/CHINA-2.webp",
+  "huella": "9a949c94b4b4b5b0",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
