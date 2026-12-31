@@ -3362,5 +3362,80 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-31T23:43:15+00:00",
+  "tema": "Diez acontecimientos positivos que llenaron de orgullo a República Dominicana en 2026",
+  "titulo": "República Dominicana alcanza récord histórico de 150 medallas en los Juegos Centroamericanos y del Caribe 2026",
+  "urls": [
+   "https://n.com.do/2026/12/31/no-todo-fueron-malas-noticias-10-acontecimientos-positivos-que-marcaron-el-2026-en-rd/",
+   "https://deultimominuto.com/nacionales/los-acontecimientos-positivos/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-31T23:45:49+00:00",
+  "tema": "Irán advierte a EE. UU. que está más preparado que nunca para la guerra",
+  "titulo": "Irán advierte a Estados Unidos que está preparado para la guerra tras rumores de nuevos ataques",
+  "urls": [
+   "https://www.diariolibre.com/mundo/medio-oriente/2026/12/31/iran-dice-a-ee-uu-que-esta-mas-preparado-que-nunca-para-la-guerra/3763294",
+   "https://almomento.net/iran-dice-que-se-prepara-ante-rumores-nuevo-ataque-de-eeuu/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=8s2jBMduq5M",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-31T23:46:11+00:00",
+  "tema": "Trump afirma que EE.UU. trabaja para evacuar a sus ciudadanos varados en Cuba",
+  "titulo": "El presidente Donald Trump afirma que buscan evacuar a estadounidenses varados en Cuba",
+  "urls": [
+   "https://www.diariolibre.com/mundo/estados-unidos/2026/12/31/trump-dice-tras-ataque-a-cuba-trabaja-para-sacar-estadounidenses/3763340",
+   "https://n.com.do/2026/12/31/trump-afirma-que-ee-uu-trabaja-para-evacuar-a-sus-ciudadanos-varados-en-cuba/",
+   "https://elnuevodiario.com.do/trump-dice-que-ee-uu-esta-trabajando-para-sacar-a-los-estadounidenses-de-cuba/",
+   "https://elnacional.com.do/mundo/trump-dice-ee-uu-trabajando-sacar-estadounidenses-cuba_590176.html"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/31/trump-estringe-los-vehiculos-chinos-en-eeuu-durante-quince-anos-d9f13568-focus-0-0-1200-675.jpg",
+  "huella": "258fcbcbcdcccccc",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-31T23:46:42+00:00",
+  "tema": "Papa Francisco lamenta la obsesión global por lo 'poderoso, rico y eficiente'",
+  "titulo": "El papa León XIV lamenta que el mundo se sienta atraído por la riqueza",
+  "urls": [
+   "https://n.com.do/2026/12/31/el-papa-lamenta-que-el-mundo-se-sienta-atraido-por-lo-poderoso-rico-y-eficiente/",
+   "https://hoy.com.do/el-mundo/papa-lamenta-atraccion-mundo-poderoso-rico-eficiente_1113268.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/02/6b10caec68044.r_d.377-252-0.jpeg",
+  "huella": "b36f6ce66263232b",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
