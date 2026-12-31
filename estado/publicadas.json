@@ -3244,5 +3244,43 @@
   "carril": "ambos",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-31T16:47:05+00:00",
+  "tema": "El dominicano Chris Duarte es electo mejor jugador de diciembre en la Liga ACB de España",
+  "titulo": "El dominicano Chris Duarte es elegido el Jugador Más Valioso de diciembre en la Liga Española",
+  "urls": [
+   "https://www.diariolibre.com/deportes/baloncesto/2026/12/31/chris-duarte-mejor-jugador-de-diciembre-en-liga-espanola/3762925",
+   "https://noticiassin.com/deportes/baloncesto/2026/12/31/chris-duarte-mvp-de-diciembre-en-la-liga-endesa-con-baskonia-2198439/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/07/el-dominicano-chris-duarte-y-unicaja-acuerdan-la-rescision-del-contrato-20260716-112726-S8KP-1200x675.jpg",
+  "huella": "910f4d96f6756667",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-31T16:47:56+00:00",
+  "tema": "Irán desafía a Estados Unidos y advierte que está más preparado que nunca para la guerra",
+  "titulo": "Irán advierte a Estados Unidos que está más preparado que nunca para la guerra",
+  "urls": [
+   "https://n.com.do/2026/12/31/iran-advierte-estados-unidos-preparado-guerra/",
+   "https://hoy.com.do/el-mundo/iran-advierte-estados-unidos-preparado-nunca-guerra_1113236.html",
+   "https://eldia.com.do/iran-advierte-a-estados-unidos-de-que-esta-mas-preparado-que-nunca-para-la-guerra/"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/31/6b3660e406497.webp",
+  "huella": "fb4d4d6d6d6d6c68",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
