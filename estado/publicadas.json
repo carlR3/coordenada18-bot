@@ -1,44 +1,6 @@
 [
  {
   "reel": false,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-24T17:24:19+00:00",
-  "tema": "Mueren dos hombres por rabia humana tras mordeduras de perros en San Juan",
-  "titulo": "Confirman la muerte de dos hombres por rabia tras ser mordidos por sus perros en San Juan",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/nacional/2026/12/24/rabia-en-perros-no-vacunados-causa-muertes-en-san-juan/3758028",
-   "https://deultimominuto.com/nacionales/rabia-mueren-dos-hombres-perros/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/24/rabia-en-perros-no-vacunados-causa-muertes-en-san-juan-389880df-focus-0-0-1200-675.jpg",
-  "huella": "3310cc6b696961f1",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-24T17:26:08+00:00",
-  "tema": "Arrestan a asaltantes de mensajeros y madre de uno intenta frenar traslado",
-  "titulo": "Apresan a tres presuntos asaltantes de mensajeros tras operativo policial en Los Mina",
-  "urls": [
-   "https://n.com.do/2026/12/24/policia-arresta-tres-presuntos-asaltantes-de-mensajeros-incluidos-dos-adolescentes-en-sde/",
-   "https://hoy.com.do/el-pais/asaltaban-mensajeros-detenidos-madre-intento-impedir-traslado_1112779.html",
-   "https://panorama.com.do/arrestan-dos-menores-y-un-adulto-que-se-dedicaban-a-asaltar-mensajeros/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/ROBO-e1798123686365.webp",
-  "huella": "090d4d4dc94f4765",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "fb_img": true,
   "ig_img": true,
   "tiktok": true,
@@ -3281,6 +3243,92 @@
   "video": null,
   "carril": "global",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-31T17:45:39+00:00",
+  "tema": "Accidentes y fallecidos en operativo de Año Nuevo",
+  "titulo": "El COE registra dos muertos y 36 accidentes en el primer boletín de Año Nuevo",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/31/el-coe-registra-36-accidentes-y-dos-fallecidos-en-primer-boletin/3763129",
+   "https://n.com.do/2026/12/31/antes-de-recibir-el-2027-coe-reporta-dos-muertos-y-12-intoxicaciones-alcoholicas/",
+   "https://hoy.com.do/el-pais/dos-muertos-12-intoxicaciones-alcohol-marca-primer-boletin-segunda-fase-coe_1113245.html",
+   "https://eldia.com.do/registran-dos-fallecidos-durante-festividades-de-fin-de-ano/",
+   "https://elnacional.com.do/nacionales/coe-reporta-dos-personas-fallecidas-segunda-parte-operativo-ano_590153.html",
+   "https://noticiassin.com/pais/nacional/2026/12/31/coe-reporta-dos-muertos-y-36-accidentes-en-ano-nuevo-2198474/",
+   "https://acento.com.do/actualidad/coe-reporta-36-accidentes-de-transito-y-dos-fallecidos-en-primer-boletin-de-ano-nuevo-9817320.html",
+   "https://cdn.com.do/nacionales/coe-reporta-dos-muertes-y-36-accidentes-en-operativo-de-ano-nuevo/",
+   "https://deultimominuto.com/nacionales/coe-reporta-2-fallecidos/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-31T17:54:35+00:00",
+  "tema": "Fuegos artificiales de Sídney reciben el 2027",
+  "titulo": "Sídney recibe el 2027 con deslumbrante espectáculo de fuegos artificiales ante más de un millón de personas",
+  "urls": [
+   "https://www.diariolibre.com/mundo/resto-del-mundo/2026/12/31/fuegos-artificiales-sidney-dan-la-bienvenida-al-ano-nuevo/3763047",
+   "https://n.com.do/2026/12/31/australia-se-une-a-los-primeros-paises-que-recibieron-el-2027-entre-luces-y-fuegos-artificiales/",
+   "https://elnacional.com.do/mundo/sidney-recibe-2027-espectacular-exhibicion-fuegos-artificiales_590135.html",
+   "https://listindiario.com/las-mundiales/20261231/sidney-capital-mundial-ano-nuevo-recibe-2027-fuegos-artificiales_935667.html"
+  ],
+  "figuras": [],
+  "video": "https://n.com.do/2026/12/31/australia-se-une-a-los-primeros-paises-que-recibieron-el-2027-entre-luces-y-fuegos-artificiales/",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-31T17:55:03+00:00",
+  "tema": "Alerta de EE. UU. por repercusiones regionales en Cuba",
+  "titulo": "Emiten alerta por repercusiones regionales ante la crisis en Cuba",
+  "urls": [
+   "https://n.com.do/2026/12/31/embajada-de-ee-uu-en-rd-emite-alerta-por-posibles-repercusiones-regionales-ante-crisis-en-cuba/",
+   "https://noticiassin.com/pais/nacional/2026/12/31/ee-uu-advierte-posibles-efectos-regionales-por-la-seguridad-en-cuba-2198464/",
+   "https://panorama.com.do/embajada-de-eeuu-en-rd-alerta-sobre-posibles-repercusiones-regionales-de-la-crisis-en-cuba/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-13.12.08.webp",
+  "huella": "eba99cd9d1b04c48",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-31T17:55:31+00:00",
+  "tema": "Liberación del opositor cubano Manuel Cuesta Morúa",
+  "titulo": "Opositor cubano Manuel Cuesta Morúa queda bajo arresto domiciliario tras 57 horas detenido",
+  "urls": [
+   "https://n.com.do/2026/12/31/manuel-cuesta-morua-arresto-domiciliario-cuba/",
+   "https://elnuevodiario.com.do/liberan-al-opositor-cubano-manuel-cuesta-morua-tras-57-horas-detenido/",
+   "https://hoy.com.do/el-mundo/gobierno-cubano-libera-lider-opositor-manuel-cuesta_1113244.html",
+   "https://listindiario.com/las-mundiales/20261231/gobierno-cubano-libera-lider-opositor-manuel-cuesta_935661.html",
+   "https://cdn.com.do/en-desarrollo/manuel-cuesta-morua-liberado-tras-57-horas-detenido-en-cuba/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Opositor-cubano-Manuel-Cuesta-Morua.webp",
+  "huella": "cd4dcb57b3736be9",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
