@@ -1,43 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-24T14:30:30+00:00",
-  "tema": "Conductor arrolla a hombre discapacitado en Santiago y se da a la fuga",
-  "titulo": "Familiares piden justicia tras atropello de hombre con discapacidad grabado en cámara en Santiago",
-  "urls": [
-   "https://deultimominuto.com/nacionales/santiago-arrolla-hombre/"
-  ],
-  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-9.15.54-AM.jpeg",
-  "huella": "e7f4f7f3efacffdf",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-24T14:31:26+00:00",
-  "tema": "Ritual y Día Nacional del Tubi en Nochebuena moviliza las redes",
-  "titulo": "El Día Nacional del Tubi: una tradición dominicana que marca la llegada de la Nochebuena",
-  "urls": [
-   "https://n.com.do/2026/12/24/tubi-pinchos-y-redecilla-el-ritual-dominicano-para-que-el-alisado-del-blower-sobreviva/",
-   "https://elnacional.com.do/fama-y-vida/tendencias/llego-dia-tubi-calles-redes-llenan-tradicion-navidena_589613.html"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/ed5a2b57-ed2f-4219-a7fd-89e2f3365c93.webp",
-  "huella": "5aa4c65e1c0e436b",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-24T15:28:24+00:00",
@@ -3283,6 +3246,23 @@
   "figuras": [],
   "video": null,
   "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-31T14:38:58+00:00",
+  "tema": "Aumenta flujo de pasajeros en paradas de autobuses por festividades de Año Nuevo",
+  "titulo": "Paradas de autobuses registran baja demanda de pasajeros en víspera de Año Nuevo",
+  "urls": [
+   "https://listindiario.com/la-republica/20261230/paradas-autobuses-registran-baja-demanda-pasajeros-vispera-ano-nuevo_935565.html"
+  ],
+  "foto": "https://listindiario.com/files/main_image/uploads/2026/12/30/6b355bfd440ce.jpeg",
+  "huella": "704048b4d45361b1",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
   "viral": 7,
   "tipo": "otro"
  }
