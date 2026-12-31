@@ -3280,5 +3280,44 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-31T21:42:06+00:00",
+  "tema": "Licey se hunde en el sótano tras remontada de Estrellas lideradas por Tatis Jr.",
+  "titulo": "Fernando Tatis Jr. destaca potencial de las Estrellas Orientales tras remontada frente al Licey",
+  "urls": [
+   "https://elnuevodiario.com.do/tatis-jr-sobre-ofensiva-de-estrellas-con-este-lineup-yo-pienso-que-el-cielo-es-el-limite/",
+   "https://hoy.com.do/deportes/eo-ac-primero-tatis-pega-jonron-remontada-tigres-licey_1113227.html",
+   "https://elnacional.com.do/deportes/luis-pipe-urueta-record-haber-llevado-dos-equipos-abismo-dos-meses_590174.html",
+   "https://elnacional.com.do/deportes/manager-pipe-urueta-atribuye-derrota-tigres-licey-errores-defensivos_590143.html",
+   "https://elnacional.com.do/deportes/rodolfo-castro-remontar-ultimo-inning-historico_590145.html",
+   "https://remolacha.net/2026/12/cuarencena-en-la-lidom-aguilas-y-estrellas-se-sientan-en-una-mesa-para-dos-mientras-estalla-la-armonia-del-round-robin/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-31T21:44:42+00:00",
+  "tema": "Ataques armados contra militares dejan dos muertos y ocho heridos en Colombia para despedir el año",
+  "titulo": "Cuatro atentados con explosivos perpetrados por grupos armados dejan  y ocho heridos en distintas regiones de Colombia.",
+  "urls": [
+   "https://noticiassin.com/mundo/2026/12/31/dos-militares-muertos-en-nuevos-ataques-con-explosivos-en-colombia-2198545/",
+   "https://deultimominuto.com/internacionales/colombia-cierra-2026-con-nuevos/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
