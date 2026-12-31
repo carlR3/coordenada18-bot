@@ -1,51 +1,6 @@
 [
  {
   "reel": false,
-  "ig_historia": true,
-  "fecha": "2026-12-24T19:28:37+00:00",
-  "tema": "Gobierno congela precios de los combustibles principales durante la semana navideña",
-  "titulo": "El Gobierno congela los precios de principales combustibles y destina 291 millones en subsidios",
-  "urls": [
-   "https://eldia.com.do/borrador-automatico-9gobierno-congela-precios-de-principales-combustibles/",
-   "https://elnacional.com.do/economia/gobierno-anuncia-precios-de-combustibles-hasta-el-2027-fuel-oil-1-subira-rd430_589644.html",
-   "https://acento.com.do/actualidad/gobierno-congela-los-precios-de-los-combustibles-para-esta-semana-9813481.html",
-   "https://eldinero.com.do/392856/gobierno-congela-precios-de-principales-combustibles-2/",
-   "https://panorama.com.do/gobierno-mantendra-congelados-los-precios-de-los-combustibles-para-la-proxima-semana/",
-   "https://presidencia.gob.do/noticias/gobierno-baja-el-glp-y-los-combustibles-regulares"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/08/Precio-de-Combustible-1200x675.webp",
-  "huella": "5f1951e86acac8de",
-  "figuras": [
-   "c3"
-  ],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 6,
-  "tipo": "institucional"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-24T19:29:13+00:00",
-  "tema": "Precios del cerdo asado se disparan hasta RD$600 la libra en Nochebuena",
-  "titulo": "Cae la demanda de puerco asado y frutas navideñas en varias zonas del país",
-  "urls": [
-   "https://www.diariolibre.com/economia/consumo/2026/12/24/venta-de-puerco-asado-crece-en-vispera-de-nochebuena-en-santiago/3758029",
-   "https://eldia.com.do/borrador-automatico-9no-ha-habido-navidad-vendedores-reportan-pocas-ventas-en-visperas-de-nochebuena/",
-   "https://listindiario.com/la-republica/ciudad/20261224/libra-cerdo-vende-rd-600-san-isidro-sde_934875.html",
-   "https://noticiassin.com/pais/nacional/2026/12/24/repunta-la-venta-de-cerdo-asado-en-santiago-antes-de-nochebuena-2195535/",
-   "https://remolacha.net/2026/12/el-puerco-de-nochebuena-esta-entre-rd500-y-rd650-la-libra/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/24/venta-de-puerco-asado-crece-en-vispera-de-nochebuena-en-santiago-481c3465-focus-0-0-1200-675.jpg",
-  "huella": "9e8e8bc5716961c3",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_img": true,
   "fecha": "2026-12-24T20:17:05+00:00",
   "tema": "Empresario hallado sin vida con un disparo en la cabeza en Santiago Oeste",
@@ -3306,5 +3261,25 @@
   "carril": "global",
   "viral": 10,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-31T19:41:46+00:00",
+  "tema": "El Gobierno mantiene sin cambios los precios de los principales combustibles",
+  "titulo": "Gobierno mantiene congelados los precios de los combustibles esenciales para la primera semana de enero",
+  "urls": [
+   "https://www.diariolibre.com/economia/energia/2026/12/31/gobierno-mantiene-congelado-el-precio-de-los-combustibles/3763165",
+   "https://hoy.com.do/economia/gobierno-mantiene-cambios-precios-principales-combustibles_1113254.html",
+   "https://eldinero.com.do/393273/gobierno-congela-precios-de-principales-combustibles-3/",
+   "https://presidencia.gob.do/noticias/gobierno-mantiene-precios-de-combustibles-esenciales-con-subsidio-de-rd-1822-millones"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/31/6b369a799b97a.jpeg",
+  "huella": "1230283270106565",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "institucional"
  }
 ]
