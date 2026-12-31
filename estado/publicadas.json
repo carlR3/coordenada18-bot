@@ -3143,5 +3143,62 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-31T00:38:31+00:00",
+  "tema": "Frente frío y vaguada traerán lluvias y bajas temperaturas en Año Nuevo",
+  "titulo": "El año nuevo 2027 iniciará con lluvias y temperaturas frescas por la llegada del frente frío 17",
+  "urls": [
+   "https://www.diariolibre.com/planeta/clima/2026/12/30/conozca-como-estara-el-clima-el-fin-de-ano-en-republica-dominicana/3762519",
+   "https://hoy.com.do/el-pais/estara-clima-republica-dominicana-miercoles_1113152.html",
+   "https://eldia.com.do/en-ano-nuevo-caera-un-aguacero-por-incidencia-de-vaguada-y-frente-frio-numero-17/",
+   "https://elnacional.com.do/nacionales/dominicanos-recibiran-nuevo-ano-lluvia-caida-temperatura-llegada-frente-frio_590084.html"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=3290862421103503",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-31T00:43:10+00:00",
+  "tema": "El Boli anuncia su salida de El Mañanero en La Bakana",
+  "titulo": "Bolívar Valera, El Boli, anuncia su salida del programa radial El Mañanero en La Bakana",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/farandula/el-boli-despide-el-mananero-de-la-bakana-tras-casi-ocho-anos_590094.html",
+   "https://remolacha.net/2026/12/el-boli-se-despide-de-el-mananero-en-la-bakana/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/30/6b358f2e855e4.jpeg",
+  "huella": "af8dcf4e0f2f0d1a",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-31T00:43:34+00:00",
+  "tema": "EE. UU. emite alerta y pide a sus ciudadanos no salir a las calles en Cuba",
+  "titulo": "Estados Unidos pide a sus ciudadanos en Cuba refugiarse ante el aumento de tensiones",
+  "urls": [
+   "https://n.com.do/2026/12/30/ee-uu-emite-nueva-alerta-y-llama-a-sus-ciudadanos-a-no-salir-de-sus-casas-en-cuba/",
+   "https://remolacha.net/2026/12/ee-uu-pide-a-sus-ciudadanos-en-cuba-quedarse-en-casa/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/relaciones-cuba-usa-1024x683-1.webp",
+  "huella": "198c8d8dace669b1",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
