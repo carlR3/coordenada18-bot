@@ -1,44 +1,6 @@
 [
  {
   "reel": false,
-  "ig_img": true,
-  "fecha": "2026-12-24T20:17:05+00:00",
-  "tema": "Empresario hallado sin vida con un disparo en la cabeza en Santiago Oeste",
-  "titulo": "Hallan sin vida al empresario Manuel Fernández dentro de su apartamento en Santiago Oeste",
-  "urls": [
-   "https://elnuevodiario.com.do/un-empresario-es-hallado-muerto-con-un-disparo-en-la-cabeza-en-apartamento-de-santiago-oeste/",
-   "https://deultimominuto.com/nacionales/empresario-de-banca-de-loteria/"
-  ],
-  "foto": "https://cdn.deultimominuto.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-2.20.22-PM-1.jpeg",
-  "huella": "791bd2d808ccf063",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-24T20:17:46+00:00",
-  "tema": "Dwayne Johnson revela su experiencia al interpretar a una madre en Jumanji",
-  "titulo": "Dwayne Johnson afirma que fue divertido conectar con su lado femenino en la nueva película de Jumanji",
-  "urls": [
-   "https://elnuevodiario.com.do/para-dwayne-johnson-fue-muy-divertido-conectar-con-su-lado-femenino-en-jumanji/",
-   "https://hoy.com.do/vivir/alegria/cine/dwayne-johnson-cuenta-divertido-interpretar-madre-nueva-pelicula-jumanji_1112789.html",
-   "https://eldia.com.do/para-dwayne-johnson-fue-muy-divertido-conectar-con-su-lado-femenino-en-jumanji/"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/24/6b2d5fca3aea4.jpeg",
-  "huella": "943073b1949cadcd",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "fb_img": true,
   "ig_historia": true,
   "fecha": "2026-12-25T01:39:35+00:00",
@@ -3281,5 +3243,42 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2026-12-31T20:43:08+00:00",
+  "tema": "Famosas cábalas de los dominicanos para recibir el Año Nuevo",
+  "titulo": "Las tradiciones y cábalas más populares de los dominicanos para recibir el Año Nuevo",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/tendencias/cabalas-dominicanos-recibir-ano-nuevo_590173.html",
+   "https://remolacha.net/2026/12/uvas-maletas-y-lentejas-asi-se-recibe-el-ano-nuevo/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/31/6b36b896b2adf.png",
+  "huella": "a4ce496c164ce967",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-31T20:43:30+00:00",
+  "tema": "Aumentan a más de 65 los muertos por avalancha de nieve en Cachemira",
+  "titulo": "Alud de nieve en Cachemira deja más de 65 personas fallecidas y decenas de desaparecidos",
+  "urls": [
+   "https://n.com.do/2026/12/31/aumentan-muertos-avalancha-nieve-cachemira-india/",
+   "https://noticiassin.com/mundo/2026/12/31/mas-de-65-muertos-por-un-alud-de-nieve-en-cachemira-india-2198563/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Aumentan-a-mas-de-65-los-muertos-y-25-desaparecidos-por-avalancha-de-nieve-en-Cachemira.webp",
+  "huella": "6965161e339b1b13",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
