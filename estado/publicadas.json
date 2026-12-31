@@ -3200,5 +3200,26 @@
   "carril": "global",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-31T01:41:01+00:00",
+  "tema": "Expresidente panameño Ricardo Martinelli condenado a 10 años por Odebrecht",
+  "titulo": "Condenan a Ricardo Martinelli a 10 años de prisión por el caso Odebrecht en Panamá",
+  "urls": [
+   "https://www.diariolibre.com/mundo/america-latina/2026/12/30/caso-odebrecht-panama-martinelli-declarado-culpable/3762611",
+   "https://hoy.com.do/el-mundo/expresidente-martinelli-declarado-culpable-caso-odebrecht-panama_1113200.html",
+   "https://acento.com.do/actualidad/martinelli-condenado-a-10-anos-de-carcel-por-los-sobornos-de-odebrecht-en-panama-9816827.html",
+   "https://deultimominuto.com/internacionales/odebrecht-condena-martinelli/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
