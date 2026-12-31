@@ -3319,5 +3319,48 @@
   "carril": "global",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2026-12-31T22:38:59+00:00",
+  "tema": "Fallece el padre del salsero Yiyo Sarante y cancela presentaciones en EE. UU.",
+  "titulo": "Fallece Ángel Sarante, padre del salsero Yiyo Sarante, y cancela conciertos",
+  "urls": [
+   "https://elnuevodiario.com.do/fallece-el-padre-de-yiyo-sarante-y-el-salsero-cancela-presentaciones-en-estados-unidos/",
+   "https://hoy.com.do/vivir/alegria/yiyo-sarante-presentara-proximo-23-enero-2027-blue-mall_1113246.html",
+   "https://listindiario.com/entretenimiento/20261231/fallece-padre-yiyo-sarante-salsero-anuncia-cancelacion-compromisos-artisticos_935740.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2026-12-31T22:39:32+00:00",
+  "tema": "Fuerzas armadas despliegan fuerte operativo y seguridad en fin de año",
+  "titulo": "Reportan dos fallecidos y 36 accidentes durante el inicio del operativo de Año Nuevo",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/sucesos/2026/12/31/intoxicacion-alcoholica-menores-en-operativo-prevencion-por-la-vida-36/3763146",
+   "https://www.diariolibre.com/actualidad/nacional/2026/12/31/fuerzas-armadas-refuerzan-seguridad-en-operativo-de-ano-nuevo-con-apoyo-policial/3763273",
+   "https://n.com.do/2026/12/31/salud-publica-llama-a-evitar-el-exceso-en-consumo-de-alcohol-principalmente-en-menores-de-edad/",
+   "https://elnacional.com.do/nacionales/llaman-evitar-excesos-accidentes-celebraciones-ano-nuevo_590150.html",
+   "https://listindiario.com/la-republica/20261231/hospitales-refuerzan-medidas-atender-emergencias-ano-nuevo_935696.html",
+   "https://listindiario.com/la-republica/sector-salud/20261231/hospitales-toman-medidas-preventivas-festividades-ano-nuevo_935602.html",
+   "https://panorama.com.do/entidades-coordinan-acciones-para-reforzar-operativo-de-ano-nuevo/",
+   "https://panorama.com.do/dario-contreras-duplica-personal-y-triplica-reservas-de-medicamentos-para-ano-nuevo/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/31/fuerzas-armadas-refuerzan-seguridad-en-operativo-de-ano-nuevo-con-apoyo-policial-a16a63c6-focus-0.04-0.2-1200-675.jpg",
+  "huella": "4a6373ac0d69dcba",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "institucional"
  }
 ]
