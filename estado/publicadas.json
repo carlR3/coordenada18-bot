@@ -3896,5 +3896,41 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "politica"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-01T22:42:08+00:00",
+  "tema": "Riña y muerte durante conflicto sentimental en Los Praditos",
+  "titulo": "Hombre se entrega a la Policía tras ultimar a otro por motivos pasionales en Los Praditos",
+  "urls": [
+   "https://elnuevodiario.com.do/se-entrega-hombre-senalado-por-muerte-de-otro-durante-conflicto-sentimental-en-los-praditos/",
+   "https://elnacional.com.do/nacionales/policiales/entrega-policia-acusado-matar-hombre-praditos-primer-dia-ano_590233.html",
+   "https://cdn.com.do/nacionales/se-entrega-senalado-por-muerte-de-hombre-en-los-praditos/"
+  ],
+  "figuras": [],
+  "video": "https://cdn.com.do/nacionales/se-entrega-senalado-por-muerte-de-hombre-en-los-praditos/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-01T22:44:22+00:00",
+  "tema": "Haití conmemora 223 años de independencia entre crisis",
+  "titulo": "Haití conmemora 223 años de independencia en medio de la violencia y sin elecciones desde 2016",
+  "urls": [
+   "https://cdn.com.do/internacionales/haiti-conmemora-223-anos-de-independencia-en-medio-de-la-violencia/",
+   "https://diario.elmundo.sv/el-mundo/haiti-celebra-su-independencia-con-la-esperanza-de-encontrar-salidas-a-sus-multicrisis"
+  ],
+  "figuras": [],
+  "video": "https://cdn.com.do/internacionales/haiti-conmemora-223-anos-de-independencia-en-medio-de-la-violencia/",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
