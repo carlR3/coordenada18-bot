@@ -3592,5 +3592,61 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-01T16:44:25+00:00",
+  "tema": "Reclusos en penal de San Luis arman altercado tras incautación de drogas",
+  "titulo": "Someterán a la justicia a 13 reclusos por motín tras decomiso de drogas en San Luis",
+  "urls": [
+   "https://n.com.do/2027/01/01/trece-reclusos-protagonizan-altercado-en-penal-de-san-luis-tras-incautacion-de-drogas/",
+   "https://eldia.com.do/someten-a-la-justicia-a-13-privados-de-libertad-tras-incautacion-de-drogas-en-carcel-de-san-luis/",
+   "https://listindiario.com/la-republica/20270101/grupo-reclusos-provoca-incidente-impidieron-entrada-droga-centro-caplip-i_935762.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-01T16:51:35+00:00",
+  "tema": "Bala perdida impacta cama donde dormía una niña durante Año Nuevo en Pedernales",
+  "titulo": "Bala perdida impacta la cama de una menor durante festejos de Año Nuevo en Pedernales",
+  "urls": [
+   "https://hoy.com.do/el-pais/proyectil-impacta-cama-duerme-nina-celebraciones-ano-nuevo-pedernales_1113274.html",
+   "https://elnacional.com.do/nacionales/disparo-aire-impacta-habitacion-nina-pedernales_590200.html"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37c1315ab1b.r_d.395-361-17991.jpeg",
+  "huella": "323c397af532323a",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-01T16:52:32+00:00",
+  "tema": "Tres muertos en incendios de viviendas durante celebraciones de Año Nuevo en España",
+  "titulo": "Al menos tres personas fallecieron tras registrarse varios incendios durante Año Nuevo en España",
+  "urls": [
+   "https://elnuevodiario.com.do/tres-muertos-en-varios-incendios-domesticos-ocurridos-en-espana-en-nochevieja-y-ano-nuevo/",
+   "https://noticiassin.com/mundo/espana/2027/01/01/tres-muertos-en-incendios-domesticos-en-espana-entre-nochevieja-y-ano-nuevo-2198709/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2027/01/ERNESTO-YouTube-2-1200x675.webp",
+  "huella": "6979616071697179",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 6,
+  "tipo": "otro"
  }
 ]
