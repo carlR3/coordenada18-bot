@@ -3841,5 +3841,60 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-01T21:38:55+00:00",
+  "tema": "Conductor en Yamasá arrastra motocicleta, choca varios vehículos y emprende la huida",
+  "titulo": "Policía detiene a conductor que impactó varios vehículos y arrastró una motocicleta en Yamasá",
+  "urls": [
+   "https://noticiassin.com/pais/provincias/2027/01/01/apresan-a-conductor-tras-chocar-varios-vehiculos-en-yamasa-2198809/",
+   "https://deultimominuto.com/nacionales/conductor-choca-contra-varios/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-01T21:45:00+00:00",
+  "tema": "Temblor de magnitud 4.18 se registra al noreste de Puerto Rico",
+  "titulo": "Un temblor de magnitud 4.18 sacude la zona noreste de Puerto Rico",
+  "urls": [
+   "https://elnuevodiario.com.do/un-sismo-de-magnitud-418-se-registra-al-noreste-de-puerto-rico/",
+   "https://elnacional.com.do/nacionales/temblor-magnitud-4-18-registra-noreste-puerto-rico_590231.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "ambos",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-01T21:45:35+00:00",
+  "tema": "Funcionario de Senasa y regidora exigen disculpas y retiro de fotos a medio digital de La Vega",
+  "titulo": "Medio digital denuncia presunta censura de funcionario de Senasa y regidora en La Vega",
+  "urls": [
+   "https://n.com.do/2027/01/01/funcionario-senasa-y-esposa-exigen-a-medio-digital-de-la-vega-retirar-fotografias-y-ofrecer-disculpas-publicas/",
+   "https://noticiassin.com/pais/nacional/2027/01/01/la-vega-informa-denuncia-intento-de-censura-de-funcionario-de-senasa-y-regidora-2198790/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-01-at-2.50.46-PM.webp",
+  "huella": "ccfce4c4d8daf3d1",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "politica"
  }
 ]
