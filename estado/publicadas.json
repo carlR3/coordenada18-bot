@@ -3508,5 +3508,47 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-01T01:41:16+00:00",
+  "tema": "Trump ordena evacuar a estadounidenses en Cuba y evalúa medidas contra el régimen",
+  "titulo": "Donald Trump anuncia gestiones para evacuar a ciudadanos estadounidenses varados en Cuba tras recientes ataques",
+  "urls": [
+   "https://www.diariolibre.com/mundo/estados-unidos/2026/12/31/trump-ordena-investigar-a-vinculados-al-regimen-cubano/3763365",
+   "https://www.diariolibre.com/mundo/estados-unidos/2026/12/31/trump-dice-tras-ataque-a-cuba-trabaja-para-sacar-estadounidenses/3763340",
+   "https://www.diariolibre.com/mundo/caribe/2026/12/31/diaz-canel-contradicciones-con-ee-uu-con-cuba-pueden-dialogarse/3763396",
+   "https://n.com.do/2026/12/31/trump-afirma-que-ee-uu-trabaja-para-evacuar-a-sus-ciudadanos-varados-en-cuba/",
+   "https://elnacional.com.do/mundo/trump-dice-ee-uu-trabajando-sacar-estadounidenses-cuba_590176.html",
+   "https://noticiassin.com/mundo/2026/12/31/cuba-rechaza-asuntos-internos-en-dialogo-bilateral-con-ee-uu-2198611/",
+   "https://acento.com.do/internacional/trump-ordena-evaluar-acciones-legales-contra-personas-y-organizaciones-vinculadas-al-gobierno-cubano-9817510.html",
+   "https://cdn.com.do/internacionales/diaz-canel-advierte-que-persisten-las-amenazas-contra-cuba/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 9,
+  "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-01T01:42:00+00:00",
+  "tema": "Wembanyama encabeza victoria de los Spurs sobre Hornets con 31 puntos",
+  "titulo": "Los Spurs de San Antonio se convierten en el primer equipo con 30 victorias en la NBA",
+  "urls": [
+   "https://elnuevodiario.com.do/los-spurs-sellan-las-30-victorias-antes-de-ano-nuevo/",
+   "https://panorama.com.do/wembanyama-anota-31-puntos-en-la-victoria-de-los-spurs-sobre-hornets-septima-consecutiva/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/20261231_SAS_RT_CHA_260-e1798760157530.jpeg?resize=1200%2C932&quality=100&ssl=1",
+  "huella": "6c0d129b095b1dd9",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
