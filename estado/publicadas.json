@@ -3553,5 +3553,44 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-01T15:41:43+00:00",
+  "tema": "Yailin La Más Viral recibe anillos y aclara rumores de boda",
+  "titulo": "Yailin La Más Viral recibe dos anillos de su novio Yoanki pero aclara que no hay boda",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/farandula/yailin-viral-recibe-dos-anillos-aclara-habra-boda_590196.html",
+   "https://listindiario.com/entretenimiento/farandula/20270101/yailin-mas-viral-inicia-2027-comprometida-pareja_935757.html",
+   "https://cdn.com.do/entretenimiento/yailin-aclara-que-los-anillos-de-yoanki-no-son-de-compromiso/"
+  ],
+  "figuras": [],
+  "video": "https://cdn.com.do/entretenimiento/yailin-aclara-que-los-anillos-de-yoanki-no-son-de-compromiso/",
+  "carril_reel": "dominicano",
+  "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-01T15:42:06+00:00",
+  "tema": "Incidentes y heridos en hospitales durante Año Nuevo",
+  "titulo": "Hospital Darío Contreras triplica atención de heridos tras festividades de Año Nuevo",
+  "urls": [
+   "https://elnuevodiario.com.do/inicia-ano-nuevo-con-gran-afluencia-de-heridos-en-el-hospital-dario-contreras/",
+   "https://noticiassin.com/pais/ciudad/2027/01/01/hospital-dario-contreras-triplica-pacientes-por-accidentes-en-ano-nuevo-2198685/",
+   "https://deultimominuto.com/nacionales/emergencias-ano-nuevo/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2027/01/Inicia-Ano-Nuevo-con-gran-afluencia-de-heridos-en-el-Hospital-Dario-Contreras-3.jpeg?crop=0px%2C86px%2C1280px%2C672px&resize=1200%2C630&quality=100&ssl=1",
+  "huella": "1d3365e5b4ac8686",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
