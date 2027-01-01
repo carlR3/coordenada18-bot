@@ -3726,5 +3726,48 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-01T18:41:57+00:00",
+  "tema": "Menores intoxicados por alcohol durante celebraciones de fin de año",
+  "titulo": "Un niño de nueve años figura entre los 14 menores intoxicados por alcohol en Año Nuevo",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2027/01/01/menores-intoxicados-por-alcohol-en-fiesta-de-fin-de-ano/3763693",
+   "https://n.com.do/2027/01/01/uno-de-cada-siete-intoxicados-por-alcohol-era-menor-de-edad-reporta-coe/",
+   "https://eldia.com.do/de-98-intoxicados-por-bebidas-alcoholicas-durante-ano-nuevo-14-son-menores-de-edad/",
+   "https://listindiario.com/la-republica/20270101/fiestas-ano-dejan-14-menores-intoxicados-alcohol-incluidos-nino-9-anos_935779.html",
+   "https://acento.com.do/actualidad/coe-reporta-14-menores-intoxicados-con-alcohol-en-ano-nuevo-incluyendo-un-nino-de-9-anos-9817834.html",
+   "https://cdn.com.do/nacionales/coe-reporta-14-menores-intoxicados-por-consumo-de-alcohol/",
+   "https://deultimominuto.com/nacionales/alcohol-14-menores-intoxicados/",
+   "https://panorama.com.do/reportan-14-menores-intoxicados-por-alcohol-durante-operativo-de-ano-nuevo/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2027-01-01T18:42:22+00:00",
+  "tema": "DNCD arresta a 995 personas y decomisa casi 500 mil gramos de drogas en diciembre",
+  "titulo": "La DNCD arresta a 995 personas y decomisa casi 500 mil gramos de drogas en diciembre",
+  "urls": [
+   "https://n.com.do/2027/01/01/dncd-ocupa-500-mil-gramos-drogas-diciembre-2026/",
+   "https://elnuevodiario.com.do/autoridades-arrestan-a-995-personas-y-ocupan-499374-gramos-de-drogas-en-diciembre-2026/",
+   "https://panorama.com.do/dncd-arresto-a-995-personas-y-ocupo-mas-de-499-mil-gramos-de-drogas-en-diciembre/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2027/01/collage_microtrafico_lineas_difuminadas.webp",
+  "huella": "4dc88c8c6cea986c",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "institucional"
  }
 ]
