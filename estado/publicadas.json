@@ -3648,5 +3648,83 @@
   "carril": "global",
   "viral": 6,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-01T17:41:06+00:00",
+  "tema": "Batalla campal y riña en el Malecón de Barahona durante Año Nuevo deja heridos",
+  "titulo": "Registran enfrentamientos y disparos durante celebraciones de Año Nuevo en el malecón de Barahona",
+  "urls": [
+   "https://listindiario.com/la-republica/provincias/20270101/malecon-barahona-registra-enfrentamientos-ano-nuevo-hospital-jaime-mota-reporta-pocas-incidencias_935761.html",
+   "https://cdn.com.do/nacionales/regionales/pelea-en-el-malecon-de-barahona-deja-una-persona-herida/"
+  ],
+  "figuras": [],
+  "video": "https://cdn.com.do/nacionales/regionales/pelea-en-el-malecon-de-barahona-deja-una-persona-herida/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-01T17:47:56+00:00",
+  "tema": "Alerta máxima en California por lluvias extremas e inundaciones históricas",
+  "titulo": "Millones en California bajo alerta máxima por severas inundaciones y tormentas invernales",
+  "urls": [
+   "https://noticiassin.com/estados-unidos/2027/01/01/california-en-alerta-por-lluvias-torrenciales-e-inundaciones-graves-2198726/",
+   "https://deultimominuto.com/internacionales/alerta-maxima-lluvias-california/"
+  ],
+  "figuras": [],
+  "video": "https://noticiassin.com/estados-unidos/2027/01/01/california-en-alerta-por-lluvias-torrenciales-e-inundaciones-graves-2198726/",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-01T17:49:51+00:00",
+  "tema": "COE reporta 14 menores de edad intoxicados con alcohol en festejos de Año Nuevo",
+  "titulo": "Catorce menores de edad intoxicados con alcohol durante las festividades de Año Nuevo en el país",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2027/01/01/menores-intoxicados-por-alcohol-en-fiesta-de-fin-de-ano/3763693",
+   "https://n.com.do/2027/01/01/uno-de-cada-siete-intoxicados-por-alcohol-era-menor-de-edad-reporta-coe/",
+   "https://eldia.com.do/de-98-intoxicados-por-bebidas-alcoholicas-durante-ano-nuevo-14-son-menores-de-edad/",
+   "https://noticiassin.com/pais/nacional/2027/01/01/coe-reporta-14-menores-intoxicados-con-alcohol-en-ano-nuevo-2198720/",
+   "https://cdn.com.do/nacionales/coe-reporta-14-menores-intoxicados-por-consumo-de-alcohol/",
+   "https://deultimominuto.com/nacionales/alcohol-14-menores-intoxicados/",
+   "https://panorama.com.do/reportan-14-menores-intoxicados-por-alcohol-durante-operativo-de-ano-nuevo/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2027/01/01/menores-intoxicados-por-alcohol-en-fiesta-de-fin-de-ano-8de50c3c-focus-0.61-0.27-1200-675.jpg",
+  "huella": "0dd0d2d6d6044444",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-01T17:50:36+00:00",
+  "tema": "Haití conmemora 223 años de independencia sumido en violencia y multicrisis",
+  "titulo": "Haití conmemora su independencia en medio de una profunda crisis de violencia e inestabilidad política",
+  "urls": [
+   "https://elnuevodiario.com.do/haiti-celebra-su-independencia-con-la-esperanza-de-encontrar-salidas-a-sus-multicrisis/",
+   "https://noticiassin.com/mundo/haiti/2027/01/01/haiti-conmemora-su-independencia-entre-violencia-e-inestabilidad-politica-2198730/",
+   "https://deultimominuto.com/internacionales/haiti-223-anos-de-independencia/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2027/01/ERNESTO-YouTube-4-1200x675.webp",
+  "huella": "0286262600068c0c",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
