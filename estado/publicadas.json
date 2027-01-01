@@ -3437,5 +3437,76 @@
   "carril": "global",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-01T00:40:41+00:00",
+  "tema": "De Gabi Desangles a figuras del espectáculo: los romances que marcaron el 2026",
+  "titulo": "Las parejas de famosos más sonadas del 2026 incluyeron a Gabi Desangles y Alejandro Sanz",
+  "urls": [
+   "https://n.com.do/2026/12/31/lo-que-unio-el-2026-que-no-lo-separe-el-2027-las-relaciones-mas-sonadas-del-espectaculo/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-01T00:44:12+00:00",
+  "tema": "Delcy Rodríguez omite a Maduro en mensaje de Año Nuevo y pide a venezolanos regresar",
+  "titulo": "Delcy Rodríguez invita a regresar a los venezolanos en su primer mensaje navideño sin nombrar a Maduro",
+  "urls": [
+   "https://elnuevodiario.com.do/delcy-rodriguez-bienvenidos-todos-los-venezolanos-que-quieran-regresar/",
+   "https://panorama.com.do/delcy-rodriguez-centra-su-primer-mensaje-de-fin-de-ano-en-lo-economico-y-omite-a-maduro/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=wdiv8dtEkPw",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-01T00:44:36+00:00",
+  "tema": "CIA desmiente que drones cubanos amenazaran a EE. UU. tras alerta sobre Mar-a-Lago",
+  "titulo": "Informe de la CIA pone en duda que drones cubanos puedan alcanzar territorio de EE. UU.",
+  "urls": [
+   "https://noticiassin.com/mundo/2027/01/01/informe-de-la-cia-duda-que-cuba-pueda-alcanzar-ee-uu-con-drones-2198596/",
+   "https://acento.com.do/internacional/la-cia-concluye-drones-cubanos-no-podian-alcanzar-territorio-de-eeuu-9817418.html",
+   "https://deultimominuto.com/internacionales/trump-confirma-alerta-de-israel/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/Bandera-De-Estados-Unidos.webp",
+  "huella": "a567cb43491f3b32",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-01T00:45:08+00:00",
+  "tema": "De «Dame hombro» a «Poner en 29»: las frases virales que definieron a RD en 2026",
+  "titulo": "De Dame hombro a Farmear aura: las expresiones que marcaron el habla dominicana en 2026",
+  "urls": [
+   "https://eldia.com.do/de-dame-hombro-a-farmear-aura-las-frases-que-definieron-el-humor-y-la-calle-en-2026/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Jose-Pena-Suazo-.webp",
+  "huella": "1939193c34666e6e",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
