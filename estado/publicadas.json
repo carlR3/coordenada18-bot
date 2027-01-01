@@ -3470,5 +3470,88 @@
   "carril": "global",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-01T14:45:06+00:00",
+  "tema": "Armada rescata a pareja estadounidense y sus mascotas a la deriva en Samaná",
+  "titulo": "Armada rescata a dos estadounidenses y sus mascotas en Samaná e intercepta embarcación con 28 personas",
+  "urls": [
+   "https://elnuevodiario.com.do/armada-rescata-a-dos-estadounidenses-tras-averia-de-embarcacion-intercepta-otra-con-28-personas/",
+   "https://noticiassin.com/pais/nacional/2027/01/01/armada-rescata-pareja-estadounidense-y-mascotas-en-samana-2198674/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "ambos",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-01T14:49:21+00:00",
+  "tema": "Raúl Castro rompe el silencio tras el ataque de EE. UU. a Cuba",
+  "titulo": "Raúl Castro rompe el silencio tras el ataque de Estados Unidos y afirma que Cuba saldrá adelante",
+  "urls": [
+   "https://n.com.do/2027/01/01/raul-castro-mensaje-tras-ataque-eeuu-cuba/",
+   "https://eldia.com.do/raul-castro-se-pronuncia-por-primera-vez-tras-el-ataque-a-cuba-saldremos-adelante-y-venceremos/",
+   "https://listindiario.com/las-mundiales/20270101/raul-castro-afirma-cuba-vencera-todos-obstaculos-primer-mensaje-ataque-eeuu_935759.html",
+   "https://deultimominuto.com/internacionales/raul-castro-ataque-a-cuba/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-01T14:49:48+00:00",
+  "tema": "El Salvador sumó más de 3,000 detenciones de pandilleros en 2026 bajo el régimen de excepción",
+  "titulo": "El Salvador suma más de 93 mil detenciones bajo el régimen de excepción",
+  "urls": [
+   "https://diario.elmundo.sv/nacionales/el-salvador-sumo-3056-detenciones-en-2026-bajo-regimen-de-excepcion"
+  ],
+  "foto": "https://cdn.elmundo.sv/wp-content/uploads/2026/04/Reos-detenidos-capturados-regimen-de-excepcion-pandilleros-esposados-esposas-EDCIMG_0258.jpg",
+  "huella": "0f1b252d9b566439",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-01T14:53:01+00:00",
+  "tema": "Nace la primera bebé del 2027 en la Maternidad La Altagracia, hija de tiktoker",
+  "titulo": "Adara Michelle se convierte en la primera bebé nacida en Santo Domingo este 2027",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2027/01/01/primer-bebe-2027-nace-mediante-cesarea-en-santo-domingo/3763599",
+   "https://www.diariolibre.com/actualidad/nacional/2027/01/01/hospital-santo-domingo-reporta-nacimiento-de-primer-bebe-en-2027/3763569",
+   "https://n.com.do/2027/01/01/primer-bebe-2027-hospital-reynaldo-almanzar/",
+   "https://hoy.com.do/el-pais/hija-tiktoker-yensy-ventura-primera-bebe-nacida-2027-maternidad-altagracia_1113272.html",
+   "https://eldia.com.do/hospital-materno-dr-reynaldo-almanzar-da-a-conocer-el-nacimiento-de-su-primer-bebe-de-2027/",
+   "https://listindiario.com/la-republica/20270101/nino-nina-primeros-bebes-2027-nacidos-hospitales-gran-santo-domingo_935760.html",
+   "https://noticiassin.com/pais/nacional/2027/01/01/hospital-materno-reynaldo-almanzar-recibe-su-primer-bebe-de-2027-2198652/",
+   "https://deultimominuto.com/nacionales/adara-michelle-bebe-del-2027/",
+   "https://deultimominuto.com/nacionales/nace-el-primer-bebe-del-2027/",
+   "https://almomento.net/primera-bebe-2027-nacio-en-la-maternidad-de-la-altagracia/",
+   "https://panorama.com.do/primer-nacimiento-de-2027-adara-michelle-nace-en-la-maternidad-la-altagracia/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-01-at-9.32.56-AM.webp",
+  "huella": "d9d1f0b88c4ece8e",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
