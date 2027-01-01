@@ -1,46 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-25T19:32:33+00:00",
-  "tema": "Cuatro dominicanos de una misma familia de Moca mueren en trágica colisión en Nueva York",
-  "titulo": "Cuatro miembros de una familia mocana pierden la vida en choque en Nueva York",
-  "urls": [
-   "https://www.diariolibre.com/usa/actualidad/2026/12/25/cuatro-dominicanos-de-moca-mueren-en-accidente-en-nueva-york/3758489",
-   "https://elnacional.com.do/mundo/familia-dominicana-pierde-cuatro-cinco-integrantes-accidente-transito-nueva-york_589670.html",
-   "https://listindiario.com/la-republica/20261225/cuatro-miembros-familia-oriunda-moca-fallecen-accidente-transito-estados-unidos_934995.html",
-   "https://acento.com.do/actualidad/cuatro-miembros-de-una-familia-dominicana-de-moca-mueren-en-accidente-de-transito-en-nueva-york-9813730.html",
-   "https://almomento.net/nueva-york-cuatro-miembros-familia-rd-mueren-en-accidente/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/25/cuatro-dominicanos-de-moca-mueren-en-accidente-en-nueva-york-2e823ebb-focus-0-0-1200-675.png",
-  "huella": "898d9dbdadbd98ba",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-25T19:33:16+00:00",
-  "tema": "Julio Iglesias reúne a sus ocho hijos y nietos en Bahamas para pasar la Navidad",
-  "titulo": "El cantante Julio Iglesias reúne a sus ocho hijos en Bahamas para celebrar la Navidad",
-  "urls": [
-   "https://eldia.com.do/julio-iglesias-reune-a-sus-ocho-hijos-en-bahamas-para-celebrar-la-navidad/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/images-2-2-1200x675.webp",
-  "huella": "5cbcf9b166626262",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
@@ -3769,5 +3728,62 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "institucional"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-01T19:41:38+00:00",
+  "tema": "Explosión de un camión en pleno centro de Manhattan deja varios heridos",
+  "titulo": "Al menos siete personas resultaron heridas tras la explosión de un camión en Manhattan",
+  "urls": [
+   "https://n.com.do/2027/01/01/siete-heridos-explosion-camion-manhattan-nueva-york/",
+   "https://elnuevodiario.com.do/explosion-de-camion-en-el-centro-de-manhattan-deja-tres-personas-hospitalizadas/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=-1xKYT9jKIs",
+  "carril_reel": "dominicano",
+  "carril": "ambos",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-01T19:42:07+00:00",
+  "tema": "Cuba admite que fabricaba drones militares en instalación bombardeada por EE. UU.",
+  "titulo": "Cuba admite la fabricación de drones militares en complejo bombardeado por Estados Unidos",
+  "urls": [
+   "https://n.com.do/2027/01/01/cuba-admite-fabricacion-drones-militares-fines-defensivos/",
+   "https://noticiassin.com/mundo/2027/01/01/cuba-admite-fabricar-drones-en-la-instalacion-bombardeada-por-eeuu-2198787/",
+   "https://panorama.com.do/cuba-confirma-fabricacion-de-drones-defensivos-en-instalacion-bombardeada-por-ee-uu/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2027/01/Cuba-admite-fabricar-drones-militares-en-lugar-bombardeado-por-EE.-UU.-pero-alega-fines-defensivos.webp",
+  "huella": "ce0f4d1b1a46065c",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-01T19:42:36+00:00",
+  "tema": "Mujer muere apuñalada durante discusión de Año Nuevo en Jarabacoa",
+  "titulo": "Mujer muere tras recibir estocadas en medio de un enfrentamiento en Jarabacoa",
+  "urls": [
+   "https://elnuevodiario.com.do/muere-mujer-por-heridas-de-arma-blanca-en-jarabacoa-policia-detiene-a-presunta-responsable/",
+   "https://noticiassin.com/pais/provincias/2027/01/01/mujer-muere-tras-recibir-varias-heridas-en-jarabacoa-2198794/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2027/01/magic-2027-01-01T152436.654-1200x675.webp",
+  "huella": "e0ccd48c8ebaba96",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
