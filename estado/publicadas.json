@@ -3932,5 +3932,60 @@
   "carril": "global",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-01T23:38:36+00:00",
+  "tema": "Ezequiel Molina genera controversia en La Batalla de la Fe",
+  "titulo": "Pastor Ezequiel Molina rechaza proyecto de Ley Mirabal durante concentración cristiana en Santo Domingo",
+  "urls": [
+   "https://n.com.do/2027/01/01/ezequiel-molina-sobre-ley-mirabal-seria-una-punalada-contra-nuestros-valores-por-lo-cual-la-rechazamos/",
+   "https://hoy.com.do/el-pais/ezequiel-molina-monstruos-asesinan-mujeres-son-fruto-sociedad-valores_1113290.html",
+   "https://hoy.com.do/el-pais/ezequiel-molina-advierte-soberania-cultura-dominicana-estan-peligro_1113289.html",
+   "https://hoy.com.do/el-pais/ezequiel-molina-cuestiona-expansion-islam-batalla-fe_1113288.html",
+   "https://hoy.com.do/el-pais/batalla-fe-inicia-2027-llamado-despertar-espiritual_1113278.html",
+   "https://eldia.com.do/toda-autoridad-ha-sido-puesta-por-dios-el-llamado-a-abinader-y-titulares-del-congreso-en-la-batalla-de-la-fe/",
+   "https://eldia.com.do/el-islam-es-una-plaga-letal-advierte-ezequiel-molina-y-pide-no-hipotecar-la-soberania-cristiana/",
+   "https://eldia.com.do/ezequiel-molina-sobre-ley-mirabal-es-un-proyecto-de-ley-envenenado/",
+   "https://eldia.com.do/miles-desafian-la-lluvia-en-el-estadio-olimpico-durante-la-batalla-de-la-fe/",
+   "https://eldia.com.do/la-batalla-de-la-fe-2027-en-vivo-transmision-especial/",
+   "https://elnacional.com.do/nacionales/ezequiel-molina-llama-plaga-a-los-musulmanes-y-pide-a-las-autoridades-frenar-mezquitas-en-el-pais_590232.html",
+   "https://elnacional.com.do/nacionales/50-mil-cristianos-asistieron-felix-sanchez-participar-batalla-fe_590230.html",
+   "https://noticiassin.com/pais/nacional/2027/01/01/ezequiel-molina-jr-denuncia-corrupcion-y-uso-politico-de-iglesias-2198804/",
+   "https://noticiassin.com/pais/nacional/2027/01/01/ezequiel-molina-pide-retirar-la-ley-mirabal-y-rechazarla-2198821/",
+   "https://deultimominuto.com/nacionales/ezequiel-molina-estalla-contra/",
+   "https://deultimominuto.com/nacionales/la-batalla-de-la-fe-omayra/",
+   "https://deultimominuto.com/nacionales/la-batalla-de-la-fe-2027-reune/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-01T23:40:02+00:00",
+  "tema": "Ataques de EE. UU. e Israel contra Irán por tensiones globales",
+  "titulo": "Estados Unidos e Israel lanzan nueva ofensiva militar a gran escala contra varias ciudades de Irán",
+  "urls": [
+   "https://listindiario.com/las-mundiales/20270101/ee-uu-e-israel-lanzan-nuevos-ataques-gran-escala-iran_935823.html",
+   "https://acento.com.do/internacional/israel-activa-las-alarmas-antiaereas-ante-el-lanzamiento-de-misiles-desde-iran-9817939.html",
+   "https://acento.com.do/internacional/eeuu-e-israel-reanudan-los-ataques-contra-iran-y-bombardean-varias-ciudades-9817929.html",
+   "https://almomento.net/estados-unidos-e-israel-lanzan-nuevos-ataques-contra-iran/",
+   "https://almomento.net/iran-advierte-respondera-con-ofensiva-inedita-ataque-de-eeuu/"
+  ],
+  "foto": "https://media.acento.com.do/media/storage02/uploads/2027/01/ISRAEL.webp",
+  "huella": "0f0f0f0f0e0c1c64",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
  }
 ]
