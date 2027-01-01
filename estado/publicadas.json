@@ -1,27 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "tiktok_reel": true,
-  "fecha": "2026-12-25T19:50:52+00:00",
-  "tema": "Cuatro dominicanos de una misma familia de Moca mueren en trágica colisión en Nueva York",
-  "titulo": "Cuatro miembros de una familia de Moca mueren en un accidente de tránsito en Nueva York",
-  "urls": [
-   "https://www.diariolibre.com/usa/actualidad/2026/12/25/cuatro-dominicanos-de-moca-mueren-en-accidente-en-nueva-york/3758489",
-   "https://elnacional.com.do/mundo/familia-dominicana-pierde-cuatro-cinco-integrantes-accidente-transito-nueva-york_589670.html",
-   "https://listindiario.com/la-republica/20261225/cuatro-miembros-familia-oriunda-moca-fallecen-accidente-transito-estados-unidos_934995.html",
-   "https://acento.com.do/actualidad/cuatro-miembros-de-una-familia-dominicana-de-moca-mueren-en-accidente-de-transito-en-nueva-york-9813730.html",
-   "https://almomento.net/nueva-york-cuatro-miembros-familia-rd-mueren-en-accidente/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "dominicano",
-  "carril": "ambos",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_historia": true,
@@ -3784,6 +3762,84 @@
   "video": null,
   "carril": "dominicano",
   "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-01T20:42:58+00:00",
+  "tema": "Hija de tiktoker Yensy Ventura es la primera bebé de 2027 en RD",
+  "titulo": "La primera bebé del 2027 nació en la Maternidad La Altagracia tras el inicio de Año Nuevo",
+  "urls": [
+   "https://hoy.com.do/el-pais/hija-tiktoker-yensy-ventura-primera-bebe-nacida-2027-maternidad-altagracia_1113272.html",
+   "https://eldia.com.do/adara-michelle-hija-de-una-influencer-dominicana-es-la-primera-bebe-nacida-en-2027/",
+   "https://elnacional.com.do/nacionales/cesarea-parto-natural-asi-nacieron-primeros-bebes-2027-dos-hospitales_590203.html",
+   "https://listindiario.com/la-republica/20270101/nino-nina-primeros-bebes-2027-nacidos-hospitales-gran-santo-domingo_935760.html",
+   "https://almomento.net/primera-bebe-2027-nacio-en-la-maternidad-de-la-altagracia/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-01T20:45:39+00:00",
+  "tema": "María Corina Machado convoca a marcha mundial por libertad de Venezuela",
+  "titulo": "María Corina Machado convoca a una marcha mundial en Venezuela exigiendo comicios para el 2027",
+  "urls": [
+   "https://n.com.do/2027/01/01/hasta-la-libertad-hasta-el-final-machado-convoca-marcha-mundial-por-elecciones-en-venezuela/",
+   "https://deultimominuto.com/internacionales/maria-corina-machado-asegura-2/",
+   "https://panorama.com.do/maria-corina-asegura-que-2027-sera-la-liberacion-y-convoca-marchas/"
+  ],
+  "figuras": [],
+  "video": "https://www.youtube.com/watch?v=TyfM8xtITwg",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "politica"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-01T20:46:14+00:00",
+  "tema": "Bombardeo del Gobierno de Colombia deja 29 presuntos paramilitares muertos",
+  "titulo": "Un bombardeo en Colombia deja al menos 29 presuntos paramilitares muertos en La Guajira",
+  "urls": [
+   "https://elnuevodiario.com.do/al-menos-29-presuntos-paramilitares-mueren-en-un-bombardeo-del-gobierno-colombiano/",
+   "https://hoy.com.do/el-mundo/bombardeo-gobierno-colombiano-deja-29-presuntos-paramilitares-muertos_1113283.html",
+   "https://deultimominuto.com/internacionales/al-menos-29-presuntos/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2027/01/bombardeo_colombia.webp?crop=0px%2C38px%2C900px%2C473px&resize=900%2C473&quality=80&ssl=1",
+  "huella": "dbfd6f6cecaca474",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-01T20:46:49+00:00",
+  "tema": "La Batalla de la Fe congrega a miles en el Estadio Olímpico",
+  "titulo": "Miles de personas asisten a la Batalla de la Fe en el Estadio Olímpico",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2027/01/01/la-batalla-de-la-fe-2027-bajo-el-lema-despertar-de-la-fe/3763785",
+   "https://hoy.com.do/el-pais/batalla-fe-inicia-2027-llamado-despertar-espiritual_1113278.html",
+   "https://eldia.com.do/la-batalla-de-la-fe-2027-en-vivo-transmision-especial/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2027/01/01/concentracion-evangelica-2027-bajo-el-lema-despertar-de-la-fe-3326a352-focus-0-0-1200-675.jpg",
+  "huella": "c33c3b1a79fef4d9",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
   "tipo": "otro"
  }
 ]
