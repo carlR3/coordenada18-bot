@@ -2,60 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-25T09:25:48+00:00",
-  "tema": "Cédric Doumbé noquea a Jake Paul y estallan los memes",
-  "titulo": "Cédric Doumbé noquea al estadounidense Jake Paul en el sexto asalto de una pelea de boxeo",
-  "urls": [
-   "https://listindiario.com/el-deporte/boxeo/20261224/cedric-doumbe-noquea-jake-paul_934976.html"
-  ],
-  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2026/12/24/6b2dd52c737e6.r_d.1517-861-0.jpeg",
-  "huella": "30bda35339292929",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-25T09:27:56+00:00",
-  "tema": "Hospitalizan a exdiputada Rosa Amalia Pilarte antes de cumplir condena",
-  "titulo": "Exdiputada Rosa Amalia Pilarte fue ingresada en un centro médico de Santiago mientras cumple condena",
-  "urls": [
-   "https://hoy.com.do/el-pais/exdiputada-rosa-amalia-pilarte-ingresada-centro-medico-santiago_1112792.html",
-   "https://hoy.com.do/el-pais/exdiputada-pilarte-iria-carcel-de-rafey-a-cumplir-condena_1068343.html"
-  ],
-  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2025/12/03/69301b1ee55ac.r_d.408-275-14705.jpeg",
-  "huella": "b6eeccccdcda594b",
-  "figuras": [],
-  "video": null,
-  "carril": "dominicano",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-25T09:38:09+00:00",
-  "tema": "Tormenta invernal en EE. UU. provoca miles de cancelaciones de vuelos navideños",
-  "titulo": "Tormenta invernal en Estados Unidos provoca retrasos y cancelaciones en miles de vuelos navideños",
-  "urls": [
-   "https://hoy.com.do/el-mundo/estados-unidos/tormenta-invernal-estados-unidos-deja-3-000-vuelos-retrasados-cerca-500-cancelados_1112799.html",
-   "https://hoy.com.do/el-mundo/estados-unidos/tormenta-amenaza-navidad-eeuu_1112659.html"
-  ],
-  "figuras": [],
-  "video": "https://www.tiktok.com/@imsharon03/video/7721621724541881613",
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
   "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-25T19:32:33+00:00",
@@ -3505,6 +3451,24 @@
   "video": null,
   "carril": "global",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-01T13:40:07+00:00",
+  "tema": "Reino Unido prohíbe vender tabaco a quienes cumplan 18 años desde el 1 de enero",
+  "titulo": "Reino Unido prohíbe la venta de tabaco a quienes nacieron desde el 1 de enero de 2009",
+  "urls": [
+   "https://elnuevodiario.com.do/el-reino-unido-prohibe-vender-tabaco-a-quienes-cumplan-18-anos-desde-este-1-de-enero/",
+   "https://noticiassin.com/mundo/europa/2027/01/01/reino-unido-prohibe-vender-tabaco-a-los-nacidos-desde-2009-2198638/",
+   "https://acento.com.do/rfi/reino-unido-la-generacion-que-nunca-podra-comprar-cigarrillos-legalmente-9817713.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
   "tipo": "otro"
  }
 ]
