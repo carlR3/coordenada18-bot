@@ -1,72 +1,6 @@
 [
  {
   "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-26T18:24:24+00:00",
-  "tema": "Tensión militar: buque de guerra frente a Cuba y desvío de vuelos hacia Miami",
-  "titulo": "EE. UU. desvía vuelos a Miami y despliega ejercicios militares cerca de Cuba",
-  "urls": [
-   "https://www.diariolibre.com/usa/actualidad/2026/12/26/ee-uu-modifica-rutas-de-llegada-de-vuelos-a-miami/3758971",
-   "https://n.com.do/2026/12/26/ee-uu-modifica-las-rutas-de-llegada-de-vuelos-a-miami-por-operaciones-especiales/",
-   "https://n.com.do/2026/12/26/ee-uu-restringe-por-24-horas-trafico-aereo-en-miami-en-medio-de-tensiones-con-cuba/",
-   "https://n.com.do/2026/12/26/avistan-buque-de-guerra-estadounidense-cerca-de-cuba-en-medio-de-tensiones/",
-   "https://elnuevodiario.com.do/ee-uu-modifica-rutas-de-vuelos-internacionales-hacia-miami-por-operaciones-especiales/",
-   "https://hoy.com.do/el-mundo/divisan-buque-guerra-estados-unidos-frente-costa-cuba_1112872.html",
-   "https://elnacional.com.do/mundo/buque-guerra-ee-uu-avistado-frente-costas-cuba_589714.html",
-   "https://noticiassin.com/mundo/america/2026/12/26/ee-uu-traslada-aviones-cisterna-a-florida-en-tension-con-cuba-2195923/",
-   "https://cdn.com.do/internacionales/faa-modifica-rutas-hacia-miami-mientras-crecen-tensiones-con-cuba/",
-   "https://eldinero.com.do/392892/avistan-frente-a-la-costa-de-cuba-un-buque-de-guerra-de-estados-unidos/",
-   "https://panorama.com.do/faa-desvia-vuelos-internacionales-hacia-miami-por-operaciones-especiales/",
-   "https://remolacha.net/2026/12/buque-militar-gringo-con-helicopteros-es-avistado-frente-a-las-costas-de-cuba/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/Avion-1.webp",
-  "huella": "118bcb210f8f7773",
-  "figuras": [],
-  "video": null,
-  "carril": "global",
-  "viral": 9,
-  "tipo": "otro"
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "tiktok": true,
-  "fecha": "2026-12-26T18:28:40+00:00",
-  "tema": "David Ortiz y Yeribel Martínez anuncian su boda con sesión de fotos estilo realeza",
-  "titulo": "David Ortiz y Yeribel Martínez anuncian oficialmente su matrimonio con sesión de fotos de preboda",
-  "urls": [
-   "https://hoy.com.do/vivir/alegria/david-ortiz-llegara-altar-anuncio-romantica-preboda-yeribel-martinez_1112864.html",
-   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/david-ortiz-yeribel-martinez-anuncian-boda-fotos-preboda_589698.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/25/6b2ee1dc01eba.jpeg",
-  "huella": "a7938cc42f465a4e",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8,
-  "tipo": "otro"
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-26T18:32:29+00:00",
-  "tema": "Trágico incendio en una residencia de ancianos deja 13 muertos en Brasil",
-  "titulo": "Un feroz incendio en un asilo de ancianos en Brasil deja al menos 13 personas muertas",
-  "urls": [
-   "https://n.com.do/2026/12/26/incendio-en-una-residencia-de-ancianos-deja-trece-muertos-en-brasil/",
-   "https://almomento.net/brasil-13-muertos-y-8-heridos-incendio-residencia-de-ancianos/"
-  ],
-  "figuras": [],
-  "video": "https://n.com.do/2026/12/26/incendio-en-una-residencia-de-ancianos-deja-trece-muertos-en-brasil/",
-  "carril_reel": "global",
-  "carril": "global",
-  "viral": 7,
-  "tipo": "otro"
- },
- {
-  "reel": false,
   "ig_img": true,
   "tiktok": true,
   "fecha": "2026-12-26T22:30:00+00:00",
@@ -4340,6 +4274,65 @@
   "video": null,
   "carril": "ambos",
   "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-02T18:41:46+00:00",
+  "tema": "Casa Blanca califica de mortíferos y accesibles los drones de Cuba",
+  "titulo": "La Casa Blanca califica los drones de Cuba como peligrosos tras justificar ataques en La Habana",
+  "urls": [
+   "https://hoy.com.do/el-mundo/estados-unidos/casa-blanca-afirma-drones-cuba-son-baratos-accesibles-mortiferos_1113325.html",
+   "https://eldia.com.do/la-casa-blanca-afirma-que-los-drones-que-tiene-cuba-son-baratos-accesibles-y-mortiferos/",
+   "https://deultimominuto.com/internacionales/la-casa-blanca-afirma/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2027-01-02T18:42:16+00:00",
+  "tema": "Feriado del Día de Reyes se traslada oficialmente al lunes 4 de enero",
+  "titulo": "El Ministerio de Trabajo confirma que el Día de Reyes será este lunes",
+  "urls": [
+   "https://www.diariolibre.com/revista/cultura/2027/01/02/dia-de-reyes-el-feriado-se-celebrara-el-lunes-4-de-enero/3764385",
+   "https://hoy.com.do/economia/trabaja-dia-reyes-trabajo-aclara-sera-feriado_1113306.html",
+   "https://eldia.com.do/el-feriado-de-reyes-se-adelanta-al-lunes-4-de-enero-y-el-miercoles-6-sera-laborable/",
+   "https://elnacional.com.do/nacionales/ministerio-trabajo-recuerda-lunes-4-sera-feriado-dia-reyes_590269.html",
+   "https://listindiario.com/economia/20270102/ministerio-trabajo-recuerda-lunes-feriado-dia-santos-reyes_935834.html",
+   "https://acento.com.do/actualidad/gobierno-recuerda-el-lunes-4-de-enero-es-feriado-por-el-dia-de-reyes-9818281.html",
+   "https://remolacha.net/2027/01/feriado-de-reyes-magos-se-mueve-al-lunes-4-de-enero/",
+   "https://presidencia.gob.do/noticias/ministerio-de-trabajo-reitera-dia-de-los-santos-reyes-se-trabaja-feriado-se-cambia-para-el"
+  ],
+  "foto": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/08/12/6a7caf169a9bf.jpeg",
+  "huella": "09894b4e4f474e4c",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "institucional"
+ },
+ {
+  "reel": false,
+  "ig_historia": true,
+  "fecha": "2027-01-02T18:42:37+00:00",
+  "tema": "Actriz dominicana Judith Rodríguez anuncia debut como directora de cine",
+  "titulo": "La actriz Judith Rodríguez debutará como directora de cine durante este año 2027",
+  "urls": [
+   "https://eldia.com.do/judith-rodriguez-se-alista-a-dirigir-su-primer-largometraje/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2027/01/Judith-Rodriguez-1200x675.webp",
+  "huella": "0f0f0f0d050f0f4a",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 6,
   "tipo": "otro"
  }
 ]
