@@ -3987,5 +3987,25 @@
   "carril": "global",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-02T00:41:43+00:00",
+  "tema": "Fallece Louie Pérez, cofundador de Los Lobos",
+  "titulo": "Fallece a los 73 años Louie Pérez, cofundador de la mítica banda Los Lobos",
+  "urls": [
+   "https://eldia.com.do/muere-louie-perez-cofundador-de-la-mitica-banda-mexicano-estadounidense-los-lobos/",
+   "https://acento.com.do/musica/muere-louie-perez-cofundador-de-los-lobos-que-popularizo-la-bamba-9817905.html",
+   "https://www.diariolibre.com/revista/musica/2027/01/01/muere-louie-perez-cofundador-de-la-banda-mexicano-los-lobos/3763887"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2027/01/Muere-Louie-Perez-cofundador-de-la-mitica-banda-mexicano-1200x675.webp",
+  "huella": "5b1b1a1963253d27",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
