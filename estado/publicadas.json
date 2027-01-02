@@ -4137,5 +4137,79 @@
   "carril": "dominicano",
   "viral": 8,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-02T15:39:21+00:00",
+  "tema": "Mujer le quita la vida a otra durante presunta disputa sentimental en Jarabacoa",
+  "titulo": "Investigan muerte de mujer tras enfrentamiento con arma blanca en Jarabacoa",
+  "urls": [
+   "https://listindiario.com/la-republica/20270102/policia-investiga-caso-mujer-ultimo-jarabacoa_935847.html",
+   "https://cdn.com.do/nacionales/regionales/acusada-de-matar-a-una-mujer-en-jarabacoa-alega-defensa-propia/"
+  ],
+  "figuras": [],
+  "video": "https://cdn.com.do/nacionales/regionales/acusada-de-matar-a-una-mujer-en-jarabacoa-alega-defensa-propia/",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-02T15:44:31+00:00",
+  "tema": "Rusia y Ucrania reanudan intensos combates tras tregua de 48 horas por Año Nuevo",
+  "titulo": "Rusia y Ucrania reanudan los combates tras finalizar tregua de 48 horas por Año Nuevo",
+  "urls": [
+   "https://n.com.do/2027/01/02/rusia-ucrania-reanudan-combates-tregua-ano-nuevo-2027/",
+   "https://eldia.com.do/rusia-y-ucrania-reanudan-los-combates-tras-la-tregua-de-48-horas-por-ano-nuevo/",
+   "https://deultimominuto.com/internacionales/rusia-y-ucrania-reanudan/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 6,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-02T15:45:47+00:00",
+  "tema": "Tigres del Licey enfrentan a Águilas y Estrellas al Escogido este sábado en Round Robin",
+  "titulo": "Estrellas y Águilas lideran el Round Robin mientras el Licey busca su primera victoria",
+  "urls": [
+   "https://hoy.com.do/deportes/asi-marcha-round-robin-lidom-recta-decisiva_1113304.html",
+   "https://listindiario.com/el-deporte/beisbol/20270102/tigres-reciben-ac-estrellas-escogido-noche-round-robin_935837.html",
+   "https://remolacha.net/2027/01/round-robin-partidos-del-dia-39/"
+  ],
+  "foto": "https://listindiario.com/files/main_image/files/fp/uploads/2027/01/02/6b39025b5b7ba.r_d.315-204-0.jpeg",
+  "huella": "62133b2a2c250d73",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-02T15:47:47+00:00",
+  "tema": "Nueva York inicia el 2027 con incrementos en tarifas de peajes y transporte público",
+  "titulo": "Inician el 2027 con aumentos en peajes y transporte en Nueva York y Nueva Jersey",
+  "urls": [
+   "https://n.com.do/2027/01/02/aumento-peajes-nueva-york-nuevas-tarifas-2027/",
+   "https://deultimominuto.com/internacionales/nueva-york-y-nueva-jersey/nueva-york-inicia-2027/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2027/01/¡Suben-los-peajes-en-Nueva-York-Estas-son-las-nuevas-tarifas-para-2027.webp",
+  "huella": "92926dd95c7c73c9",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
