@@ -4334,5 +4334,42 @@
   "carril": "dominicano",
   "viral": 6,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-02T19:39:01+00:00",
+  "tema": "Francia e Italia envían buques militares para proteger a Chipre",
+  "titulo": "Francia e Italia envían buques militares para proteger a Chipre de ataques",
+  "urls": [
+   "https://n.com.do/2027/01/02/francia-italia-buques-militares-chipre-ataques-iran/",
+   "https://elnuevodiario.com.do/francia-envia-a-chipre-una-fragata-de-defensa-aerea-ante-la-escalada-en-oriente-medio/",
+   "https://noticiassin.com/mundo/europa/2027/01/02/francia-e-italia-envian-fragatas-para-proteger-chipre-de-iran-2199097/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-02T19:39:49+00:00",
+  "tema": "Rescatan recién nacida arrojada a una letrina en Las Matas de Farfán",
+  "titulo": "Bomberos rescatan a una recién nacida arrojada a una letrina en San Juan",
+  "urls": [
+   "https://elnuevodiario.com.do/rescatan-recien-nacida-arrojada-a-una-letrina-en-las-matas-de-farfan/",
+   "https://noticiassin.com/pais/provincias/2027/01/02/bomberos-rescatan-a-recien-nacida-arrojada-a-una-letrina-en-san-juan-2199083/",
+   "https://deultimominuto.com/nacionales/hallan-a-recien-nacida/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2027/01/MARLENY-PLANTILLA-17-1200x675.webp",
+  "huella": "29c5c4c30389824c",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 10,
+  "tipo": "otro"
  }
 ]
