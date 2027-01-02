@@ -4268,5 +4268,78 @@
   "carril": "dominicano",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-02T17:45:11+00:00",
+  "tema": "Frente frío provoca bajas temperaturas y mínimas de 18 grados en Santo Domingo",
+  "titulo": "El frente frío número 17 provoca un descenso en las temperaturas en todo el país",
+  "urls": [
+   "https://www.diariolibre.com/planeta/clima/2027/01/02/el-frio-comienza-a-sentirse-santo-domingo-con-minimas-de-18-grados/3764390",
+   "https://eldia.com.do/a-banarse-con-agua-tibia-ya-se-encuentra-el-frente-frio-numero-17-en-el-pais/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-02T17:48:09+00:00",
+  "tema": "Ministro de Defensa de El Salvador viaja a Haití y acompaña a tropas enviadas por Bukele",
+  "titulo": "Ministro de Defensa de El Salvador viaja a Haití para cenar con las tropas",
+  "urls": [
+   "https://www.infobae.com/el-salvador/2027/01/02/merino-monroy-viajo-a-haiti-y-compartio-una-cena-de-fin-de-ano-con-tropas-salvadorenas/"
+  ],
+  "figuras": [],
+  "video": "https://www.infobae.com/el-salvador/2027/01/02/merino-monroy-viajo-a-haiti-y-compartio-una-cena-de-fin-de-ano-con-tropas-salvadorenas/",
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-02T17:50:16+00:00",
+  "tema": "Drones iraníes alcanzan la Embajada de EE. UU. en Arabia Saudita tras nuevos ataques",
+  "titulo": "La Guardia iraní asegura haber atacado bases de Estados Unidos en Chipre y Arabia Saudí",
+  "urls": [
+   "https://noticiassin.com/mundo/asia/2027/01/02/la-guardia-irani-afirma-atacar-bases-de-ee-uu-en-chipre-y-arabia-saudi-2199028/",
+   "https://almomento.net/dos-drones-iranies-alcanzan-la-embajada-eeuu-arabia-saudita/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2027/01/Abigail-youtube-2027-01-02T130122.095-1200x675.webp",
+  "huella": "6969ab2a7a7e20a9",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-02T17:50:47+00:00",
+  "tema": "Embajada dominicana en Emiratos Árabes pide a criollos actuar con prudencia tras escalada bélica",
+  "titulo": "Embajada dominicana en Emiratos Árabes Unidos pide prudencia tras escalada militar",
+  "urls": [
+   "https://n.com.do/2027/01/02/embajada-dominicana-llama-a-actuar-con-prudencia-ante-alertas-en-emiratos-arabes-unidos/",
+   "https://eldia.com.do/embajada-de-rd-en-emiratos-arabes-exhorta-a-dominicanos-a-evitar-desplazamientos-y-verificar-vuelos/",
+   "https://deultimominuto.com/nacionales/embajada-dominicana-llama/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2027/01/Mirex.webp",
+  "huella": "76e6cf6768683633",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
