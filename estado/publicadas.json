@@ -4211,5 +4211,62 @@
   "carril": "ambos",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-02T16:40:46+00:00",
+  "tema": "Incautan 1.5 toneladas de cocaína en narcolancha y arrestan a tres venezolanos",
+  "titulo": "Decomisan 1.5 toneladas de cocaína y arrestan a tres venezolanos en San Pedro de Macorís",
+  "urls": [
+   "https://hoy.com.do/el-pais/narcolancha-tres-venezolanos-1-5-toneladas-presunta-cocaina_1113324.html",
+   "https://noticiassin.com/pais/justicia/2027/01/02/incautan-1-5-toneladas-de-presunta-cocaina-y-arrestan-a-tres-venezolanos-2198983/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "ambos",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-02T16:43:32+00:00",
+  "tema": "Dalvin La Melodía desmiente rumores y pide no creer noticias falsas sobre él",
+  "titulo": "Dalvin La Melodía pide no creer falsas noticias sobre su persona en redes",
+  "urls": [
+   "https://remolacha.net/2027/01/dalvin-la-melodia-pide-no-creer-noticias-falsas-sobre-el/"
+  ],
+  "foto": "https://remolacha.net/wp-content/uploads/2027/01/dalvin-la-melodia.png",
+  "huella": "bacaca9e9adae8ec",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-02T16:44:17+00:00",
+  "tema": "Frente frío número 17 se siente en RD mientras disminuyen las lluvias",
+  "titulo": "Llega aire polar a República Dominicana provocando descenso en las temperaturas",
+  "urls": [
+   "https://eldia.com.do/a-banarse-con-agua-tibia-ya-se-encuentra-el-frente-frio-numero-17-en-el-pais/",
+   "https://eldia.com.do/sistema-frontal-se-aleja-y-reduce-las-lluvias-en-gran-parte-del-pais/",
+   "https://elnacional.com.do/nacionales/indomet-pronostica-nublados-lluvias-aisladas-provincias-sabado_590242.html",
+   "https://listindiario.com/la-republica/20270102/aleja-sistema-frontal-disminuyen-lluvias-gran-parte-pais_935832.html",
+   "https://panorama.com.do/disminuyen-las-lluvias-en-el-pais-tras-alejarse-sistema-frontal/"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2027/01/02/6b38ef21e4b7b.webp",
+  "huella": "0c0c0653351c9a1b",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
  }
 ]
