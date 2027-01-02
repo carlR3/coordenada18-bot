@@ -4076,5 +4076,66 @@
   "carril": "global",
   "viral": 9,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-02T14:41:59+00:00",
+  "tema": "Precio del petróleo amenaza con superar los 100 dólares tras ataques a Irán",
+  "titulo": "El petróleo se acerca a los 100 dólares tras los nuevos ataques contra Irán",
+  "urls": [
+   "https://hoy.com.do/economia/petroleo-podria-superar-100-dolares-barril-nuevos-ataques-iran_1113307.html",
+   "https://elnacional.com.do/economia/petroleo-acerca-us-100-barril-ataques-ee-uu-e-israel-iran_590246.html",
+   "https://noticiassin.com/economia/mundial/2027/01/02/ataques-a-iran-reavivan-el-temor-a-un-petroleo-por-encima-de-100-dolares-2198900/",
+   "https://almomento.net/petroleo-texas-se-dispara-5-9-ante-posibles-ataques-eu-a-iran/",
+   "https://eldinero.com.do/393348/los-ataques-a-iran-reavivan-el-temor-a-un-petroleo-por-encima-de-los-us100/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-02T14:43:16+00:00",
+  "tema": "EE. UU. lanza la megabomba GBU-43 'Madre de todas las bombas' contra Irán",
+  "titulo": "Estados Unidos lanza contra Irán la \"madre de todas las bombas\" en nueva ofensiva militar",
+  "urls": [
+   "https://www.diariolibre.com/mundo/europa/2027/01/02/esto-es-la-madre-de-todas-las-bombas/3764326",
+   "https://n.com.do/2027/01/02/que-es-madre-todas-bombas-estados-unidos-iran/",
+   "https://elnacional.com.do/mundo/eua-lanza-madre-todas-bombas-atomica-segunda-vez-historia-isla-irani_590239.html",
+   "https://acento.com.do/rfi/gbu-43-asi-es-la-madre-de-todas-las-bombas-que-ee-uu-ha-usado-contra-iran-9818177.html",
+   "https://cdn.com.do/internacionales/ee-uu-usa-la-moab-su-mayor-bomba-convencional-en-iran/",
+   "https://remolacha.net/2027/01/trump-confirma-que-usa-lanzo-la-madre-de-todas-las-bombas/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2027/01/Madre-de-Todas-Las-Bombas.jpeg",
+  "huella": "7b1ff9d896db7e07",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "ig_img": true,
+  "fecha": "2027-01-02T14:45:14+00:00",
+  "tema": "Arrestan a tres hombres acusados de robar 1,200 limones en Valverde",
+  "titulo": "Tres hombres arrestados por robar mil doscientos limones en finca de Valverde",
+  "urls": [
+   "https://elnuevodiario.com.do/arrestan-tres-hombres-acusados-de-robar-1200-limones-en-finca-privada-de-guayacanes-valverde/",
+   "https://remolacha.net/2027/01/arrestan-a-tres-por-llevarse-sacos-de-limones/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2027/01/Detenidos-por-presuntos-robo-en-Valverde.jpeg?crop=0px%2C98px%2C1448px%2C760px&resize=1200%2C630&quality=100&ssl=1",
+  "huella": "2230321e8c8c9c96",
+  "figuras": [],
+  "video": null,
+  "carril": "dominicano",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
