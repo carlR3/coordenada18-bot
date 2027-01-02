@@ -1204,7 +1204,8 @@
 },
 "https://www.diariolibre.com/mundo/estados-unidos/2027/01/01/trump-confirma-ataques-a-iran-junto-a-israel-/3763937": {
 "de": [
-"1f80358e"
+"1f80358e",
+"6974ebc7"
 ],
 "fecha": "2027-01-02"
 },
@@ -1217,6 +1218,18 @@
 "https://www.youtube.com/watch?v=tplQgI91jko": {
 "de": [
 "01674019"
+],
+"fecha": "2027-01-02"
+},
+"https://www.diariolibre.com/deportes/olimpismo/2027/01/01/marileidy-paulino-escogida-mejor-atleta-femenina-de-latinoamerica/3763882": {
+"de": [
+"f6a5d07b"
+],
+"fecha": "2027-01-02"
+},
+"https://www.diariolibre.com/mundo/medio-oriente/2027/01/01/iran-responde-a-ataques-de-estados-unidos-y-israel/3763973": {
+"de": [
+"6974ebc7"
 ],
 "fecha": "2027-01-02"
 }
