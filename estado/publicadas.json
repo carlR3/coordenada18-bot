@@ -4371,5 +4371,56 @@
   "carril": "dominicano",
   "viral": 10,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-02T20:42:56+00:00",
+  "tema": "Trabajo recuerda que feriado de Reyes se mueve al lunes 4 de enero",
+  "titulo": "El feriado por el Día de Reyes se traslada al lunes 4 de enero en República Dominicana",
+  "urls": [
+   "https://www.diariolibre.com/revista/cultura/2027/01/02/dia-de-reyes-el-feriado-se-celebrara-el-lunes-4-de-enero/3764385",
+   "https://hoy.com.do/economia/trabaja-dia-reyes-trabajo-aclara-sera-feriado_1113306.html",
+   "https://eldia.com.do/el-feriado-de-reyes-se-adelanta-al-lunes-4-de-enero-y-el-miercoles-6-sera-laborable/",
+   "https://elnacional.com.do/nacionales/ministerio-trabajo-recuerda-lunes-4-sera-feriado-dia-reyes_590269.html",
+   "https://listindiario.com/economia/20270102/ministerio-trabajo-recuerda-lunes-feriado-dia-santos-reyes_935834.html",
+   "https://remolacha.net/2027/01/feriado-de-reyes-magos-se-mueve-al-lunes-4-de-enero/",
+   "https://presidencia.gob.do/noticias/ministerio-de-trabajo-reitera-dia-de-los-santos-reyes-se-trabaja-feriado-se-cambia-para-el"
+  ],
+  "figuras": [],
+  "video": "https://www.diariolibre.com/revista/cultura/2027/01/02/dia-de-reyes-el-feriado-se-celebrara-el-lunes-4-de-enero/3764385",
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 7,
+  "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-02T20:45:01+00:00",
+  "tema": "Trump anuncia muerte de Mojtaba Jameneí e Irán desmiente su fallecimiento",
+  "titulo": "Presidente Donald Trump anuncia la muerte del líder supremo de Irán en ataques conjuntos",
+  "urls": [
+   "https://www.diariolibre.com/mundo/estados-unidos/2027/01/02/trump-anuncia-la-muerte-del-lider-supremo-de-iran/3764546",
+   "https://n.com.do/2027/01/02/quien-era-mojtaba-jamenei-lider-supremo-iran/",
+   "https://n.com.do/2027/01/02/trump-anuncia-muerte-lider-supremo-iran-mojtaba-jamenei/",
+   "https://elnacional.com.do/mundo/trump-asegura-lider-supremo-irani-murio-ataques-ee-uu-e-israel_590289.html",
+   "https://elnacional.com.do/mundo/eisenkot-informo-trump-muerte-jamenei-oficina_590288.html",
+   "https://elnacional.com.do/mundo/jefe-guardia-revolucionaria-desmiente-muerte-lider-supremo-irani_590245.html",
+   "https://listindiario.com/las-mundiales/europa/20270102/jefe-guardia-revolucionaria-desmiente-muerte-lider-supremo-irani_935840.html",
+   "https://noticiassin.com/mundo/medio-oriente/2027/01/02/israel-lanza-una-nueva-oleada-de-ataques-contra-iran-tras-la-muerte-de-jamenei-2199094/",
+   "https://cdn.com.do/en-desarrollo/trump-afirma-que-mojtaba-jamenei-murio-en-los-ataques/",
+   "https://deultimominuto.com/internacionales/israel-lanza-nuevos-bombardeos/",
+   "https://almomento.net/trump-anuncia-muerte-del-lider-supremo-irani-mojtaba-jamenei/",
+   "https://almomento.net/comandante-niega-muerte-lider-supremo-irani-mojtaba-jamenei/",
+   "https://panorama.com.do/trump-afirma-que-el-lider-supremo-irani-murio-en-los-ataques-de-ee-uu-e-israel-mientras-iran-sostiene-que-sigue-con-vida/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "global",
+  "carril": "global",
+  "viral": 10,
+  "tipo": "otro"
  }
 ]
