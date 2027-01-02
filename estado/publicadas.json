@@ -4007,5 +4007,49 @@
   "carril": "global",
   "viral": 7,
   "tipo": "otro"
+ },
+ {
+  "reel": true,
+  "ig_reel": true,
+  "tiktok_reel": true,
+  "fecha": "2027-01-02T01:40:32+00:00",
+  "tema": "Tres hombres muertos en presunto enfrentamiento en Villa Mella",
+  "titulo": "Tres presuntos delincuentes muertos y dos agentes heridos tras enfrentamiento en Villa Mella",
+  "urls": [
+   "https://www.diariolibre.com/actualidad/nacional/2027/01/01/caen-abatidos-tres-presuntos-delincuentes-en-villa-mella/3763932",
+   "https://elnuevodiario.com.do/tres-hombres-mueren-en-enfrentamiento-con-la-pn-en-villa-mella-dos-agentes-resultan-heridos/",
+   "https://eldia.com.do/tres-hombres-muertos-y-dos-policias-heridos-en-villa-mella-tras-supuesto-intercambio-de-disparos/",
+   "https://acento.com.do/actualidad/los-primeros-29-del-ano-tres-hombres-mueren-en-presunto-enfrentamiento-con-la-policia-en-villa-mella-dos-agentes-resultan-heridos-9818024.html",
+   "https://panorama.com.do/tres-hombres-fallecen-durante-enfrentamiento-con-agentes-policiales-en-villa-mella-dos-policias-resultan-heridos/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "dominicano",
+  "carril": "dominicano",
+  "viral": 9,
+  "tipo": "otro"
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-02T01:45:19+00:00",
+  "tema": "EE.UU. investiga a Cuba por supuesto envío de drones y diésel",
+  "titulo": "Inteligencia de afirma que aceleró la búsqueda de drones tras captura de Maduro",
+  "urls": [
+   "https://n.com.do/2027/01/01/ee-uu-afirma-que-cuba-acelero-la-busqueda-de-drones-tras-captura-de-maduro/",
+   "https://n.com.do/2027/01/01/ee-uu-se-prepara-para-posible-segunda-ronda-de-ataques-contra-cuba-segun-the-wall-street-journal/",
+   "https://hoy.com.do/el-mundo/estados-unidos-sostiene-cuba-intento-conseguir-drones-forma-urgente-captura-maduro_1113292.html",
+   "https://deultimominuto.com/uncategorized/ee-uu-investiga-presuntos-envios/",
+   "https://almomento.net/iran-niega-haber-suministrado-drones-y-armas-ofensivas-a-cuba/",
+   "https://almomento.net/embajada-eu-advierte-sobre-compleja-situacion-en-cuba/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2027/01/GettyImages-2311012904-900fae.webp",
+  "huella": "070f1f72c98f8d0e",
+  "figuras": [],
+  "video": null,
+  "carril": "global",
+  "viral": 8,
+  "tipo": "otro"
  }
 ]
